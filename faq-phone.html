@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي  - منصة توعوية شاملة للأمن السيبراني. تعلم حماية نفسك وأجهزتك من التهديدات الإلكترونية"
+        name="description" />
+    <meta
+        content="الأمن السيبراني, اليمن, حماية البيانات, التوعية الأمنية, الأمن الرقمي, التهديدات الإلكترونية, الهندسة الاجتماعية, حماية الهاتف, حماية اللابتوب"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>كيف أعرف إذا كان هاتفي مخترقاً؟ | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="guides.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="guides.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <nav aria-label="مسار الصفحة" class="breadcrumb">
+            <div class="container">
+                <ol class="breadcrumb-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li>كيف أعرف إذا كان هاتفي مخترقاً؟</li>
+                </ol>
+            </div>
+        </nav>
+        <section class="section" id="faq-detail">
+            <div class="container">
+                <div class="faq-detail-header">
+                    <div class="faq-icon-large">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h1 class="faq-title">كيف أعرف إذا كان هاتفي مخترقاً؟</h1>
+                    <p class="faq-subtitle">علامات وأعراض تدل على اختراق هاتفك</p>
+                </div>
+                
+                <div class="faq-detail-content">
+                    <div class="answer-section">
+                        <h2><i class="fas fa-exclamation-triangle"></i> علامات الاختراق الشائعة</h2>
+                        <div class="hacking-signs">
+                            <div class="sign-item critical">
+                                <div class="sign-icon">
+                                    <i class="fas fa-battery-empty"></i>
+                                </div>
+                                <div class="sign-content">
+                                    <h3>نفاذ البطارية بسرعة</h3>
+                                    <p>استنزاف غير طبيعي وسريع للبطارية حتى مع عدم الاستخدام</p>
+                                </div>
+                            </div>
+                            <div class="sign-item critical">
+                                <div class="sign-icon">
+                                    <i class="fas fa-temperature-high"></i>
+                                </div>
+                                <div class="sign-content">
+                                    <h3>ارتفاع حرارة الهاتف</h3>
+                                    <p>سخونة زائدة حتى مع عدم استخدام التطبيقات الثقيلة</p>
+                                </div>
+                            </div>
+                            <div class="sign-item important">
+                                <div class="sign-icon">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                </div>
+                                <div class="sign-content">
+                                    <h3>بطء الأداء المفاجئ</h3>
+                                    <p>تباطؤ غير مبرر في سرعة الهاتف وتأخر في الاستجابة</p>
+                                </div>
+                            </div>
+                            <div class="sign-item important">
+                                <div class="sign-icon">
+                                    <i class="fas fa-random"></i>
+                                </div>
+                                <div class="sign-content">
+                                    <h3>تصرف الهاتف بغرابة</h3>
+                                    <p>فتح التطبيقات بشكل عشوائي أو إعادة التشغيل التلقائي</p>
+                                </div>
+                            </div>
+                            <div class="sign-item medium">
+                                <div class="sign-icon">
+                                    <i class="fas fa-download"></i>
+                                </div>
+                                <div class="sign-content">
+                                    <h3>تطبيقات غير معروفة</h3>
+                                    <p>وجود تطبيقات لم تقم بتنصيبها بنفسك</p>
+                                </div>
+                            </div>
+                            <div class="sign-item medium">
+                                <div class="sign-icon">
+                                    <i class="fas fa-wifi"></i>
+                                </div>
+                                <div class="sign-content">
+                                    <h3>استهلاك البيانات الزائد</h3>
+                                    <p>زيادة مفاجئة في استهلاك بيانات الإنترنت</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-search"></i> كيف تتحقق من الاختراق؟</h2>
+                        <div class="check-steps">
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>فحص استهلاك البطارية</h3>
+                                    <p>اذهب إلى الإعدادات > البطارية وتحقق من التطبيقات التي تستهلك البطارية بشكل غير طبيعي</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>مراجعة استخدام البيانات</h3>
+                                    <p>تحقق من استخدام البيانات في الإعدادات وابحث عن تطبيقات غير معروفة تستهلك البيانات</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>فحص التطبيقات المثبتة</h3>
+                                    <p>راجع جميع التطبيقات المثبتة وأزل أي تطبيق لا تعرفه أو لا تتذكر تثبيته</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-cogs"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>التحقق من إعدادات النظام</h3>
+                                    <p>افحص إعدادات المطور وتطبيقات المسؤول التي قد تم تفعيلها بدون علمك</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-bell"></i> علامات في حساباتك</h2>
+                        <div class="account-signs">
+                            <div class="account-item">
+                                <i class="fas fa-sign-in-alt"></i>
+                                <h3>تسجيلات دخول غير مصرح بها</h3>
+                                <p>رسائل تسجيل دخول من أماكن أو أجهزة لا تعرفها</p>
+                            </div>
+                            <div class="account-item">
+                                <i class="fas fa-envelope"></i>
+                                <h3>رسائل مشبوهة مرسلة</h3>
+                                <p>إبلاغ أصدقائك باستلام رسائل أو رسائل بريد إلكتروني من حسابك لم ترسلها</p>
+                            </div>
+                            <div class="account-item">
+                                <i class="fas fa-share"></i>
+                                <h3>منشورات على وسائل التواصل</h3>
+                                <p>وجود منشورات أو تعليقات لم تقم بنشرها</p>
+                            </div>
+                            <div class="account-item">
+                                <i class="fas fa-cog"></i>
+                                <h3>تغييرات في الإعدادات</h3>
+                                <p>تغيير في كلمة المرور أو معلومات الاسترداد لم تقم بها</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-tools"></i> أدوات الكشف عن الاختراق</h2>
+                        <div class="detection-tools">
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fas fa-shield-virus"></i>
+                                </div>
+                                <h3>برامج مكافحة الفيروسات</h3>
+                                <p>Avast, Kaspersky, Bitdefender</p>
+                                <p>قم بفحص شامل للجهاز باستخدام برنامج مكافحة فيروسات موثوق</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <h3>تطبيقات الأمن</h3>
+                                <p>Malwarebytes, Lookout</p>
+                                <p>تطبيقات متخصصة في كشف البرامج الضارة والتجسس</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fas fa-network-wired"></i>
+                                </div>
+                                <h3>مراقبة الشبكة</h3>
+                                <p>Wi-Fi Inspector</p>
+                                <p>أدوات لمراقبة الاتصالات الشبكة الخارجة من الجهاز</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-hands-helping"></i> ماذا تفعل إذا تم اختراق هاتفك؟</h2>
+                        <div class="action-steps">
+                            <div class="action-item urgent">
+                                <div class="action-number">1</div>
+                                <div class="action-content">
+                                    <h3>افصل الإنترنت فوراً</h3>
+                                    <p>عطّل Wi-Fi وبيانات الهاتف فوراً لمنع المزيد من الضرر</p>
+                                </div>
+                            </div>
+                            <div class="action-item urgent">
+                                <div class="action-number">2</div>
+                                <div class="action-content">
+                                    <h3>غير كلمات المرور</h3>
+                                    <p>استخدم جهازاً آخر لتغيير كلمات المرور لجميع حساباتك</p>
+                                </div>
+                            </div>
+                            <div class="action-item important">
+                                <div class="action-number">3</div>
+                                <div class="action-content">
+                                    <h3>أبلغ البنك</h3>
+                                    <p>إذا كنت تستخدم تطبيقات بنكية، أبلغ البنك فوراً</p>
+                                </div>
+                            </div>
+                            <div class="action-item important">
+                                <div class="action-number">4</div>
+                                <div class="action-content">
+                                    <h3>شغّل وضع الطيران</h3>
+                                    <p>شغّل وضع الطيران لقطع جميع الاتصالات</p>
+                                </div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-number">5</div>
+                                <div class="action-content">
+                                    <h3>افحص التطبيقات</h3>
+                                    <p>أزل جميع التطبيقات المشبوهة أو غير المعروفة</p>
+                                </div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-number">6</div>
+                                <div class="action-content">
+                                    <h3>أعد ضبط المصنع</h3>
+                                    <p>كحل أخير، قم بإعادة ضبط المصنع للهاتف</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-shield-alt"></i> الوقاية من الاختراق</h2>
+                        <div class="prevention-tips">
+                            <div class="tip-card">
+                                <div class="tip-icon">
+                                    <i class="fas fa-download"></i>
+                                </div>
+                                <h3>حمّل من مصادر موثوقة</h3>
+                                <p>استخدم فقط المتاجر الرسمية (Google Play, App Store)</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">
+                                    <i class="fas fa-sync"></i>
+                                </div>
+                                <h3>حدّث النظام والتطبيقات</h3>
+                                <p>حافظ على تحديث نظام التشغيل والتطبيقات بانتظام</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">
+                                    <i class="fas fa-link"></i>
+                                </div>
+                                <h3>كن حذراً من الروابط</h3>
+                                <p>لا تنقر على روابط مشبوهة في الرسائل أو البريد الإلكتروني</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <h3>استخدم كلمات مرور قوية</h3>
+                                <p>استخدم كلمات مرور قوية ومصادقة ثنائية</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-navigation">
+                    <div class="nav-buttons">
+                        <a href="faq-wifi.html" class="nav-btn nav-prev">
+                            <i class="fas fa-arrow-right"></i>
+                            <span>السؤال السابق</span>
+                            <small>هل Wi-Fi العام آمن للاستخدام؟</small>
+                        </a>
+                        <a href="faq-children.html" class="nav-btn nav-next">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>السؤال التالي</span>
+                            <small>كيف أحمي أطفالي على الإنترنت؟</small>
+                        </a>
+                    </div>
+                    <div class="back-to-faq">
+                        <a href="faq.html" class="btn btn-secondary">
+                            <i class="fas fa-list"></i>
+                            العودة لجميع الأسئلة
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="guides.html#mobile-security">حماية الهاتف</a></li>
+                        <li><a href="guides.html#pc-security">حماية الحاسوب</a></li>
+                        <li><a href="guides.html#social-engineering">الهندسة الاجتماعية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="guides.html">أدلة الحماية</a></li>
+                        <li><a href="guides.html">فيديوهات توعوية</a></li>
+                        <li><a href="guides.html#quiz">اختبر وعيك</a></li>
+                        <li><a href="faq.html">أسئلة شائعة</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input placeholder="بريدك الإلكتروني" type="email" />
+                        <button type="submit"><i class="fas fa-arrow-left"></i></button>
+                    </form>
+                    <div class="social-links">
+                        <a aria-label="فيسبوك" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a aria-label="تويتر" href="#"><i class="fab fa-twitter"></i></a>
+                        <a aria-label="يوتيوب" href="#"><i class="fab fa-youtube"></i></a>
+                        <a aria-label="تيليجرام" href="#"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">شروط الاستخدام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- JavaScript -->
+    <script defer="" src="js/main.js"></script>
+    <script>
+        function openFaqPage(page) {
+            window.location.href = 'faq-' + page + '.html';
+        }
+    </script>
+</body>
+
+</html>

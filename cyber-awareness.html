@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي - صفحة الوعي السيبراني الشاملة. تعلم كل جوانب الأمن السيبراني وحماية نفسك من التهديدات الرقمية"
+        name="description" />
+    <meta
+        content="الوعي السيبراني, الأمن السيبراني, حماية البيانات, التوعية الأمنية, الأمن الرقمي, التهديدات الإلكترونية, الهندسة الاجتماعية, حماية الأجهزة, أمن الشبكات"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>الوعي السيبراني | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="cyber-awareness.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li>
+                <li class="breadcrumb-sep" aria-hidden="true">›</li>
+                <li class="breadcrumb-item"><span aria-current="page">الوعي السيبراني</span></li>
+            </ol>
+        </div>
+    </nav>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="cyber-awareness.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <!-- قسم الترحيب -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-badge">
+                        <i class="fas fa-shield-virus"></i>
+                        الوعي السيبراني
+                    </div>
+                    <h1 class="section-title">مرحباً بك في مركز الوعي السيبراني</h1>
+                    <p class="section-desc">في عصر الرقمنة، يصبح الأمن السيبراني ضرورة حتمية لحماية أفرادنا ومجتمعاتنا.
+                        من خلال هذه المنصة، نقدم لك المعرفة والأدوات اللازمة لتصبح قادراً على حماية نفسك وأسرتك من
+                        التهديدات الرقمية.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الأزرار الرئيسية -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-graduation-cap"></i>
+                        ابدأ رحلتك في الأمن السيبراني
+                    </div>
+                    <h2 class="section-title">اختر المجال الذي تريد تعلمه</h2>
+                    <p class="section-desc">استكشف مواضيع الأمن السيبراني المختلفة وابدأ في بناء وعيك الأمني</p>
+                </div>
+
+                <div class="awareness-grid">
+                    <!-- العمود الأول -->
+                    <div class="awareness-column">
+                           <div class="resource-card awareness-card" onclick="openAwarenessPage('social-media')">
+                            <div class="resource-icon">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <h3>وسائل التواصل الاجتماعي</h3>
+                            <p>الاستخدام الآمن لمنصات التواصل</p>
+                            <div class="resource-meta">
+                                <span class="difficulty beginner">مبتدئ</span>
+                                <span class="duration">15 دقيقة</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('device-security')">
+                            <div class="resource-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3>أمن الأجهزة</h3>
+                            <p>حماية أجهزتك من التهديدات السيبرانية</p>
+                            <div class="resource-meta">
+                                <span class="difficulty beginner">مبتدئ</span>
+                                <span class="duration">15 دقيقة</span>
+                            </div>
+                            <a href="device-security.html" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                     
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('malware')">
+                            <div class="resource-icon">
+                                <i class="fas fa-virus"></i>
+                            </div>
+                            <h3>البرمجيات الخبيثة</h3>
+                            <p>التعرف على الفيروسات والبرمجيات الضارة</p>
+                            <div class="resource-meta">
+                                <span class="difficulty intermediate">متوسط</span>
+                                <span class="duration">25 دقيقة</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('data-protection')">
+                            <div class="resource-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h3>حماية البيانات</h3>
+                            <p>حماية معلوماتك الشخصية والحساسة</p>
+                            <div class="resource-meta">
+                                <span class="difficulty intermediate">متوسط</span>
+                                <span class="duration">30 دقيقة</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('social-engineering')">
+                            <div class="resource-icon">
+                                <i class="fas fa-user-secret"></i>
+                            </div>
+                            <h3>الهندسة الاجتماعية</h3>
+                            <p>فهم أساليب التلاعب النفسي وكيفية الحماية منها</p>
+                            <div class="resource-meta">
+                                <span class="difficulty advanced">متقدم</span>
+                                <span class="duration">30 دقيقة</span>
+                            </div>
+                            <a href="social-engineering.html" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- العمود الثاني -->
+                    <div class="awareness-column">
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('phishing')">
+                            <div class="resource-icon">
+                                <i class="fas fa-fish"></i>
+                            </div>
+                            <h3>التصيد الاحتيالي</h3>
+                            <p>التعرف على هجمات التصيد وكيفية تجنبها</p>
+                            <div class="resource-meta">
+                                <span class="difficulty beginner">مبتدئ</span>
+                                <span class="duration">20 دقيقة</span>
+                            </div>
+                            <a href="phishing-security.html" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('passwords')">
+                            <div class="resource-icon">
+                                <i class="fas fa-key"></i>
+                            </div>
+                            <h3>كلمات المرور</h3>
+                            <p>إنشاء وإدارة كلمات مرور قوية وآمنة</p>
+                            <div class="resource-meta">
+                                <span class="difficulty beginner">مبتدئ</span>
+                                <span class="duration">15 دقيقة</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('children-safety')">
+                            <div class="resource-icon">
+                                <i class="fas fa-child"></i>
+                            </div>
+                            <h3>أمان الأطفال</h3>
+                            <p>حماية الأطفال في العالم الرقمي </p>
+                            <div class="resource-meta">
+                                <span class="difficulty intermediate">متوسط</span>
+                                <span class="duration">30 دقيقة</span>
+                            </div>
+                            <a href="children-safety.html" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('remote-work')">
+                            <div class="resource-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <h3>العمل عن بعد</h3>
+                            <p>الأمان أثناء العمل من المنزل</p>
+                            <div class="resource-meta">
+                                <span class="difficulty intermediate">متوسط</span>
+                                <span class="duration">25 دقيقة</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('iot-security')">
+                            <div class="resource-icon">
+                                <i class="fas fa-wifi"></i>
+                            </div>
+                            <h3>أمن إنترنت الأشياء</h3>
+                            <p>تأمين الأجهزة الذكية والمتصلة</p>
+                            <div class="resource-meta">
+                                <span class="difficulty advanced">متقدم</span>
+                                <span class="duration">35 دقيقة</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- العمود الثالث -->
+                    <div class="awareness-column">
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('security-awareness')">
+                            <div class="resource-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>الوعي الأمني</h3>
+                            <p>أساسيات الأمن السيبراني والممارسات الأمنية</p>
+                            <div class="resource-meta">
+                                <span class="difficulty beginner">مبتدئ</span>
+                                <span class="duration">10 دقائق</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('network-security')">
+                            <div class="resource-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <h3>أمن الشبكات</h3>
+                            <p>تأمين شبكاتك والاتصالات اللاسلكية</p>
+                            <div class="resource-meta">
+                                <span class="difficulty intermediate">متوسط</span>
+                                <span class="duration">30 دقيقة</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('cybercrimes')">
+                            <div class="resource-icon">
+                                <i class="fas fa-gavel"></i>
+                            </div>
+                            <h3>الجرائم السيبرانية</h3>
+                            <p>فهم الجرائم الرقمية وكيفية الإبلاغ عنها</p>
+                            <div class="resource-meta">
+                                <span class="difficulty intermediate">متوسط</span>
+                                <span class="duration">25 دقيقة</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+
+                        <div class="resource-card awareness-card" onclick="openAwarenessPage('data-protection')">
+                            <div class="resource-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h3>حماية البيانات</h3>
+                            <p>حفظ البيانات الشخصية والخصوصية الرقمية</p>
+                            <div class="resource-meta">
+                                <span class="difficulty intermediate">متوسط</span>
+                                <span class="duration">20 دقيقة</span>
+                            </div>
+                            <a href="#" class="resource-link">
+                                <span>ابدأ التعلم</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل الموقع -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                        <li><a href="tools.html">الأدوات الأمنية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="cyber-awareness.html">أدلة الحماية</a></li>
+                        <li><a href="cyber-awareness.html">فيديوهات توعوية</a></li>
+                        <li><a href="faq.html">اختبر وعيك</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            اشترك
+                        </button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">الشروط والأحكام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- أزرار عائمة محسنة -->
+    <div class="floating-buttons">
+        <button aria-label="مشاركة الموقع" class="float-btn share-btn" id="shareBtn">
+            <i class="fas fa-share-alt"></i>
+        </button>
+        <button aria-label="العودة للأعلى" class="float-btn top-btn" id="topBtn">
+            <span class="arrow-wrap">
+                <span class="arrow"></span>
+            </span>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        function openAwarenessPage(topic) {
+            // منع الرابط الافتراضي
+            event.preventDefault();
+
+            // فتح الصفحة التفصيلية المناسبة
+            switch (topic) {
+                case 'social-media':
+                    window.location.href = 'social-media-security.html';
+                    break;
+                case 'phishing':
+                    window.location.href = 'phishing-security.html';
+                    break;
+                case 'social-engineering':
+                    window.location.href = 'social-engineering.html';
+                    break;
+                case 'device-security':
+                    window.location.href = 'device-security.html';
+                    break;
+                case 'children-safety':
+                    window.location.href = 'children-safety.html';
+                    break;
+                default:
+                    // عرض رسالة مؤقتة للمواضيع الأخرى
+                    alert(`سيتم فتح صفحة ${topic} قريباً. سيتم إضافة المحتوى لاحقاً.`);
+            }
+        }
+
+        // إضافة تأثيرات حركية للأزرار
+        document.addEventListener('DOMContentLoaded', function () {
+            const cards = document.querySelectorAll('.awareness-card');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function () {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                card.addEventListener('mouseleave', function () {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+        });
+    </script>
+
+    <style>
+        .awareness-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .awareness-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .awareness-card {
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .awareness-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .awareness-card .resource-link {
+            pointer-events: none;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        @media (max-width: 1200px) {
+            .awareness-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.8rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .awareness-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .awareness-grid {
+                grid-template-columns: 1fr;
+                gap: 1.2rem;
+                margin-top: 2rem;
+            }
+
+            .awareness-column {
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .awareness-grid {
+                gap: 1rem;
+                margin-top: 1.5rem;
+            }
+
+            .awareness-column {
+                gap: 0.8rem;
+            }
+
+            .resource-card {
+                padding: 1.5rem;
+            }
+
+            .resource-card h3 {
+                font-size: 1.1rem;
+            }
+
+            .resource-card p {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .awareness-grid {
+                gap: 0.8rem;
+            }
+
+            .resource-card {
+                padding: 1.2rem;
+            }
+
+            .resource-card h3 {
+                font-size: 1rem;
+                margin-bottom: 0.5rem;
+            }
+
+            .resource-card p {
+                font-size: 0.85rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .resource-meta {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</body>
+
+</html>

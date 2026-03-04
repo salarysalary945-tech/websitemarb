@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي - دليل شامل للهندسة الاجتماعية. تعرف على أساليب الاحتيال النفسي وكيفية حماية نفسك"
+        name="description" />
+    <meta
+        content="الهندسة الاجتماعية، الاحتيال النفسي، التصيد الاحتيالي، انتحال الهوية، الأمن السيبراني، التوعية الأمنية"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>الهندسة الاجتماعية | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="cyber-awareness.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li>
+                <li class="breadcrumb-item"><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                <li class="breadcrumb-sep" aria-hidden="true">›</li>
+                <li class="breadcrumb-item"><span aria-current="page">الهندسة الاجتماعية</span></li>
+            </ol>
+        </div>
+    </nav>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="cyber-awareness.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <!-- قسم المقدمة -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-badge">
+                        <i class="fas fa-user-secret"></i>
+                        خطر خفي
+                    </div>
+                    <h1 class="section-title">الهندسة الاجتماعية</h1>
+                    <p class="section-desc">المحتالون يستغلون ثقة الناس. تعلم كيف تكتشف محاولاتهم وتحمي نفسك من أساليب الاحتيال النفسي.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التعريف -->
+        <section class="section">
+            <div class="container">
+                <div class="se-intro">
+                    <div class="se-icon-large">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <div class="se-definition">
+                        <h2>ما هي الهندسة الاجتماعية؟</h2>
+                        <p>الهندسة الاجتماعية هي فن خداع الناس للحصول على معلوماتهم الحساسة أو أموالهم. المحتالون لا يحتاجون لاختراق حاسوبك، بل يخدعونك لتخبرهم بكلمة المرور أو تنقر على رابط خبيث.</p>
+                        <div class="key-points">
+                            <div class="key-point">
+                                <i class="fas fa-brain"></i>
+                                <span>استغلال النفس البشرية</span>
+                            </div>
+                            <div class="key-point">
+                                <i class="fas fa-mask"></i>
+                                <span>انتحال الشخصيات</span>
+                            </div>
+                            <div class="key-point">
+                                <i class="fas fa-heart-broken"></i>
+                                <span>استغلال المشاعر</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم أنواع الاحتيال -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-list"></i>
+                        أساليب الاحتيال
+                    </div>
+                    <h2 class="section-title">أشهر أنواع الاحتيال بالهندسة الاجتماعية</h2>
+                    <p class="section-desc">تعرف على الأساليب الأكثر شيوعاً التي يستخدمها المحتالون</p>
+                </div>
+                <div class="se-cards">
+                    <div class="se-card">
+                        <div class="se-card-header phishing">
+                            <i class="fas fa-fishing"></i>
+                            <h3>التصيد الاحتيالي</h3>
+                        </div>
+                        <div class="se-card-body">
+                            <p>رسائل تبدو وكأنها من بنك أو شركة معروفة تطلب منك إدخال بياناتك على رابط مزيف.</p>
+                            <div class="se-example">
+                                <h4>مثال:</h4>
+                                <p>"تم تعليق حسابك مؤقتًا. يرجى تحديث بياناتك فورًا عبر الرابط التالي: www.bank_Sharjah-update-secure.com"</p>
+                            </div>
+                            <div class="se-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>تحقق دائماً من عنوان الرابط قبل النقر</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="se-card">
+                        <div class="se-card-header pretexting">
+                            <i class="fas fa-comment-alt"></i>
+                            <h3>انتحال الهوية</h3>
+                        </div>
+                        <div class="se-card-body">
+                            <p>المحتال يتصل ويقول أنه من دعم البنك أو شركة اتصال ويطلب منك بياناتك "لحل مشكلة".</p>
+                            <div class="se-example">
+                                <h4>مثال:</h4>
+                                <p>"السلام عليكم، نحن من خدمة عملاء بنك الكريمي. عندك مشكلة في الحساب وراح يتم إيقافه اليوم. نحتاج رقم البطاقة/الرقم السري أو رمز التأكيد عشان نحل المشكلة فورًا."</p>
+                            </div>
+                            <div class="se-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>لا تشارك معلوماتك مع أي شخص يتصل بك. اتصل بنفسك بالبنك</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="se-card">
+                        <div class="se-card-header baiting">
+                            <i class="fas fa-gift"></i>
+                            <h3>الفخاخ المجانية</h3>
+                        </div>
+                        <div class="se-card-body">
+                            <p>عروض مغرية جداً على الإنترنت أو رسائل تدعي أنك ربحت جائزة، لكنها في الحقيقة لسرقة بياناتك.</p>
+                            <div class="se-example">
+                                <h4>مثال:</h4>
+                                <p>"ربحت رصيد 50,000 ريال يمني من شركة يمن موبايل فعّل الجائزة الآن عبر الرابط: http://www.yemenmobile-gift.net"</p>
+                            </div>
+                            <div class="se-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>إذا كان العرض يبدو جيداً لدرجة لا تُصدق، فهو غالباً احتيال</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="se-card">
+                        <div class="se-card-header urgent">
+                            <i class="fas fa-running"></i>
+                            <h3>الضغط والعجلة</h3>
+                        </div>
+                        <div class="se-card-body">
+                            <p>المحتال يخلق شعوراً بالإلحاح ليجعلك تتصرف بدون تفكير. "أخبرني الآن!"</p>
+                            <div class="se-example">
+                                <h4>مثال:</h4>
+                                <p>"رسالة واتساب: تعلن منظمة الهجرة الدولية (IOM) عن صرف سلة غذائية ومساعدة نقدية للنازحين. اسمك موجود ضمن المستفيدين. للتأكيد أرسل: الاسم + رقم البطاقة + رقم الهاتف الرد ضروري اليوم فقط وإلا سيتم شطب الاسم"</p>
+                            </div>
+                            <div class="se-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>المنظمات الحقيقية تعلن عبر مكاتبها الرسمية أو عبر العقال/المشرفين المعروفين، ولا تطلب بيانات عبر واتساب بشكل عشوائي.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="se-card">
+                        <div class="se-card-header emotional">
+                            <i class="fas fa-heart"></i>
+                            <h3>الاحتيال العاطفي</h3>
+                        </div>
+                        <div class="se-card-body">
+                            <p>استغلال المشاعر (الرحمة، الخوف، التعاطف).</p>
+                            <div class="se-example">
+                                <h4>مثال:</h4>
+                                <p>"ابالله يا أختي/يا أخي لا تتجاهلي رسالتي 💔 أني نازحة وما لي أحد غير الله، وابني محتاج عملية عاجلة والدكتور قال لو تأخرت ممكن يروح عليّ 😭 ما معي ولا ريال، ولا حق أكل ولا علاج، أقسم بالله وضعي يقطع القلب ساعديني ولو بأي مبلغ، الوقت ضيق وما يتحمل تأخير، الله يجزيك الخير 🙏"</p>
+                            </div>
+                            <div class="se-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>لا تحوّل لأشخاص مجهولين</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="se-card">
+                        <div class="se-card-header romance">
+                            <i class="fas fa-heart-broken"></i>
+                            <h3>الاحتيال العاطفي عبر الإغراء</h3>
+                        </div>
+                        <div class="se-card-body">
+                            <p>هو أسلوب من أساليب الهندسة الاجتماعية يعتمد على حسابات وهمية باسم بنات تستغل شهوة الرجال والجفاف العاطفي وقلة الوعي، وتدّعي الرغبة في التعارف أو الزواج، ثم تُستَخدم العلاقة الوهمية لتحقيق مكاسب مادية أو ابتزاز.</p>
+                            <div class="se-example">
+                                <h4>مثال:</h4>
+                                <p>"امرحبا 🌸 أني بنت عشرينية، جادة وأبحث عن زواج بالحلال ما أحب اللف والدوران ارتحت لك وحابة نتعرف أكثر بس خلّينا على الخاص 💗"</p>
+                            </div>
+                            <div class="se-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>مش كل بنت في الإنترنت بنت… ومش كل كلام حلو صادق.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الاختبار -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-question-circle"></i>
+                        اختبار سريع
+                    </div>
+                    <h2 class="section-title">اختبر وعيك الأمني</h2>
+                    <p class="section-desc">اختبر قدرتك على اكتشاف محاولات الاحتيال</p>
+                </div>
+                <div class="se-quiz" id="quiz">
+                    <div class="quiz-container">
+                        <div class="quiz-question" id="quiz-se">
+                            <p>أي من هذه الرسائل يبدو رسالة تصيد احتيالي؟</p>
+                        </div>
+                        <div class="quiz-options" id="quiz-se-options">
+                            <button class="quiz-option" data-correct="false">
+                                رسالة من صديق تسألك كيف حالك
+                            </button>
+                            <button class="quiz-option" data-correct="true">
+                                رسالة تدعي من البنك تطلب منك النقر على رابط لتحديث بياناتك
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                إشعار من متجر إلكتروني بتأكيد طلبية قمت بها
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                رسالة من تطبيق موثوق بتحديث للإعدادات
+                            </button>
+                        </div>
+                        <div class="quiz-result" id="quiz-se-result" style="display: none;">
+                            <p class="result-msg"></p>
+                            <button class="btn btn-secondary" id="next-se-q">السؤال التالي</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الحماية -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        كيف تحمي نفسك؟
+                    </div>
+                    <h2 class="section-title">طرق الحماية من الهندسة الاجتماعية</h2>
+                    <p class="section-desc">نصائح عملية لحماية نفسك من محاولات الاحتيال</p>
+                </div>
+                <div class="prevention-list">
+                    <div class="prevention-item">
+                        <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                        <div class="prevention-content">
+                            <h3>تحقق من المرسل</h3>
+                            <p>انظر بعناية إلى عنوان البريد الإلكتروني أو رقم الهاتف</p>
+                        </div>
+                    </div>
+                    <div class="prevention-item">
+                        <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                        <div class="prevention-content">
+                            <h3>لا تضغط على الروابط</h3>
+                            <p>افتح الموقع بنفسك في متصفح جديد إذا احتجت</p>
+                        </div>
+                    </div>
+                    <div class="prevention-item">
+                        <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                        <div class="prevention-content">
+                            <h3>لا تشارك رمز التحقق</h3>
+                            <p>لن يطلب منك أي موقع أو بنك رمز التحقق</p>
+                        </div>
+                    </div>
+                    <div class="prevention-item">
+                        <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                        <div class="prevention-content">
+                            <h3>اتصل بالمؤسسة مباشرة</h3>
+                            <p>إذا شككت، اتصل بالبنك أو الشركة من رقمها الرسمي</p>
+                        </div>
+                    </div>
+                    <div class="prevention-item">
+                        <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                        <div class="prevention-content">
+                            <h3>فكر قبل أن تتصرف</h3>
+                            <p>المحتالون يخلقون عجلة. خذ وقتك في التفكير</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم إضافي -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-lightbulb"></i>
+                        نصائح متقدمة
+                    </div>
+                    <h2 class="section-title">نصائح احترافية</h2>
+                    <p class="section-desc">نصائح متقدمة لتعزيز حمايتك من الهندسة الاجتماعية</p>
+                </div>
+
+                <div class="advanced-tips-grid">
+                    <div class="advanced-tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h3>التحقق من الهوية</h3>
+                        <p>استخدم طرق التحقق المستقلة. إذا اتصل بك شخص يدعي أنه من بنك، ابحث عن رقم البنك الرسمي واتصل بنفسك.</p>
+                        <div class="tip-examples">
+                            <span class="example-tag">تحقق مستقل</span>
+                            <span class="example-tag">اتصل مباشرة</span>
+                        </div>
+                    </div>
+
+                    <div class="advanced-tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>خذ وقتك</h3>
+                        <p>المحتالون يستخدمون الضغط الزمني. لا تتخذ قرارات مهمة تحت الضغط. خذ وقتك للتفكير والتحقق.</p>
+                        <div class="tip-warning">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <p>العجلة من علامات الاحتيال</p>
+                        </div>
+                    </div>
+
+                    <div class="advanced-tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h3>فحص الروابط</h3>
+                        <p>مرر الماوس فوق الروابط لرؤية العنوان الحقيقي. تحقق من الأحرف المشابهة (مثل i و l) والدومينات المشبوهة.</p>
+                        <div class="tip-steps">
+                            <h4>كيفية فحص الرابط:</h4>
+                            <ol>
+                                <li>مرر الماوس فوق الرابط</li>
+                                <li>انظر للعنوان في أسفل المتصفح</li>
+                                <li>تحقق من اسم النطاق</li>
+                                <li>ابحث عن أخطاء إملائية</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="advanced-tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>استخدام المصادقة الثنائية</h3>
+                        <p>فعّل المصادقة الثنائية على جميع حساباتك. حتى لو سرقوا كلمة المرور، لن يتمكنوا من الوصول لحسابك.</p>
+                        <div class="tip-examples">
+                            <span class="example-tag">Google Authenticator</span>
+                            <span class="example-tag">SMS Codes</span>
+                            <span class="example-tag">Authy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل الموقع -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                        <li><a href="tools.html">الأدوات الأمنية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="cyber-awareness.html">أدلة الحماية</a></li>
+                        <li><a href="cyber-awareness.html">فيديوهات توعوية</a></li>
+                        <li><a href="faq.html">اختبر وعيك</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            اشترك
+                        </button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">الشروط والأحكام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- أزرار عائمة محسنة -->
+    <div class="floating-buttons">
+        <button aria-label="مشاركة الموقع" class="float-btn share-btn" id="shareBtn">
+            <i class="fas fa-share-alt"></i>
+        </button>
+        <button aria-label="العودة للأعلى" class="float-btn top-btn" id="topBtn">
+            <span class="arrow-wrap">
+                <span class="arrow"></span>
+            </span>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        // اختبار الهندسة الاجتماعية
+        document.addEventListener('DOMContentLoaded', function() {
+            const quizOptions = document.querySelectorAll('.quiz-option');
+            const quizResult = document.getElementById('quiz-se-result');
+            const resultMsg = quizResult.querySelector('.result-msg');
+            const nextBtn = document.getElementById('next-se-q');
+
+            const questions = [
+                {
+                    question: "أي من هذه الرسائل يبدو رسالة تصيد احتيالي؟",
+                    options: [
+                        "رسالة من صديق تسألك كيف حالك",
+                        "رسالة تدعي من البنك تطلب منك النقر على رابط لتحديث بياناتك",
+                        "إشعار من متجر إلكتروني بتأكيد طلبية قمت بها",
+                        "رسالة من تطبيق موثوق بتحديث للإعدادات"
+                    ],
+                    correct: 1
+                },
+                {
+                    question: "ما هو أفضل إجراء عند استلام رسالة مشبوهة؟",
+                    options: [
+                        "النقر على الرابط للتحقق",
+                        "الرد على المرسل للمزيد من المعلومات",
+                        "حذف الرسالة فوراً والإبلاغ عنها",
+                        "مشاركتها مع الأصدقاء"
+                    ],
+                    correct: 2
+                },
+                {
+                    question: "أي من هذه المعلومات لا يجب مشاركتها أبداً؟",
+                    options: [
+                        "اسمك الأول",
+                        "رمز التحقق المرسل إلى هاتفك",
+                        "مدينتك",
+                        "عمرك"
+                    ],
+                    correct: 1
+                }
+            ];
+
+            let currentQuestion = 0;
+
+            function showQuestion(index) {
+                const q = questions[index];
+                document.getElementById('quiz-se').innerHTML = `<p>${q.question}</p>`;
+                
+                const optionsContainer = document.getElementById('quiz-se-options');
+                optionsContainer.innerHTML = '';
+                
+                q.options.forEach((option, i) => {
+                    const btn = document.createElement('button');
+                    btn.className = 'quiz-option';
+                    btn.textContent = option;
+                    btn.setAttribute('data-correct', i === q.correct);
+                    btn.addEventListener('click', checkAnswer);
+                    optionsContainer.appendChild(btn);
+                });
+                
+                quizResult.style.display = 'none';
+            }
+
+            function checkAnswer(e) {
+                const isCorrect = e.target.getAttribute('data-correct') === 'true';
+                
+                quizResult.style.display = 'block';
+                if (isCorrect) {
+                    resultMsg.textContent = '✅ إجابة صحيحة! لديك وعي جيد بالتهديدات.';
+                    resultMsg.style.color = '#28a745';
+                } else {
+                    resultMsg.textContent = '❌ إجابة خاطئة. كن حذراً من الرسائل التي تطلب معلومات شخصية.';
+                    resultMsg.style.color = '#dc3545';
+                }
+                
+                // تعطيل جميع الأزرار
+                document.querySelectorAll('.quiz-option').forEach(btn => {
+                    btn.disabled = true;
+                    btn.style.opacity = '0.6';
+                });
+                
+                // إظهار الإجابة الصحيحة
+                document.querySelectorAll('.quiz-option[data-correct="true"]').forEach(btn => {
+                    btn.style.backgroundColor = '#28a745';
+                    btn.style.color = 'white';
+                });
+                
+                if (isCorrect) {
+                    e.target.style.backgroundColor = '#28a745';
+                    e.target.style.color = 'white';
+                } else {
+                    e.target.style.backgroundColor = '#dc3545';
+                    e.target.style.color = 'white';
+                }
+            }
+
+            nextBtn.addEventListener('click', function() {
+                currentQuestion = (currentQuestion + 1) % questions.length;
+                showQuestion(currentQuestion);
+            });
+
+            // بدء الاختبار
+            showQuestion(0);
+        });
+    </script>
+
+    <style>
+        /* مقدمة الهندسة الاجتماعية */
+        .se-intro {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 3rem 0;
+        }
+
+        .se-icon-large {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            flex-shrink: 0;
+        }
+
+        .se-definition {
+            flex: 1;
+        }
+
+        .se-definition h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        .se-definition p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .key-points {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .key-point {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: rgba(15, 76, 129, 0.1);
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            color: var(--primary-color, #0F4C81);
+            font-weight: 500;
+        }
+
+        .key-point i {
+            font-size: 1.2rem;
+        }
+
+        /* بطاقات أنواع الاحتيال */
+        .se-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .se-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .se-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .se-card-header {
+            padding: 1.5rem;
+            color: white;
+            text-align: center;
+        }
+
+        .se-card-header.phishing {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .se-card-header.pretexting {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+        }
+
+        .se-card-header.baiting {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+        }
+
+        .se-card-header.urgent {
+            background: linear-gradient(135deg, #fa709a, #fee140);
+        }
+
+        .se-card-header.emotional {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+        }
+
+        .se-card-header.romance {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+        }
+
+        .se-card-header i {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .se-card-header h3 {
+            font-size: 1.3rem;
+            margin: 0;
+        }
+
+        .se-card-body {
+            padding: 2rem;
+        }
+
+        .se-card-body p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .se-example {
+            background: rgba(15, 76, 129, 0.05);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            border-right: 4px solid var(--primary-color, #0F4C81);
+        }
+
+        .se-example h4 {
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .se-example p {
+            color: #555;
+            line-height: 1.6;
+            margin: 0;
+            font-style: italic;
+        }
+
+        .se-warning {
+            background: rgba(255, 107, 107, 0.1);
+            border: 1px solid rgba(255, 107, 107, 0.3);
+            padding: 1rem;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .se-warning i {
+            color: #ff6b6b;
+            font-size: 1.2rem;
+        }
+
+        .se-warning p {
+            margin: 0;
+            color: #d63031;
+        }
+
+        /* الاختبار */
+        .se-quiz {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .quiz-container {
+            text-align: center;
+        }
+
+        .quiz-question {
+            margin-bottom: 2rem;
+        }
+
+        .quiz-question p {
+            font-size: 1.3rem;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .quiz-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .quiz-option {
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            background: white;
+            color: #333;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            text-align: right;
+        }
+
+        .quiz-option:hover:not(:disabled) {
+            border-color: var(--primary-color, #0F4C81);
+            transform: translateY(-2px);
+        }
+
+        .quiz-option:disabled {
+            cursor: not-allowed;
+        }
+
+        .quiz-result {
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+        }
+
+        .result-msg {
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        /* قائمة الحماية */
+        .prevention-list {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .prevention-item {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .prevention-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .prevention-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .prevention-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            color: #333;
+        }
+
+        .prevention-content p {
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* نصائح متقدمة */
+        .advanced-tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .advanced-tip-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .advanced-tip-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .advanced-tip-card .tip-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .advanced-tip-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .advanced-tip-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .tip-examples {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .example-tag {
+            background: rgba(15, 76, 129, 0.1);
+            color: var(--primary-color, #0F4C81);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .tip-steps {
+            background: rgba(15, 76, 129, 0.1);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        .tip-steps h4 {
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 0.8rem;
+            font-size: 1rem;
+        }
+
+        .tip-steps ol {
+            margin: 0;
+            padding-right: 1.5rem;
+        }
+
+        .tip-steps li {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        .tip-warning {
+            background: rgba(255, 107, 107, 0.1);
+            border: 1px solid rgba(255, 107, 107, 0.3);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .tip-warning i {
+            color: #ff6b6b;
+            font-size: 1.2rem;
+        }
+
+        .tip-warning p {
+            margin: 0;
+            color: #d63031;
+        }
+
+        /* الاستجابة للشاشات المختلفة */
+        @media (max-width: 768px) {
+            .se-cards,
+            .advanced-tips-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .se-intro {
+                flex-direction: column;
+                text-align: center;
+                gap: 2rem;
+            }
+
+            .se-icon-large {
+                margin: 0 auto;
+            }
+
+            .key-points {
+                justify-content: center;
+            }
+
+            .quiz-options {
+                grid-template-columns: 1fr;
+            }
+
+            .prevention-item {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .prevention-icon {
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .se-intro,
+            .se-card,
+            .se-quiz,
+            .prevention-item,
+            .advanced-tip-card {
+                padding: 1.5rem;
+            }
+
+            .se-icon-large {
+                width: 80px;
+                height: 80px;
+                font-size: 3rem;
+            }
+
+            .se-definition h2 {
+                font-size: 1.5rem;
+            }
+
+            .se-definition p {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</body>
+
+</html>

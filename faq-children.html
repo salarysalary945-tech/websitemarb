@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي  - منصة توعوية شاملة للأمن السيبراني. تعلم حماية نفسك وأجهزتك من التهديدات الإلكترونية"
+        name="description" />
+    <meta
+        content="الأمن السيبراني, اليمن, حماية البيانات, التوعية الأمنية, الأمن الرقمي, التهديدات الإلكترونية, الهندسة الاجتماعية, حماية الهاتف, حماية اللابتوب"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>كيف أحمي أطفالي على الإنترنت؟ | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="guides.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="guides.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <nav aria-label="مسار الصفحة" class="breadcrumb">
+            <div class="container">
+                <ol class="breadcrumb-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li>كيف أحمي أطفالي على الإنترنت؟</li>
+                </ol>
+            </div>
+        </nav>
+        <section class="section" id="faq-detail">
+            <div class="container">
+                <div class="faq-detail-header">
+                    <div class="faq-icon-large">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h1 class="faq-title">كيف أحمي أطفالي على الإنترنت؟</h1>
+                    <p class="faq-subtitle">دليل شامل لحماية الأطفال في العالم الرقمي</p>
+                </div>
+                
+                <div class="faq-detail-content">
+                    <div class="answer-section">
+                        <h2><i class="fas fa-comments"></i> التواصل المفتوح</h2>
+                        <div class="communication-tips">
+                            <div class="tip-card">
+                                <div class="tip-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <h3>تحدث بصراحة ووضوح</h3>
+                                <p>ناقش مع أطفالك مخاطر الإنترنت بأسلوب مناسب لسنهم وبطريقة لا تثير الخوف</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">
+                                    <i class="fas fa-question-circle"></i>
+                                </div>
+                                <h3>شجعهم على السؤال</h3>
+                                <p>اجعلهم يشعرون بالراحة في سؤالك عن أي شيء يقلقهم على الإنترنت</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h3>شاركهم التجارب</h3>
+                                <p>تحدث عن تجاربك الخاصة مع الإنترنت والتحديات التي واجهتها</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <h3>خصص وقتاً منتظماً</h3>
+                                <p>خصص وقتاً أسبوعياً لمناقشة استخدامهم للإنترنت</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-gavel"></i> وضع القواعد الواضحة</h2>
+                        <div class="rules-grid">
+                            <div class="rule-item">
+                                <div class="rule-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="rule-content">
+                                    <h3>تحديد وقت الاستخدام</h3>
+                                    <p>حدد أوقاتاً محددة لاستخدام الإنترنت وتجنب الاستخدام قبل النوم</p>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-icon">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                </div>
+                                <div class="rule-content">
+                                    <h3>الأماكن المسموح بها</h3>
+                                    <p>حدد الأماكن التي يمكنهم فيها استخدام الأجهزة (مثل غرفة المعيشة)</p>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="rule-content">
+                                    <h3>المواقع المسموح بها</h3>
+                                    <p>حدد قائمة بالمواقع والتطبيقات المسموح بها</p>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-icon">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                                <div class="rule-content">
+                                    <h3>قواعد المشاركة</h3>
+                                    <p>وضع قواعد واضحة حول مشاركة الصور والمعلومات الشخصية</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-mobile-alt"></i> مراقبة التطبيقات والأنشطة</h2>
+                        <div class="monitoring-steps">
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-download"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>راقب التطبيقات المنزلة</h3>
+                                    <p>تحقق بانتظام من التطبيقات التي يقومون بتنزيلها</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-history"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>مراجعة سجل التصفح</h3>
+                                    <p>تحقق periodically من سجل التصفح والبحث</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-user-friends"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>معرفة الأصدقاء</h3>
+                                    <p>تعرف على أصدقائهم على وسائل التواصل الاجتماعي</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-gamepad"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>الألعاب الإلكترونية</h3>
+                                    <p>راقب الألعاب التي يلعبونها ومع من يتواصلون</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-exclamation-triangle"></i> المخاطر التي يجب حمايتهم منها</h2>
+                        <div class="dangers-grid">
+                            <div class="danger-card">
+                                <div class="danger-icon">
+                                    <i class="fas fa-user-secret"></i>
+                                </div>
+                                <h3>التنمر الإلكتروني</h3>
+                                <p>المضايقات والهجوم من قبل الأقران عبر الإنترنت</p>
+                            </div>
+                            <div class="danger-card">
+                                <div class="danger-icon">
+                                    <i class="fas fa-user-ninja"></i>
+                                </div>
+                                <h3>الغرباء الخطرون</h3>
+                                <p>الأشخاص الذين يتظاهرون بأنهم أطفال آخرين</p>
+                            </div>
+                            <div class="danger-card">
+                                <div class="danger-icon">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                                <h3>انتهاك الخصوصية</h3>
+                                <p>جمع المعلومات الشخصية والصور بدون إذن</p>
+                            </div>
+                            <div class="danger-card">
+                                <div class="danger-icon">
+                                    <i class="fas fa-virus"></i>
+                                </div>
+                                <h3>المحتوى غير اللائق</h3>
+                                <p>التعرض لمحتوى عنيف أو جنسي أو مخيف</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-tools"></i> أدوات الرقابة الأبوية</h2>
+                        <div class="tools-grid">
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fab fa-google"></i>
+                                </div>
+                                <h3>Google Family Link</h3>
+                                <p>لإدارة أجهزة Android وتحديد وقت الشاشة</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fab fa-apple"></i>
+                                </div>
+                                <h3>Screen Time</h3>
+                                <p>مدمج في أجهزة iOS للتحكم في استخدام التطبيقات</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <h3>Qustodio</h3>
+                                <p>لرصد النشاط وحجب المحتوى غير المناسب</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <h3>Kaspersky Safe Kids</h3>
+                                <p>لحماية الأطفال من التهديدات الرقمية</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-graduation-cap"></i> تعليم الأطفال الأمان الرقمي</h2>
+                        <div class="education-tips">
+                            <div class="education-item">
+                                <div class="education-icon">
+                                    <i class="fas fa-user-secret"></i>
+                                </div>
+                                <h3>لا تكشف هويتك</h3>
+                                <p>علّمهم عدم مشاركة الاسم الكامل، العنوان، رقم الهاتف، أو اسم المدرسة</p>
+                            </div>
+                            <div class="education-item">
+                                <div class="education-icon">
+                                    <i class="fas fa-key"></i>
+                                </div>
+                                <h3>حافظ على سرية كلمة المرور</h3>
+                                <p>علّمهم أهمية عدم مشاركة كلمات المرور مع أي شخص</p>
+                            </div>
+                            <div class="education-item">
+                                <div class="education-icon">
+                                    <i class="fas fa-camera"></i>
+                                </div>
+                                <h3>كن حذراً مع الصور</h3>
+                                <p>علّمهم التفكير جيداً قبل نشر أي صورة</p>
+                            </div>
+                            <div class="education-item">
+                                <div class="education-icon">
+                                    <i class="fas fa-hand-paper"></i>
+                                </div>
+                                <h3>قل "لا" للغرباء</h3>
+                                <p>علّمهم عدم قبول طلبات الصداقة من غرباء</p>
+                            </div>
+                            <div class="education-item">
+                                <div class="education-icon">
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                                <h3>أبلغ فوراً</h3>
+                                <p>علّمهم إخبارك فوراً إذا رأوا شيئاً مقلقاً</p>
+                            </div>
+                            <div class="education-item">
+                                <div class="education-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <h3>عامل الآخرين باحترام</h3>
+                                <p>علّمهم أهمية التعامل مع الآخرين بلطف واحترام</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-signs-symptoms"></i> علامات تدل على وجود مشكلة</h2>
+                        <div class="warning-signs">
+                            <div class="sign-item">
+                                <i class="fas fa-laptop-house"></i>
+                                <span>قضاء وقت طويل جداً على الإنترنت</span>
+                            </div>
+                            <div class="sign-item">
+                                <i class="fas fa-eye-slash"></i>
+                                <span>إخفاء الشاشة عند اقترابك</span>
+                            </div>
+                            <div class="sign-item">
+                                <i class="fas fa-phone-slash"></i>
+                                <span>تغيير السلوك عند استخدام الهاتف</span>
+                            </div>
+                            <div class="sign-item">
+                                <i class="fas fa-frown"></i>
+                                <span>تغير المزاج بعد استخدام الإنترنت</span>
+                            </div>
+                            <div class="sign-item">
+                                <i class="fas fa-bed"></i>
+                                <span>صعوبات في النوم أو كوابيس</span>
+                            </div>
+                            <div class="sign-item">
+                                <i class="fas fa-user-friends"></i>
+                                <span>تجنب الأصدقاء أو العائلة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-life-ring"></i> ماذا تفعل عند حدوث مشكلة؟</h2>
+                        <div class="emergency-actions">
+                            <div class="action-item">
+                                <div class="action-icon">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                <h3>استمع بهدوء</h3>
+                                <p>استمع لطفلك بهدوء ولا تلومه</p>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-icon">
+                                    <i class="fas fa-camera"></i>
+                                </div>
+                                <h3>وثّق الأدلة</h3>
+                                <p>التقط صوراً للرسائل أو المحتوى المسيء</p>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-icon">
+                                    <i class="fas fa-ban"></i>
+                                </div>
+                                <h3>احظر المتنمر</h3>
+                                <p>احظر الشخص الذي يسبب المشكلة</p>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-icon">
+                                    <i class="fas fa-flag"></i>
+                                </div>
+                                <h3>أبلغ المدرسة</h3>
+                                <p>إذا كان التنمر من زملاء المدرسة</p>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <h3>اطلب المساعدة المتخصصة</h3>
+                                <p>استشر مستشاراً نفسياً إذا لزم الأمر</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-navigation">
+                    <div class="nav-buttons">
+                        <a href="faq-phone.html" class="nav-btn nav-prev">
+                            <i class="fas fa-arrow-right"></i>
+                            <span>السؤال السابق</span>
+                            <small>كيف أعرف إذا كان هاتفي مخترقاً؟</small>
+                        </a>
+                        <a href="faq-phishing.html" class="nav-btn nav-next">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>السؤال التالي</span>
+                            <small>ما هو التصيد الاحتيالي وكيف أتجنبه؟</small>
+                        </a>
+                    </div>
+                    <div class="back-to-faq">
+                        <a href="faq.html" class="btn btn-secondary">
+                            <i class="fas fa-list"></i>
+                            العودة لجميع الأسئلة
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="guides.html#mobile-security">حماية الهاتف</a></li>
+                        <li><a href="guides.html#pc-security">حماية الحاسوب</a></li>
+                        <li><a href="guides.html#social-engineering">الهندسة الاجتماعية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="guides.html">أدلة الحماية</a></li>
+                        <li><a href="guides.html">فيديوهات توعوية</a></li>
+                        <li><a href="guides.html#quiz">اختبر وعيك</a></li>
+                        <li><a href="faq.html">أسئلة شائعة</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input placeholder="بريدك الإلكتروني" type="email" />
+                        <button type="submit"><i class="fas fa-arrow-left"></i></button>
+                    </form>
+                    <div class="social-links">
+                        <a aria-label="فيسبوك" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a aria-label="تويتر" href="#"><i class="fab fa-twitter"></i></a>
+                        <a aria-label="يوتيوب" href="#"><i class="fab fa-youtube"></i></a>
+                        <a aria-label="تيليجرام" href="#"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">شروط الاستخدام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- JavaScript -->
+    <script defer="" src="js/main.js"></script>
+    <script>
+        function openFaqPage(page) {
+            window.location.href = 'faq-' + page + '.html';
+        }
+    </script>
+</body>
+
+</html>

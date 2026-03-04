@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي  - منصة توعوية شاملة للأمن السيبراني. تعلم حماية نفسك وأجهزتك من التهديدات الإلكترونية"
+        name="description" />
+    <meta
+        content="الأمن السيبراني, اليمن, حماية البيانات, التوعية الأمنية, الأمن الرقمي, التهديدات الإلكترونية, الهندسة الاجتماعية, حماية الهاتف, حماية اللابتوب"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>هل Wi-Fi العام آمن للاستخدام؟ | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="guides.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="guides.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <nav aria-label="مسار الصفحة" class="breadcrumb">
+            <div class="container">
+                <ol class="breadcrumb-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li>هل Wi-Fi العام آمن للاستخدام؟</li>
+                </ol>
+            </div>
+        </nav>
+        <section class="section" id="faq-detail">
+            <div class="container">
+                <div class="faq-detail-header">
+                    <div class="faq-icon-large">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h1 class="faq-title">هل Wi-Fi العام آمن للاستخدام؟</h1>
+                    <p class="faq-subtitle">مخاطر الشبكات العامة وطرق الحماية منها</p>
+                </div>
+                
+                <div class="faq-detail-content">
+                    <div class="answer-section">
+                        <h2><i class="fas fa-info-circle"></i> ما هو Wi-Fi العام؟</h2>
+                        <p>Wi-Fi العام هو شبكة إنترنت لاسلكية متاحة للجميع في الأماكن العامة مثل:</p>
+                        <div class="public-places">
+                            <div class="place-item">
+                                <i class="fas fa-coffee"></i>
+                                <span>المقاهي والمطاعم</span>
+                            </div>
+                            <div class="place-item">
+                                <i class="fas fa-plane"></i>
+                                <span>المطارات</span>
+                            </div>
+                            <div class="place-item">
+                                <i class="fas fa-hotel"></i>
+                                <span>الفنادق</span>
+                            </div>
+                            <div class="place-item">
+                                <i class="fas fa-shopping-mall"></i>
+                                <span>مراكز التسوق</span>
+                            </div>
+                            <div class="place-item">
+                                <i class="fas fa-train"></i>
+                                <span>محطات النقل</span>
+                            </div>
+                            <div class="place-item">
+                                <i class="fas fa-university"></i>
+                                <span>المكتبات والجامعات</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-exclamation-triangle"></i> لماذا Wi-Fi العام غير آمن؟</h2>
+                        <div class="dangers-grid">
+                            <div class="danger-card">
+                                <div class="danger-icon">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                                <h3>التنصت على البيانات</h3>
+                                <p>يمكن للمهاجمين اعتراض البيانات المرسلة والمستقبلة عبر الشبكة</p>
+                            </div>
+                            <div class="danger-card">
+                                <div class="danger-icon">
+                                    <i class="fas fa-user-secret"></i>
+                                </div>
+                                <h3>شبكات مزيفة</h3>
+                                <p>إنشاء شبكات Wi-Fi مزيفة بأسماء مشابهة للشبكات الحقيقية</p>
+                            </div>
+                            <div class="danger-card">
+                                <div class="danger-icon">
+                                    <i class="fas fa-virus"></i>
+                                </div>
+                                <h3>برامج ضارة</h3>
+                                <p>نشر البرامج الضارة عبر الشبكة إلى الأجهزة المتصلة</p>
+                            </div>
+                            <div class="danger-card">
+                                <div class="danger-icon">
+                                    <i class="fas fa-hacker"></i>
+                                </div>
+                                <h3>هجمات الوسطي</h3>
+                                <p>اعتراض الاتصال بين جهازك والإنترنت</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-shield-alt"></i> كيف تبقى آمناً على Wi-Fi العام؟</h2>
+                        <div class="protection-steps">
+                            <div class="step-item important">
+                                <div class="step-icon">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>استخدم VPN</h3>
+                                    <p>استخدم شبكة VPN خاصة لتشفير جميع بياناتك</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>تأكد من HTTPS</h3>
+                                    <p>تأكد من أن المواقع تبدأ بـ HTTPS وليس HTTP</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>تجنب المعاملات المالية</h3>
+                                    <p>لا تقم بعمليات مالية أو إدخال معلومات بطاقات الائتمان</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-link-slash"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>تجنب الروابط المشبوهة</h3>
+                                    <p>لا تفتح روابط أو مرفقات من مصادر غير موثوقة</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-sign-out-alt"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>سجل الخروج من الحسابات</h3>
+                                    <p>بعد الانتهاء، سجل الخروج من جميع حساباتك</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-icon">
+                                    <i class="fas fa-sync"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>حدّث البرامج</h3>
+                                    <p>تأكد من تحديث نظام التشغيل والبرامج</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-tools"></i> أدوات الحماية الموصى بها</h2>
+                        <div class="tools-recommended">
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fas fa-network-wired"></i>
+                                </div>
+                                <h3>تطبيقات VPN</h3>
+                                <p>NordVPN, ExpressVPN, CyberGhost</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fas fa-shield-virus"></i>
+                                </div>
+                                <h3>برامج مكافحة الفيروسات</h3>
+                                <p>لحماية الجهاز من البرامج الضارة</p>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fas fa-firewall"></i>
+                                </div>
+                                <h3>جدار الحماية</h3>
+                                <p>تفعيل جدار الحماية في نظام التشغيل</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-mobile-alt"></i> حماية الجوال على Wi-Fi العام</h2>
+                        <div class="mobile-protection">
+                            <div class="protection-item">
+                                <i class="fas fa-wifi"></i>
+                                <h3>إعدادات Wi-Fi</h3>
+                                <p>عطّل الاتصال التلقائي بالشبكات</p>
+                            </div>
+                            <div class="protection-item">
+                                <i class="fas fa-bluetooth"></i>
+                                <h3>بلوتوث</h3>
+                                <p>عطّل البلوتوث عند عدم استخدامه</p>
+                            </div>
+                            <div class="protection-item">
+                                <i class="fas fa-share-alt"></i>
+                                <h3>مشاركة الملفات</h3>
+                                <p>عطّل مشاركة الملفات والطابعة</p>
+                            </div>
+                            <div class="protection-item">
+                                <i class="fas fa-download"></i>
+                                <h3>التحديثات</h3>
+                                <p>قم بالتحديثات فقط عبر شبكة موثوقة</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <h2><i class="fas fa-check-circle"></i> أفضل الممارسات</h2>
+                        <div class="best-practices">
+                            <div class="practice-item">
+                                <i class="fas fa-check text-success"></i>
+                                <span>استخدم شبكة الهاتف المحمول للمعاملات المالية</span>
+                            </div>
+                            <div class="practice-item">
+                                <i class="fas fa-check text-success"></i>
+                                <span>تحقق من اسم الشبكة مع الموظفين في المكان</span>
+                            </div>
+                            <div class="practice-item">
+                                <i class="fas fa-check text-success"></i>
+                                <span>استخدم متصفح التصفح الخاص (Incognito)</span>
+                            </div>
+                            <div class="practice-item">
+                                <i class="fas fa-check text-success"></i>
+                                <span>امسح البيانات المؤقتة بعد الاستخدام</span>
+                            </div>
+                            <div class="practice-item">
+                                <i class="fas fa-check text-success"></i>
+                                <span>تجنب حفظ كلمات المرور على المتصفح</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-navigation">
+                    <div class="nav-buttons">
+                        <a href="faq-hacked.html" class="nav-btn nav-prev">
+                            <i class="fas fa-arrow-right"></i>
+                            <span>السؤال السابق</span>
+                            <small>ماذا أفعل إذا تم اختراق حسابي؟</small>
+                        </a>
+                        <a href="faq-phone.html" class="nav-btn nav-next">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>السؤال التالي</span>
+                            <small>كيف أعرف إذا كان هاتفي مخترقاً؟</small>
+                        </a>
+                    </div>
+                    <div class="back-to-faq">
+                        <a href="faq.html" class="btn btn-secondary">
+                            <i class="fas fa-list"></i>
+                            العودة لجميع الأسئلة
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="guides.html#mobile-security">حماية الهاتف</a></li>
+                        <li><a href="guides.html#pc-security">حماية الحاسوب</a></li>
+                        <li><a href="guides.html#social-engineering">الهندسة الاجتماعية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="guides.html">أدلة الحماية</a></li>
+                        <li><a href="guides.html">فيديوهات توعوية</a></li>
+                        <li><a href="guides.html#quiz">اختبر وعيك</a></li>
+                        <li><a href="faq.html">أسئلة شائعة</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input placeholder="بريدك الإلكتروني" type="email" />
+                        <button type="submit"><i class="fas fa-arrow-left"></i></button>
+                    </form>
+                    <div class="social-links">
+                        <a aria-label="فيسبوك" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a aria-label="تويتر" href="#"><i class="fab fa-twitter"></i></a>
+                        <a aria-label="يوتيوب" href="#"><i class="fab fa-youtube"></i></a>
+                        <a aria-label="تيليجرام" href="#"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">شروط الاستخدام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- JavaScript -->
+    <script defer="" src="js/main.js"></script>
+    <script>
+        function openFaqPage(page) {
+            window.location.href = 'faq-' + page + '.html';
+        }
+    </script>
+</body>
+
+</html>

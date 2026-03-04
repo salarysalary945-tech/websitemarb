@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي - دليل شامل للتصيد الاحتيالي. تعلم كيفية التعرف على هجمات التصيد وحماية نفسك منها"
+        name="description" />
+    <meta
+        content="التصيد الاحتيالي، الأمن السيبراني، حماية من التصيد، البريد الإلكتروني المزيف، الرسائل النصية الاحتيالية، الأمان الرقمي"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>التصيد الاحتيالي - دليل الحماية الشامل | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="cyber-awareness.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li>
+                <li class="breadcrumb-item"><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                <li class="breadcrumb-sep" aria-hidden="true">›</li>
+                <li class="breadcrumb-item"><span aria-current="page">التصيد الاحتيالي</span></li>
+            </ol>
+        </div>
+    </nav>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="cyber-awareness.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <!-- قسم المقدمة -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-badge">
+                        <i class="fas fa-fish"></i>
+                        التصيد الاحتيالي
+                    </div>
+                    <h1 class="section-title">التصيد الاحتيالي - دليل الحماية الشامل</h1>
+                    <p class="section-desc">التصيد الاحتيالي (Phishing) هو نوع من الهجمات الإلكترونية حيث يحاول المحتالون خداعك للكشف عن معلومات حساسة مثل كلمات المرور أو تفاصيل بطاقة الائتمان أو معلومات الحساب. يتظاهر المهاجمون عادةً بأنهم من منظمات موثوقة لخداع الضحايا.</p>
+                    <div class="stats-highlight">
+                        <div class="stat-item">
+                            <span class="stat-number">90%+</span>
+                            <span class="stat-label">من خروقات البيانات بسبب التصيد</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم أنواع هجمات التصيد -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        أنواع الهجمات
+                    </div>
+                    <h2 class="section-title">أنواع هجمات التصيد الاحتيالي</h2>
+                    <p class="section-desc">تعرف على الأنواع المختلفة من هجمات التصيد وكيفية التعرف عليها</p>
+                </div>
+
+                <div class="phishing-types-grid">
+                    <div class="phishing-type-card">
+                        <div class="phishing-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>التصيد عبر البريد الإلكتروني</h3>
+                        <p>رسائل بريد إلكتروني مزيفة تبدو وكأنها من مصادر موثوقة</p>
+                        <div class="phishing-examples">
+                            <span class="example-tag">رسائل بنكية مزيفة</span>
+                            <span class="example-tag">إشعارات شركات</span>
+                            <span class="example-tag">فواتير وهمية</span>
+                        </div>
+                    </div>
+
+                    <div class="phishing-type-card">
+                        <div class="phishing-icon">
+                            <i class="fas fa-sms"></i>
+                        </div>
+                        <h3>التصيد عبر الرسائل النصية (Smishing)</h3>
+                        <p>رسائل نصية احتيالية تطلب معلومات شخصية أو مالية</p>
+                        <div class="phishing-examples">
+                            <span class="example-tag">جوائز وهمية</span>
+                            <span class="example-tag">تحديثات بنكية</span>
+                            <span class="example-tag">رسائل طوارئ مزيفة</span>
+                        </div>
+                    </div>
+
+                    <div class="phishing-type-card">
+                        <div class="phishing-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>التصيد عبر الهاتف (Vishing)</h3>
+                        <p>مكالمات هاتفية من محتالين يتظاهرون بأنهم من منظمات شرعية</p>
+                        <div class="phishing-examples">
+                            <span class="example-tag">مكالمات من البنك</span>
+                            <span class="example-tag">دعم فني مزيف</span>
+                            <span class="example-tag">جهات حكومية</span>
+                        </div>
+                    </div>
+
+                    <div class="phishing-type-card">
+                        <div class="phishing-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <h3>التصيد عبر وسائل التواصل الاجتماعي</h3>
+                        <p>رسائل أو منشورات احتيالية على منصات التواصل الاجتماعي</p>
+                        <div class="phishing-examples">
+                            <span class="example-tag">عروض خاصة</span>
+                            <span class="example-tag">مسابقات وهمية</span>
+                            <span class="example-tag">حسابات مزيفة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم علامات التحذير -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-warning"></i>
+                        علامات التحذير
+                    </div>
+                    <h2 class="section-title">علامات التحذير الرئيسية</h2>
+                    <p class="section-desc">تعلم كيف تتعرف على محاولات التصيد الاحتيالي</p>
+                </div>
+
+                <div class="warning-signs-grid">
+                    <div class="warning-card">
+                        <div class="warning-icon urgent">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>طلبات عاجلة أو تهديدات</h3>
+                        <p>رسائل تخلق شعوراً بالإلحاح أو الخوف لجعلك تتصرف بسرعة دون تفكير</p>
+                        <div class="warning-examples">
+                            <div class="example-item">
+                                <i class="fas fa-times-circle text-danger"></i>
+                                "حسابك سيتم إغلاقه خلال 24 ساعة"
+                            </div>
+                            <div class="example-item">
+                                <i class="fas fa-times-circle text-danger"></i>
+                                "تم اكتشاف نشاط مشبوه، تحقق فوراً"
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="warning-card">
+                        <div class="warning-icon sensitive">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3>طلب معلومات حساسة</h3>
+                        <p>طلب كلمات المرور أو معلومات بطاقة الائتمان عبر البريد أو الرسائل</p>
+                        <div class="warning-examples">
+                            <div class="example-item">
+                                <i class="fas fa-times-circle text-danger"></i>
+                                "يرجى تأكيد كلمة المرور الخاصة بك"
+                            </div>
+                            <div class="example-item">
+                                <i class="fas fa-times-circle text-danger"></i>
+                                "نحتاج إلى تفاصيل بطاقتك الائتمانية"
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="warning-card">
+                        <div class="warning-icon suspicious">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h3>روابط وعناوين مشبوهة</h3>
+                        <p>عناوين URL تبدو مشابهة للمواقع الرسمية ولكن بها اختلافات طفيفة</p>
+                        <div class="warning-examples">
+                            <div class="example-item">
+                                <i class="fas fa-times-circle text-danger"></i>
+                                "facebook-login.com" بدلاً من "facebook.com"
+                            </div>
+                            <div class="example-item">
+                                <i class="fas fa-times-circle text-danger"></i>
+                                "استخدام HTTP بدلاً من HTTPS"
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="warning-card">
+                        <div class="warning-icon errors">
+                            <i class="fas fa-spell-check"></i>
+                        </div>
+                        <h3>أخطاء لغوية ومرئية</h3>
+                        <p>أخطاء إملائية أو قواعد نحوية أو تصميم منخفض الجودة</p>
+                        <div class="warning-examples">
+                            <div class="example-item">
+                                <i class="fas fa-times-circle text-danger"></i>
+                                "أخطاء إملائية واضحة في النص"
+                            </div>
+                            <div class="example-item">
+                                <i class="fas fa-times-circle text-danger"></i>
+                                "صور منخفضة الجودة أو شعار مشوه"
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم كيف تحمي نفسك -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        الحماية
+                    </div>
+                    <h2 class="section-title">كيف تحمي نفسك من التصيد الاحتيالي</h2>
+                    <p class="section-desc">اتبع هذه الخطوات العملية لتعزيز حمايتك</p>
+                </div>
+
+                <div class="protection-steps">
+                    <div class="step-card featured">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>تحقق دائماً من المرسل</h3>
+                            <p>افحص عنوان البريد الإلكتروني بعناية وتحقق من أنه يطابق العنوان الرسمي للشركة</p>
+                            <div class="step-tip">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>لا تثق فقط من اسم المرسل الظاهر</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step-card featured">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>مرر مؤشر الماوس فوق الروابط</h3>
+                            <p>تحقق من الرابط الفعلي الذي سيتم توجيهك إليه قبل النقر</p>
+                            <div class="step-tip">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>ابحث عن HTTPS وقفل الأمان في شريط العنوان</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step-card featured">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>لا تشارك المعلومات الحساسة</h3>
+                            <p>الشركات الموثوقة لا تطلب أبداً كلمات المرور أو معلومات حساسة عبر البريد</p>
+                            <div class="step-tip">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>إذا كنت في شك، اتصل بالشركة مباشرة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step-card featured">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>استخدم برامج مكافحة الفيروسات</h3>
+                            <p>حافظ على تحديث برنامج مكافحة الفيروسات الخاص بك</p>
+                            <div class="step-tip">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>الكثير من برامج الحماية تكشف محاولات التصيد</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step-card featured">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h3>فعّل المصادقة الثنائية</h3>
+                            <p>أضف طبقة إضافية من الحماية لحساباتك المهمة</p>
+                            <div class="step-tip">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>حتى لو سُرقت كلمة المرور، لن يتمكن المهاجم من الدخول</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم ماذا تفعل إذا وقعت ضحية -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-first-aid"></i>
+                        الاستجابة السريعة
+                    </div>
+                    <h2 class="section-title">ماذا تفعل إذا وقعت ضحية للتصيد الاحتيالي</h2>
+                    <p class="section-desc">خطوات عاجلة يجب اتخاذها فوراً</p>
+                </div>
+
+                <div class="emergency-actions">
+                    <div class="action-card urgent">
+                        <div class="action-icon">
+                            <i class="fas fa-hand-paper"></i>
+                        </div>
+                        <h3>توقف فوراً</h3>
+                        <p>توقف عن التواصل مع المحتالين ولا تقدم مزيداً من المعلومات</p>
+                    </div>
+
+                    <div class="action-card urgent">
+                        <div class="action-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3>غيّر كلمات المرور</h3>
+                        <p>قم بتغيير كلمات المرور لجميع الحسابات المتأثرة فوراً</p>
+                    </div>
+
+                    <div class="action-card urgent">
+                        <div class="action-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>اتصل بالبنك</h3>
+                        <p>إذا شاركت معلومات مالية، اتصل ببنكك أو شركة بطاقتك الائتمانية فوراً</p>
+                    </div>
+
+                    <div class="action-card">
+                        <div class="action-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <h3>أبلغ السلطات</h3>
+                        <p>أبلغ عن الحادث للجهات المختصة والمنظمة المتأثرة</p>
+                    </div>
+
+                    <div class="action-card">
+                        <div class="action-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>راقب حساباتك</h3>
+                        <p>راقب حساباتك البنكية وتقارير الائتمان بحثاً عن أي نشاط مشبوه</p>
+                    </div>
+
+                    <div class="action-card important">
+                        <div class="action-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3>تذكر: الإبلاغ مهم!</h3>
+                        <p>أبلغ عن محاولات التصيد الاحتيالي لمساعدة الآخرين على تجنب نفس المصير</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم عادات الأمان الرقمي -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-user-shield"></i>
+                        العادات الأمنية
+                    </div>
+                    <h2 class="section-title">عادات الأمان الرقمي</h2>
+                    <p class="section-desc">اتبع هذه العادات لتبقى محمياً</p>
+                </div>
+
+                <div class="habits-container">
+                    <div class="main-habit">
+                        <div class="habit-icon large">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>تذكر: فكّر قبل أن تنقر</h3>
+                        <p class="habit-description">معظم هجمات التصيد الاحتيالي تعتمد على خداعك للنقر بسرعة دون تفكير. خذ وقتك، تحقق من المرسل، افحص الروابط، وعند الشك - لا تنقر! اتصل بالشركة مباشرة من خلال القنوات الرسمية للتحقق.</p>
+                    </div>
+
+                    <div class="habits-grid">
+                        <div class="habit-item">
+                            <div class="habit-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h4>خذ وقتك</h4>
+                            <p>لا تستعجل في الاستجابة للرسائل العاجلة</p>
+                        </div>
+
+                        <div class="habit-item">
+                            <div class="habit-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h4>تحقق دائماً</h4>
+                            <p>تحقق من هوية المرسل ومصدر الرسالة</p>
+                        </div>
+
+                        <div class="habit-item">
+                            <div class="habit-icon">
+                                <i class="fas fa-link"></i>
+                            </div>
+                            <h4>افحص الروابط</h4>
+                            <p>مرر مؤشر الماوس فوق الروابط قبل النقر</p>
+                        </div>
+
+                        <div class="habit-item">
+                            <div class="habit-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h4>اتصل مباشرة</h4>
+                            <p>عند الشك، اتصل بالشركة مباشرة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+            </main>
+
+    <!-- تذييل الموقع -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                        <li><a href="tools.html">الأدوات الأمنية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="cyber-awareness.html">أدلة الحماية</a></li>
+                        <li><a href="cyber-awareness.html">فيديوهات توعوية</a></li>
+                        <li><a href="faq.html">اختبر وعيك</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            اشترك
+                        </button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">الشروط والأحكام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- أزرار عائمة محسنة -->
+    <div class="floating-buttons">
+        <button aria-label="مشاركة الموقع" class="float-btn share-btn" id="shareBtn">
+            <i class="fas fa-share-alt"></i>
+        </button>
+        <button aria-label="العودة للأعلى" class="float-btn top-btn" id="topBtn">
+            <span class="arrow-wrap">
+                <span class="arrow"></span>
+            </span>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        // إضافة تأثيرات حركية للبطاقات
+        document.addEventListener('DOMContentLoaded', function () {
+            const cards = document.querySelectorAll('.phishing-type-card, .warning-card, .step-card, .action-card');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function () {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                card.addEventListener('mouseleave', function () {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+        });
+    </script>
+
+    <style>
+        /* أنواع التصيد */
+        .phishing-types-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .phishing-type-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            color: #333;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .phishing-type-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .phishing-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color, #0F4C81);
+        }
+
+        .phishing-type-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .phishing-type-card p {
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .phishing-examples {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            justify-content: center;
+        }
+
+        .example-tag {
+            background: rgba(15, 76, 129, 0.1);
+            color: var(--primary-color, #0F4C81);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        /* علامات التحذير */
+        .warning-signs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .warning-card {
+            background: white;
+            border: 2px solid #f0f0f0;
+            border-radius: 15px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .warning-card:hover {
+            border-color: var(--primary-color, #0F4C81);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .warning-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: white;
+            background: var(--primary-color, #0F4C81);
+        }
+
+        .warning-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .warning-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .warning-examples {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .example-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.8rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        /* خطوات الحماية */
+        .protection-steps {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .step-card.featured {
+            background: white;
+            border: 2px solid #e0e0e0;
+            color: #333;
+            border-radius: 15px;
+            padding: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .step-card.featured:hover {
+            transform: translateX(10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .step-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--primary-color, #0F4C81);
+            min-width: 80px;
+            text-align: center;
+        }
+
+        .step-content h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: #333;
+        }
+
+        .step-content p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .step-tip {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: rgba(15, 76, 129, 0.1);
+            color: var(--primary-color, #0F4C81);
+            padding: 0.8rem;
+            border-radius: 8px;
+        }
+
+        /* الإجراءات الطارئة */
+        .emergency-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .action-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .action-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .action-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1.5rem;
+            color: white;
+            background: var(--primary-color, #0F4C81);
+        }
+
+        .action-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .action-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* العادات الأمنية */
+        .habits-container {
+            margin-top: 3rem;
+        }
+
+        .main-habit {
+            background: white;
+            border: 2px solid #e0e0e0;
+            color: #333;
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .habit-icon.large {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color, #0F4C81);
+        }
+
+        .main-habit h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        .habit-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #666;
+        }
+
+        .habits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .habit-item {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .habit-item:hover {
+            border-color: var(--primary-color, #0F4C81);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .habit-item .habit-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin: 0 auto 1rem;
+        }
+
+        .habit-item h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+            color: #333;
+        }
+
+        .habit-item p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        
+        /* الإحصائيات */
+        .stats-highlight {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .stat-item {
+            background: white;
+            border: 2px solid #e0e0e0;
+            padding: 1.5rem 2rem;
+            border-radius: 15px;
+            text-align: center;
+            color: #333;
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color, #0F4C81);
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: #666;
+        }
+
+        /* الاستجابة للشاشات المختلفة */
+        @media (max-width: 768px) {
+            .phishing-types-grid,
+            .warning-signs-grid,
+            .emergency-actions,
+            .resources-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .step-card.featured {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .step-number {
+                min-width: auto;
+            }
+
+            .call-to-action-section {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .main-habit {
+                padding: 2rem;
+            }
+
+            .habit-icon.large {
+                font-size: 3rem;
+            }
+
+            .main-habit h3 {
+                font-size: 1.5rem;
+            }
+
+            .habits-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .habits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .phishing-type-card,
+            .warning-card,
+            .action-card,
+            .habit-item {
+                padding: 1.5rem;
+            }
+
+            .step-card.featured {
+                padding: 1.5rem;
+            }
+
+            .call-to-action-section {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</body>
+
+</html>

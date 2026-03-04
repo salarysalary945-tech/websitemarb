@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي - دليل شامل لأمان الأطفال على الإنترنت. تعلم كيف تحمي أطفالك من التهديدات الرقمية"
+        name="description" />
+    <meta
+        content="أمان الأطفال، حماية الأطفال، التنمر الإلكتروني، المحتوى غير الملائم، الأبوة الرقمية، التوعية الأمنية"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>أمان الأطفال | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="cyber-awareness.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li>
+                <li class="breadcrumb-item"><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                <li class="breadcrumb-sep" aria-hidden="true">›</li>
+                <li class="breadcrumb-item"><span aria-current="page">أمان الأطفال</span></li>
+            </ol>
+        </div>
+    </nav>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="cyber-awareness.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <!-- قسم المقدمة -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-badge">
+                        <i class="fas fa-child"></i>
+                        حماية الأجيال
+                    </div>
+                    <h1 class="section-title">أمان الأطفال على الإنترنت</h1>
+                    <p class="section-desc">دليل شامل للآباء والمربين لحماية أطفالهم في العالم الرقمي. تعلم كيف تخلق بيئة آمنة لأطفالك عبر الإنترنت.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الأهمية -->
+        <section class="section">
+            <div class="container">
+                <div class="importance-section">
+                    <div class="importance-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="importance-content">
+                        <h2>لماذا أمان الأطفال الإلكتروني مهم؟</h2>
+                        <p>في عصر الإنترنت والأجهزة الذكية، أصبح الأطفال أكثر عرضة للمخاطر الإلكترونية من أي وقت مضى. من التنمر الإلكتروني إلى المحتوى غير الملائم والمفترسين عبر الإنترنت، التهديدات متعددة ومتطورة. حماية أطفالنا تتطلب يقظة مستمرة وتعليماً مناسباً.</p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number">70%</span>
+                                <span class="stat-label">من الأطفال تعرضوا لمحتوى غير مناسب</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">40%</span>
+                                <span class="stat-label">تعرضوا للتنمر الإلكتروني</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">25%</span>
+                                <span class="stat-label">تواصلوا مع غرباء خطيرين</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التهديدات -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        التهديدات الرئيسية
+                    </div>
+                    <h2 class="section-title">التهديدات الرئيسية التي تواجه الأطفال</h2>
+                    <p class="section-desc">تعرف على المخاطر الشائعة وكيفية حماية أطفالك منها</p>
+                </div>
+                <div class="threats-grid">
+                    <div class="threat-card">
+                        <div class="threat-icon cyberbullying">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                        <h3>التنمر الإلكتروني</h3>
+                        <p>المضايقات والإساءة المتعمدة عبر المنصات الرقمية، 包括 الشتائم والتهديدات ونشر الشائعات.</p>
+                        <div class="threat-signs">
+                            <h4>علامات التنمر:</h4>
+                            <ul>
+                                <li>تغير مفاجئ في السلوك</li>
+                                <li>تجنب استخدام الأجهزة الإلكترونية</li>
+                                <li>انخفاض الثقة بالنفس</li>
+                                <li>صعوبات في النوم</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="threat-card">
+                        <div class="threat-icon inappropriate">
+                            <i class="fas fa-ban"></i>
+                        </div>
+                        <h3>المحتوى غير الملائم</h3>
+                        <p>التعرض لمواد عنيفة أو جنسية أو غير مناسبة للأطفال عبر الإنترنت.</p>
+                        <div class="threat-signs">
+                            <h4>أنواع المحتوى:</h4>
+                            <ul>
+                                <li>محتوى عنيف أو مخيف</li>
+                                <li>مواد إباحية</li>
+                                <li>خطاب كراهية</li>
+                                <li>محتوى يشجع على السلوكيات الخطرة</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="threat-card">
+                        <div class="threat-icon predators">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <h3>الغرباء والمفترسون</h3>
+                        <p>محاولات التواصل من أشخاص مجهولين بنوايا سيئة لاستغلال الأطفال.</p>
+                        <div class="threat-signs">
+                            <h4>علامات الخطر:</h4>
+                            <ul>
+                                <li>سرية في استخدام الإنترنت</li>
+                                <li>تلقي هدايا من مجهولين</li>
+                                <li>مكالمات طويلة مع غرباء</li>
+                                <li>تغير في عادات التصفح</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="threat-card">
+                        <div class="threat-icon privacy">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3>سرقة الهوية ومشاركة البيانات</h3>
+                        <p>المخاطر المتعلقة بمشاركة المعلومات الشخصية التي يمكن استخدامها بشكل ضار.</p>
+                        <div class="threat-signs">
+                            <h4>معلومات خطرة:</h4>
+                            <ul>
+                                <li>الاسم والعنوان الكامل</li>
+                                <li>رقم الهاتف</li>
+                                <li>معلومات المدرسة</li>
+                                <li>صور شخصية خاصة</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الحماية -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        استراتيجيات الحماية
+                    </div>
+                    <h2 class="section-title">كيف تحمي أطفالك عبر الإنترنت</h2>
+                    <p class="section-desc">استراتيجيات عملية لتعزيز الأمان الرقمي لأطفالك</p>
+                </div>
+                <div class="protection-steps">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>التواصل المفتوح</h3>
+                            <p>شجع أطفالك على التحدث عن تجاربهم عبر الإنترنت دون خوف من العقاب. كن مستعداً للاستماع والفهم.</p>
+                            <div class="step-tips">
+                                <h4>نصائح:</h4>
+                                <ul>
+                                    <li>خصص وقتاً منتظماً للحديث عن استخدام الإنترنت</li>
+                                    <li>اسأل عن أصدقائهم عبر الإنترنت</li>
+                                    <li>شاركهم تجاربك الإيجابية والسلبية</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>وضع القواعد الواضحة</h3>
+                            <p>حدد قواعد واضحة لاستخدام الأجهزة الإلكترونية والوقت المسموح به.</p>
+                            <div class="step-tips">
+                                <h4>قواعد مقترحة:</h4>
+                                <ul>
+                                    <li>لا أجهزة في غرفة النوم</li>
+                                    <li>وقت محدد للاستخدام اليومي</li>
+                                    <li>مواقع وتطبيقات مسموح بها فقط</li>
+                                    <li>مراجعة دورية للنشاط</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>استخدام أدوات الرقابة الأبوية</h3>
+                            <p>استفد من الأدوات المتاحة لمراقبة وتقييد الوصول إلى المحتوى غير المناسب.</p>
+                            <div class="step-tips">
+                                <h4>أدوات موصى بها:</h4>
+                                <ul>
+                                    <li>Google Family Link</li>
+                                    <li>Apple Screen Time</li>
+                                    <li>Microsoft Family Safety</li>
+                                    <li>Kaspersky Safe Kids</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>تعليم الخصوصية والأمان</h3>
+                            <p>علم أطفالك أهمية حماية معلوماتهم الشخصية وعدم مشاركتها مع الغرباء.</p>
+                            <div class="step-tips">
+                                <h4>مفاهيم أساسية:</h4>
+                                <ul>
+                                    <li>عدم مشاركة كلمات المرور</li>
+                                    <li>استخدام إعدادات الخصوصية</li>
+                                    <li>تجنب قبول طلبات الصداقة من الغرباء</li>
+                                    <li>التفكير قبل النشر</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الطوارئ -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-exclamation-circle"></i>
+                        التعامل مع الطوارئ
+                    </div>
+                    <h2 class="section-title">ماذا تفعل إذا تعرض طفلك للخطر</h2>
+                    <p class="section-desc">خطوات عاجلة للتعامل مع الحوادث الإلكترونية</p>
+                </div>
+                <div class="emergency-steps">
+                    <div class="emergency-card">
+                        <div class="emergency-icon calm">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>حافظ على الهدوء واستمع</h3>
+                        <p>تحدث مع طفلك بهدوء واستمع لما حدث دون إلقاء اللوم. طمئنه بأنك معه وستحميه.</p>
+                        <div class="emergency-actions">
+                            <h4>ماذا تفعل:</h4>
+                            <ul>
+                                <li>شجع طفلك على التحدث بصراحة</li>
+                                <li>أظهر تفهمك ودعمك</li>
+                                <li>تجنب ردود الفعل الغاضبة</li>
+                                <li>أكد أنه لم يخطئ بطلب المساعدة</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="emergency-card">
+                        <div class="emergency-icon document">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3>وثّق الأدلة</h3>
+                        <p>احفظ لقطات شاشة وسجلات للرسائل أو المحتوى المسيء كدليل للبلاغ.</p>
+                        <div class="emergency-actions">
+                            <h4>كيف توثق:</h4>
+                            <ul>
+                                <li>التقط لقطات شاشة للمحادثات</li>
+                                <li>احفظ الروابط والملفات</li>
+                                <li>سجل التواريخ والأوقات</li>
+                                <li>احتفظ بنسخ احتياطية</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="emergency-card">
+                        <div class="emergency-icon report">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <h3>أبلغ المنصة والسلطات</h3>
+                        <p>أبلغ عن المحتوى أو الحساب المسيء، واتصل بالجهات المختصة إذا لزم الأمر.</p>
+                        <div class="emergency-actions">
+                            <h4>خطوات البلاغ:</h4>
+                            <ul>
+                                <li>استخدم أدوات البلاغ في المنصة</li>
+                                <li>احظر الحسابات المسيئة</li>
+                                <li>اتصل بالشرطة إذا لزم الأمر</li>
+                                <li>اطب مساعدة من مختصين</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم نصائح إضافية -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-lightbulb"></i>
+                        نصائح إضافية
+                    </div>
+                    <h2 class="section-title">نصائح إضافية للآباء</h2>
+                    <p class="section-desc">اتبع هذه النصائح لتوفير بيئة رقمية آمنة</p>
+                </div>
+                <div class="additional-tips">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>كن قدوة حسنة</h3>
+                        <p>أطفالنا يتعلمون منا. مارس عادات الإنترنت الآمنة بنفسك.</p>
+                        <div class="tip-examples">
+                            <span class="example-tag">لا تستخدم الهاتف أثناء القيادة</span>
+                            <span class="example-tag">احترم خصوصية الآخرين</span>
+                            <span class="example-tag">تحقق من المصادر قبل المشاركة</span>
+                        </div>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>التعليم المستمر</h3>
+                        <p>ابق على اطلاع بأحدث التطبيقات والتهديدات وشارك المعرفة مع أطفالك.</p>
+                        <div class="tip-examples">
+                            <span class="example-tag">تابع التطبيقات الجديدة</span>
+                            <span class="example-tag">شارك في ورش عمل</span>
+                            <span class="example-tag">اقرأ عن الأمن الرقمي</span>
+                        </div>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>الدعم متاح دائماً</h3>
+                        <p>إذا كنت قلقاً بشأن أمان طفلك الإلكتروني، لا تتردد في طلب المساعدة من المختصين.</p>
+                        <div class="tip-examples">
+                            <span class="example-tag">خطوط المساعدة المتخصصة</span>
+                            <span class="example-tag">استشاريون نفسيون</span>
+                            <span class="example-tag">منظمات حماية الطفولة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل الموقع -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                        <li><a href="tools.html">الأدوات الأمنية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="cyber-awareness.html">أدلة الحماية</a></li>
+                        <li><a href="cyber-awareness.html">فيديوهات توعوية</a></li>
+                        <li><a href="faq.html">اختبر وعيك</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            اشترك
+                        </button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">الشروط والأحكام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- أزرار عائمة محسنة -->
+    <div class="floating-buttons">
+        <button aria-label="مشاركة الموقع" class="float-btn share-btn" id="shareBtn">
+            <i class="fas fa-share-alt"></i>
+        </button>
+        <button aria-label="العودة للأعلى" class="float-btn top-btn" id="topBtn">
+            <span class="arrow-wrap">
+                <span class="arrow"></span>
+            </span>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+
+    <style>
+        /* قسم الأهمية */
+        .importance-section {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 3rem 0;
+        }
+
+        .importance-icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            flex-shrink: 0;
+        }
+
+        .importance-content {
+            flex: 1;
+        }
+
+        .importance-content h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        .importance-content p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(15, 76, 129, 0.1);
+            border-radius: 15px;
+            border: 2px solid rgba(15, 76, 129, 0.2);
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        /* بطاقات التهديدات */
+        .threats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .threat-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .threat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .threat-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .threat-icon.cyberbullying {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+        }
+
+        .threat-icon.inappropriate {
+            background: linear-gradient(135deg, #f39c12, #e67e22);
+        }
+
+        .threat-icon.predators {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+
+        .threat-icon.privacy {
+            background: linear-gradient(135deg, #9b59b6, #8e44ad);
+        }
+
+        .threat-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .threat-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .threat-signs {
+            background: rgba(15, 76, 129, 0.05);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        .threat-signs h4 {
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 0.8rem;
+            font-size: 1rem;
+        }
+
+        .threat-signs ul {
+            margin: 0;
+            padding-right: 1.5rem;
+        }
+
+        .threat-signs li {
+            margin-bottom: 0.5rem;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        /* خطوات الحماية */
+        .protection-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .step-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .step-content p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .step-tips {
+            background: rgba(15, 76, 129, 0.1);
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .step-tips h4 {
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 0.8rem;
+            font-size: 1rem;
+        }
+
+        .step-tips ul {
+            margin: 0;
+            padding-right: 1.5rem;
+        }
+
+        .step-tips li {
+            margin-bottom: 0.5rem;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        /* بطاقات الطوارئ */
+        .emergency-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .emergency-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .emergency-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .emergency-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .emergency-icon.calm {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+        }
+
+        .emergency-icon.document {
+            background: linear-gradient(135deg, #2ecc71, #27ae60);
+        }
+
+        .emergency-icon.report {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+
+        .emergency-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .emergency-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .emergency-actions {
+            background: rgba(15, 76, 129, 0.05);
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .emergency-actions h4 {
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 0.8rem;
+            font-size: 1rem;
+        }
+
+        .emergency-actions ul {
+            margin: 0;
+            padding-right: 1.5rem;
+        }
+
+        .emergency-actions li {
+            margin-bottom: 0.5rem;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        /* نصائح إضافية */
+        .additional-tips {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .tip-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .tip-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .tip-card .tip-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .tip-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .tip-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .tip-examples {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .example-tag {
+            background: rgba(15, 76, 129, 0.1);
+            color: var(--primary-color, #0F4C81);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        /* الاستجابة للشاشات المختلفة */
+        @media (max-width: 768px) {
+            .importance-section {
+                flex-direction: column;
+                text-align: center;
+                gap: 2rem;
+            }
+
+            .importance-icon {
+                margin: 0 auto;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .threats-grid,
+            .protection-steps,
+            .emergency-steps,
+            .additional-tips {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .step-card {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .step-number {
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .importance-section,
+            .threat-card,
+            .step-card,
+            .emergency-card,
+            .tip-card,
+            .resource-card {
+                padding: 1.5rem;
+            }
+
+            .importance-icon {
+                width: 80px;
+                height: 80px;
+                font-size: 3rem;
+            }
+
+            .threat-icon,
+            .emergency-icon,
+            .tip-card .tip-icon,
+            .resource-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</body>
+
+</html>

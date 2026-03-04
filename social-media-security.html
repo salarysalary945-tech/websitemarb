@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي - دليل شامل لحماية حسابات وسائل التواصل الاجتماعي. تعلم كيفية تأمين فيسبوك، تويتر، انستغرام وغيرها"
+        name="description" />
+    <meta
+        content="حماية وسائل التواصل الاجتماعي، أمن فيسبوك، خصوصية انستغرام، أمان تويتر، المصادقة الثنائية، كلمات المرور"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>حماية وسائل التواصل الاجتماعي | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="cyber-awareness.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li>
+                <li class="breadcrumb-item"><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                <li class="breadcrumb-sep" aria-hidden="true">›</li>
+                <li class="breadcrumb-item"><span aria-current="page">حماية وسائل التواصل الاجتماعي</span></li>
+            </ol>
+        </div>
+    </nav>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="cyber-awareness.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <!-- قسم المقدمة -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-badge">
+                        <i class="fas fa-share-alt"></i>
+                        حماية وسائل التواصل الاجتماعي
+                    </div>
+                    <h1 class="section-title">حماية حسابات وسائل التواصل الاجتماعي</h1>
+                    <p class="section-desc">في عصرنا الرقمي الحالي، أصبحت منصات التواصل الاجتماعي جزءاً لا يتجزأ من حياتنا اليومية. نتشارك لحظاتنا، نتواصل مع الأحباء، ونبني شبكات مهنية. ومع ذلك، تحتوي هذه المنصات على كميات هائلة من المعلومات الشخصية التي يمكن استغلالها إذا لم تتم حمايتها بشكل صحيح.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم لماذا هذا الدليل مهم -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-info-circle"></i>
+                        الأهمية
+                    </div>
+                    <h2 class="section-title">لماذا هذا الدليل مهم؟</h2>
+                    <p class="section-desc">يزودك هذا الدليل بالمعرفة والأدوات العملية لحماية حساباتك على وسائل التواصل الاجتماعي، والحفاظ على خصوصيتك، والتعرف على التهديدات الشائعة والرد عليها.</p>
+                </div>
+                
+                <div class="importance-grid">
+                    <div class="importance-card">
+                        <div class="importance-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h3>حماية الهوية الرقمية</h3>
+                        <p>منع انتحال شخصيتك واستخدام معلوماتك بشكل غير مصرح به</p>
+                    </div>
+                    <div class="importance-card">
+                        <div class="importance-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3>خصوصية البيانات</h3>
+                        <p>التحكم الكامل في من يمكنه رؤية معلوماتك ومنشوراتك</p>
+                    </div>
+                    <div class="importance-card">
+                        <div class="importance-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>حماية الأصدقاء</h3>
+                        <p>منع انتشار التهديدات من خلال حسابك إلى شبكتك الاجتماعية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم قائمة التحقق -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-check-list"></i>
+                        قائمة التحقق
+                    </div>
+                    <h2 class="section-title">قائمة التحقق من أمان وسائل التواصل الاجتماعي</h2>
+                    <p class="section-desc">8 خطوات أساسية لحماية حساباتك</p>
+                </div>
+
+                <div class="checklist-grid">
+                    <div class="checklist-item">
+                        <div class="checklist-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="checklist-content">
+                            <h3>تفعيل المصادقة الثنائية</h3>
+                            <p>أضف طبقة إضافية من الأمان لمنع الوصول غير المصرح به</p>
+                            <div class="checklist-status">
+                                <span class="priority high">أولوية عالية</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checklist-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <div class="checklist-content">
+                            <h3>استخدام كلمات مرور قوية وفريدة</h3>
+                            <p>أنشئ كلمات مرور معقدة مختلفة لكل منصة</p>
+                            <div class="checklist-status">
+                                <span class="priority high">أولوية عالية</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checklist-icon">
+                            <i class="fas fa-eye-slash"></i>
+                        </div>
+                        <div class="checklist-content">
+                            <h3>مراجعة إعدادات الخصوصية</h3>
+                            <p>تحكم في من يمكنه رؤية منشوراتك ومعلوماتك الشخصية</p>
+                            <div class="checklist-status">
+                                <span class="priority medium">أولوية متوسطة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checklist-icon">
+                            <i class="fas fa-plug"></i>
+                        </div>
+                        <div class="checklist-content">
+                            <h3>مراجعة التطبيقات المتصلة</h3>
+                            <p>أزل التطبيقات التي لم تعد تستخدمها أو تثق بها</p>
+                            <div class="checklist-status">
+                                <span class="priority medium">أولوية متوسطة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checklist-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="checklist-content">
+                            <h3>تعطيل مشاركة الموقع</h3>
+                            <p>أوقف وسم الموقع التلقائي في المنشورات</p>
+                            <div class="checklist-status">
+                                <span class="priority medium">أولوية متوسطة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checklist-icon">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                        <div class="checklist-content">
+                            <h3>كن انتقائياً مع طلبات الصداقة</h3>
+                            <p>اقبل الطلبات فقط من الأشخاص الذين تعرفهم بالفعل</p>
+                            <div class="checklist-status">
+                                <span class="priority low">أولوية منخفضة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checklist-icon">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="checklist-content">
+                            <h3>مراجعة الصور الموسومة</h3>
+                            <p>تحكم في الصور التي تظهر على ملفك الشخصي</p>
+                            <div class="checklist-status">
+                                <span class="priority low">أولوية منخفضة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checklist-icon">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <div class="checklist-content">
+                            <h3>فحص نشاط تسجيل الدخول</h3>
+                            <p>راقب محاولات تسجيل الدخول المشبوهة</p>
+                            <div class="checklist-status">
+                                <span class="priority high">أولوية عالية</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم النصائح الأساسية -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-lightbulb"></i>
+                        نصائح سريعة
+                    </div>
+                    <h2 class="section-title">8 نصائح أساسية لأمان وسائل التواصل</h2>
+                    <p class="section-desc">نصائح سريعة وقابلة للتطبيق لحماية حساباتك على الفور</p>
+                </div>
+
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-number">1</div>
+                        <div class="tip-content">
+                            <h3>كلمات مرور قوية</h3>
+                            <p>استخدم 12 حرفاً أو أكثر مع أحرف كبيرة وصغيرة وأرقام ورموز. لا تعيد استخدام كلمات المرور أبداً.</p>
+                            <div class="tip-icon">
+                                <i class="fas fa-key"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">2</div>
+                        <div class="tip-content">
+                            <h3>المصادقة الثنائية</h3>
+                            <p>فعّل المصادقة الثنائية على جميع الحسابات. استخدم تطبيقات المصادقة بدلاً من الرسائل النصية عندما يكون ذلك ممكناً.</p>
+                            <div class="tip-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">3</div>
+                        <div class="tip-content">
+                            <h3>الخصوصية أولاً</h3>
+                            <p>راجع إعدادات الخصوصية شهرياً. حدد من يمكنه رؤية منشوراتك ومعلوماتك الشخصية.</p>
+                            <div class="tip-icon">
+                                <i class="fas fa-eye-slash"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">4</div>
+                        <div class="tip-content">
+                            <h3>تحقق من الطلبات</h3>
+                            <p>كن حذراً من طلبات الصداقة من الغرباء أو الحسابات المكررة للأشخاص الذين تعرفهم.</p>
+                            <div class="tip-icon">
+                                <i class="fas fa-user-friends"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">5</div>
+                        <div class="tip-content">
+                            <h3>فحص الروابط</h3>
+                            <p>مرر مؤشر الماوس فوق الروابط قبل النقر. كن متشككاً في عناوين URL المختصرة من مصادر غير معروفة.</p>
+                            <div class="tip-icon">
+                                <i class="fas fa-link"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">6</div>
+                        <div class="tip-content">
+                            <h3>أمان الموقع</h3>
+                            <p>عطّل خدمات الموقع. لا تشارك موقعك في الوقت الفعلي أو خطط السفر علناً أبداً.</p>
+                            <div class="tip-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">7</div>
+                        <div class="tip-content">
+                            <h3>أذونات التطبيقات</h3>
+                            <p>راجع التطبيقات المتصلة ربع سنوياً. أزل التطبيقات التي لم تعد تستخدمها أو تثق بها.</p>
+                            <div class="tip-icon">
+                                <i class="fas fa-plug"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">8</div>
+                        <div class="tip-content">
+                            <h3>تنبيهات تسجيل الدخول</h3>
+                            <p>فعّل إشعارات تسجيل الدخول. تصرف فوراً إذا تلقيت تنبيهات لنشاط غير معروف.</p>
+                            <div class="tip-icon">
+                                <i class="fas fa-bell"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="call-to-action">
+                    <div class="cta-content">
+                        <h3>ابدأ اليوم!</h3>
+                        <p>لا تنتظر حتى يتم اختراق حسابك. قم بتنفيذ هذه النصائح الآن لحماية معلوماتك الشخصية وخصوصيتك على الإنترنت.</p>
+                    </div>
+                    <button class="btn btn-primary btn-large" onclick="scrollToSection('step-by-step')">
+                        <i class="fas fa-arrow-left"></i>
+                        ابدأ الحماية الآن
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الدليل خطوة بخطوة -->
+        <section class="section section-alt" id="step-by-step">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-list-ol"></i>
+                        دليل عملي
+                    </div>
+                    <h2 class="section-title">دليل تأمين حساباتك خطوة بخطوة</h2>
+                    <p class="section-desc">تعليمات تفصيلية لتأمين حساباتك على كل منصة</p>
+                </div>
+
+                <div class="platforms-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="facebook">فيسبوك</button>
+                        <button class="tab-btn" data-tab="twitter">تويتر</button>
+                        <button class="tab-btn" data-tab="instagram">انستغرام</button>
+                        <button class="tab-btn" data-tab="tiktok">تيك توك</button>
+                        <button class="tab-btn" data-tab="snapchat">سناب شات</button>
+                        <button class="tab-btn" data-tab="whatsapp">واتساب</button>
+                        <button class="tab-btn" data-tab="telegram">تيليجرام</button>
+                    </div>
+
+                    <div class="tab-content">
+                        <!-- فيسبوك -->
+                        <div class="tab-pane active" id="facebook">
+                            <div class="platform-guide">
+                                <div class="platform-header">
+                                    <div class="platform-icon">
+                                        <i class="fab fa-facebook"></i>
+                                    </div>
+                                    <h3>دليل تأمين فيسبوك</h3>
+                                    <p>5 خطوات لحماية حسابك </p>
+                                </div>
+
+                                <div class="steps-list">
+                                    <div class="step-item">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h4>الوصول إلى الإعدادات</h4>
+                                            <p>انقر على أيقونة القائمة (☰) ← الإعدادات والخصوصية ← الإعدادات</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-lightbulb"></i>
+                                                <span>نصيحة: يمكنك الوصول إلى الإعدادات بسرعة من خلال الرابط facebook.com/settings</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h4>تفعيل المصادقة الثنائية</h4>
+                                            <p>الأمان وتسجيل الدخول ← المصادقة الثنائية ← اختر تطبيق المصادقة</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-shield-alt"></i>
+                                                <span>نوصي باستخدام Google Authenticator أو Authy بدلاً من الرسائل النصية</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h4>مراجعة إعدادات الخصوصية</h4>
+                                            <p>الخصوصية ← من يمكنه رؤية ما تشاركه ← اضبط على "الأصدقاء" أو "أنا فقط"</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-eye-slash"></i>
+                                                <span>افحص إعدادات الملف الشخصي، المنشورات، والصور بشكل منفصل</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h4>فحص التطبيقات والمواقع</h4>
+                                            <p>التطبيقات والمواقع ← مراجعة التطبيقات النشطة ← إزالة المشبوهة منها</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-plug"></i>
+                                                <span>أزل أي تطبيق لم تستخدمه لأكثر من 6 أشهر</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">5</div>
+                                        <div class="step-content">
+                                            <h4>تفعيل تنبيهات تسجيل الدخول</h4>
+                                            <p>الأمان وتسجيل الدخول ← احصل على تنبيهات حول عمليات تسجيل دخول غير معروفة</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-bell"></i>
+                                                <span>فعّل التنبيهات عبر البريد الإلكتروني والرسائل النصية</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="platform-summary">
+                                    <h4>جاهز لتأمين حسابك على فيسبوك؟</h4>
+                                    <p>اتبع هذه الخطوات الآن لتحسين أمان حسابك بشكل كبير</p>
+                                    <button class="btn btn-primary" onclick="markAsCompleted('facebook')">
+                                        <i class="fas fa-check"></i>
+                                        أكملت تأمين فيسبوك
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- تويتر -->
+                        <div class="tab-pane" id="twitter">
+                            <div class="platform-guide">
+                                <div class="platform-header">
+                                    <div class="platform-icon">
+                                        <i class="fab fa-twitter"></i>
+                                    </div>
+                                    <h3>دليل تأمين تويتر</h3>
+                                    <p>5 خطوات لحماية حسابك </p>
+                                </div>
+
+                                <div class="steps-list">
+                                    <div class="step-item">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h4>الوصول إلى الإعدادات</h4>
+                                            <p>انقر على صورة الملف الشخصي ← الإعدادات والخصوصية ← الأمان والحساب</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-lightbulb"></i>
+                                                <span>يمكنك الوصول مباشرة من twitter.com/settings/security</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h4>تفعيل المصادقة الثنائية</h4>
+                                            <p>الأمان ← المصادقة الثنائية ← إعداد ← اختر تطبيق المصادقة</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-shield-alt"></i>
+                                                <span>تويتر يوفر أيضاً مفاتيح أمان مادية للحماية الإضافية</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h4>حماية التغريدات</h4>
+                                            <p>الخصوصية والأمان ← حماية التغريدات ← تفعيل</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-lock"></i>
+                                                <span>هذا يجعل تغريداتك مرئية فقط لمتابعيك المعتمدين</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h4>مراجعة التطبيقات المتصلة</h4>
+                                            <p>الأمان والحساب ← التطبيقات والجلسات ← إدارة التطبيقات المتصلة</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-plug"></i>
+                                                <span>تحقق من الجلسات النشطة وأوقف أي جلسة غير معروفة</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">5</div>
+                                        <div class="step-content">
+                                            <h4>تفعيل التحقق من الهوية</h4>
+                                            <p>الحساب ← التحقق من الهوية ← طلب الشارة الزرقاء</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-check-circle"></i>
+                                                <span>الحساب المتحقق يضيف طبقة إضافية من المصداقية والحماية</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="platform-summary">
+                                    <h4>جاهز لتأمين حسابك على تويتر؟</h4>
+                                    <p>اتبع هذه الخطوات الآن لتحسين أمان حسابك بشكل كبير</p>
+                                    <button class="btn btn-primary" onclick="markAsCompleted('twitter')">
+                                        <i class="fas fa-check"></i>
+                                        أكملت تأمين تويتر
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- انستغرام -->
+                        <div class="tab-pane" id="instagram">
+                            <div class="platform-guide">
+                                <div class="platform-header">
+                                    <div class="platform-icon">
+                                        <i class="fab fa-instagram"></i>
+                                    </div>
+                                    <h3>دليل تأمين انستغرام</h3>
+                                    <p>5 خطوات لحماية حسابك </p>
+                                </div>
+
+                                <div class="steps-list">
+                                    <div class="step-item">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h4>الوصول إلى الإعدادات</h4>
+                                            <p>الملف الشخصي ← أيقونة القائمة (☰) ← الإعدادات ← الخصوصية والأمان</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-lightbulb"></i>
+                                                <span>الإعدادات متاحة فقط من تطبيق الهاتف المحمول</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h4>تفعيل المصادقة الثنائية</h4>
+                                            <p>الأمان ← المصادقة الثنائية ← تفعيل</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-shield-alt"></i>
+                                                <span>انستغرام يتطلب تطبيق مصادقة تابع لجهة خارجية</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h4>جعل الحساب خاص</h4>
+                                            <p>الخصوصية ← حساب خاص ← تفعيل</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-lock"></i>
+                                                <span>فقط المتابعون المقبولون يمكنهم رؤية منشوراتك</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h4>التحكم في القصص واللايف</h4>
+                                            <p>الخصوصية ← التحكم في القصص ← إخفاء القصص من</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-video"></i>
+                                                <span>يمكنك تحديد من يرى قصصك وبثك المباشر</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">5</div>
+                                        <div class="step-content">
+                                            <h4>مراجعة النشاط</h4>
+                                            <p>الأمان ← نشاط تسجيل الدخول ← مراجعة جميع الجلسات</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-history"></i>
+                                                <span>أوقف أي جلسة نشطة من أجهزة لا تملكها</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="platform-summary">
+                                    <h4>جاهز لتأمين حسابك على انستغرام؟</h4>
+                                    <p>اتبع هذه الخطوات الآن لتحسين أمان حسابك بشكل كبير</p>
+                                    <button class="btn btn-primary" onclick="markAsCompleted('instagram')">
+                                        <i class="fas fa-check"></i>
+                                        أكملت تأمين انستغرام
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- تيك توك -->
+                        <div class="tab-pane" id="tiktok">
+                            <div class="platform-guide">
+                                <div class="platform-header">
+                                    <div class="platform-icon">
+                                        <i class="fab fa-tiktok"></i>
+                                    </div>
+                                    <h3>دليل تأمين تيك توك</h3>
+                                    <p>5 خطوات لحماية حسابك </p>
+                                </div>
+
+                                <div class="steps-list">
+                                    <div class="step-item">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h4>الوصول إلى الإعدادات</h4>
+                                            <p>الملف الشخصي ← أيقونة القائمة (☰) ← الإعدادات والخصوصية</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-lightbulb"></i>
+                                                <span>ركز على قسم الخصوصية والأمان</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h4>تفعيل المصادقة الثنائية</h4>
+                                            <p>الأمان ← المصادقة الثنائية ← تفعيل</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-shield-alt"></i>
+                                                <span>استخدم تطبيق مصادقة موثوق مثل Google Authenticator</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h4>جعل الحساب خاص</h4>
+                                            <p>الخصوصية ← حساب خاص ← تفعيل</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-lock"></i>
+                                                <span>فقط المتابعون المقبولون يمكنهم رؤية فيديوهاتك</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h4>التحكم في التعليقات</h4>
+                                            <p>الخصوصية ← من يمكنه التعليق ← الأصدقاء أو لا أحد</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-comment"></i>
+                                                <span>يمكنك فلترة التعليقات حسب الكلمات المفتاحية</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">5</div>
+                                        <div class="step-content">
+                                            <h4>مراجعة الأجهزة المتصلة</h4>
+                                            <p>الأمان ← إدارة الأجهزة ← إزالة الأجهزة غير المعروفة</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-mobile-alt"></i>
+                                                <span>أوقف تسجيل الدخول من الأجهزة التي لا تستخدمها</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="platform-summary">
+                                    <h4>جاهز لتأمين حسابك على تيك توك؟</h4>
+                                    <p>اتبع هذه الخطوات الآن لتحسين أمان حسابك </p>
+                                    <button class="btn btn-primary" onclick="markAsCompleted('tiktok')">
+                                        <i class="fas fa-check"></i>
+                                        أكملت تأمين تيك توك
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- سناب شات -->
+                        <div class="tab-pane" id="snapchat">
+                            <div class="platform-guide">
+                                <div class="platform-header">
+                                    <div class="platform-icon">
+                                        <i class="fab fa-snapchat"></i>
+                                    </div>
+                                    <h3>دليل تأمين سناب شات</h3>
+                                    <p>5 خطوات لحماية حسابك </p>
+                                </div>
+
+                                <div class="steps-list">
+                                    <div class="step-item">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h4>الوصول إلى الإعدادات</h4>
+                                            <p>انقر على أيقونة الملف الشخصي ← عجلة الإعدادات (⚙️)</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-lightbulb"></i>
+                                                <span>ركز على قسم "إدارة حسابي"</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h4>تفعيل التحقق بخطوتين</h4>
+                                            <p>إدارة حسابي ← التحقق بخطوتين ← تفعيل</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-shield-alt"></i>
+                                                <span>سناب شات يوفر التحقق عبر SMS أو تطبيق المصادقة</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h4>التحكم في من يمكنني الاتصال به</h4>
+                                            <p>من يمكنني الاتصال به ← تخصيص الإعدادات</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-user-friends"></i>
+                                                <span>حدد من يمكنه إرسال سنابات ورسائل</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h4>إخفاء خرائط سناب</h4>
+                                            <p>رؤية موقعي ← وضع وضع الأشباح</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-map"></i>
+                                                <span>هذا يمنع الآخرين من رؤية موقعك الحالي</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">5</div>
+                                        <div class="step-content">
+                                            <h4>مراجعة الأجهزة المتصلة</h4>
+                                            <p>إدارة حسابي ← تسجيل الدخول ← إدارة الأجهزة</p>
+                                            <div class="step-tip">
+                                                <i class="fas fa-mobile-alt"></i>
+                                                <span>أوقف تسجيل الدخول من الأجهزة غير المعروفة</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="platform-summary">
+                                    <h4>جاهز لتأمين حسابك على سناب شات؟</h4>
+                                    <p>اتبع هذه الخطوات الآن لتحسين أمان حسابك بشكل كبير</p>
+                                    <button class="btn btn-primary" onclick="markAsCompleted('snapchat')">
+                                        <i class="fas fa-check"></i>
+                                        أكملت تأمين سناب شات
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التهديدات والاستجابة -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        التهديدات
+                    </div>
+                    <h2 class="section-title">كيفية التعرف على التهديدات والرد عليها</h2>
+                    <p class="section-desc">سيناريوهات شائعة وكيفية التعامل معها بأمان</p>
+                </div>
+
+                <div class="threats-grid">
+                    <div class="threat-card">
+                        <div class="threat-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h3>رابط مشبوه تم استلامه</h3>
+                        <p>تلقيت رسالة تحتوي على رابط من شخص يدعي أنه صديق أو منظمة رسمية</p>
+                        
+                        <div class="threat-details">
+                            <h4>علامات التحذير:</h4>
+                            <ul>
+                                <li>لغة عاجلة ("تصرف الآن!" أو "تحقق فوراً!")</li>
+                                <li>عنوان URL مختصر أو مشبوه</li>
+                                <li>رسالة من شخص نادراً ما تتحدث معه</li>
+                                <li>طلب معلومات شخصية أو كلمات مرور</li>
+                                <li>أخطاء نحوية أو إملائية سيئة</li>
+                            </ul>
+                            
+                            <h4>ما يجب فعله:</h4>
+                            <ul>
+                                <li>لا تنقر على الرابط</li>
+                                <li>تحقق مع الشخص من خلال قناة مختلفة</li>
+                                <li>أبلغ عن الرسالة للمنصة</li>
+                                <li>احذف الرسالة</li>
+                                <li>حذّر أصدقاءك إذا كانت من حساب مخترق</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="threat-card">
+                        <div class="threat-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <h3>طلب صداقة من شخص غير معروف</h3>
+                        <p>تلقيت طلب صداقة من شخص لديه اتصالات مشتركة ولكن هناك شيء غريب</p>
+                        
+                        <div class="threat-details">
+                            <h4>علامات التحذير:</h4>
+                            <ul>
+                                <li>تم إنشاء الملف الشخصي مؤخراً</li>
+                                <li>عدد قليل جداً من المنشورات أو الصور</li>
+                                <li>صورة الملف الشخصي تبدو جاهزة أو مسروقة</li>
+                                <li>لا يوجد أصدقاء مشتركون رغم الادعاءات</li>
+                                <li>يطلب المال أو المعلومات الشخصية فوراً</li>
+                            </ul>
+                            
+                            <h4>ما يجب فعله:</h4>
+                            <ul>
+                                <li>افحص ملفهم الشخصي بدقة</li>
+                                <li>انظر إلى الأصدقاء المشتركين ومتى تمت إضافتهم</li>
+                                <li>ابحث عن حسابات مكررة لأشخاص تعرفهم</li>
+                                <li>إذا كان مشبوهاً، ارفض وأبلغ</li>
+                                <li>حذّر أصدقاءك من احتمال انتحال الشخصية</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="threat-card">
+                        <div class="threat-icon">
+                            <i class="fas fa-comment-alt"></i>
+                        </div>
+                        <h3>رسالة غريبة من صديق</h3>
+                        <p>أرسل لك صديقك رسالة لا تبدو كأنها منه على الإطلاق</p>
+                        
+                        <div class="threat-details">
+                            <h4>علامات التحذير:</h4>
+                            <ul>
+                                <li>أسلوب كتابة أو لغة غير عادية</li>
+                                <li>طلب المال بشكل عاجل</li>
+                                <li>طلب بيانات اعتماد تسجيل الدخول</li>
+                                <li>مشاركة روابط مشبوهة</li>
+                                <li>تجنب المحادثة العادية</li>
+                            </ul>
+                            
+                            <h4>ما يجب فعله:</h4>
+                            <ul>
+                                <li>اتصل بهم أو أرسل رسالة نصية مباشرة</li>
+                                <li>لا ترسل مالاً أو معلومات</li>
+                                <li>اسأل سؤالاً لن يعرفه سواهم</li>
+                                <li>أبلغ عن الحساب المخترق</li>
+                                <li>حذّر الأصدقاء المشتركين الآخرين</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="threat-card">
+                        <div class="threat-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3>لا يمكنك الوصول إلى حسابك</h3>
+                        <p>تحاول تسجيل الدخول لكن كلمة مرورك لا تعمل أو ترى نشاطاً لم تقم به</p>
+                        
+                        <div class="threat-details">
+                            <h4>علامات التحذير:</h4>
+                            <ul>
+                                <li>تم تغيير كلمة المرور دون علمك</li>
+                                <li>تم تغيير البريد الإلكتروني أو رقم الهاتف</li>
+                                <li>منشورات لم تنشئها</li>
+                                <li>رسائل تم إرسالها إلى أصدقائك</li>
+                                <li>إشعارات تسجيل دخول من مواقع غير معروفة</li>
+                            </ul>
+                            
+                            <h4>ما يجب فعله:</h4>
+                            <ul>
+                                <li>استخدم "نسيت كلمة المرور" فوراً</li>
+                                <li>تحقق من بريدك الإلكتروني لإشعارات إعادة تعيين كلمة المرور</li>
+                                <li>فعّل المصادقة الثنائية</li>
+                                <li>راجع وأزل التطبيقات المشبوهة المتصلة</li>
+                                <li>انشر تحذيراً لأصدقائك حول الاختراق</li>
+                                <li>افحص بحثاً عن البرامج الضارة على أجهزتك</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="remember-box">
+                    <div class="remember-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="remember-content">
+                        <h3>تذكر دائماً:</h3>
+                        <ul>
+                            <li>عند الشك، لا تنقر. تحقق دائماً من خلال قناة مختلفة.</li>
+                            <li>لن تطلب الشركات الشرعية أبداً كلمة المرور الخاصة بك عبر البريد الإلكتروني أو الرسائل.</li>
+                            <li>ثق بحدسك. إذا شعرت بأن شيئاً ما خاطئ، فمن المحتمل أن يكون كذلك.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الموارد الإضافية -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-book"></i>
+                        موارد إضافية
+                    </div>
+                    <h2 class="section-title">استكشف المزيد</h2>
+                    <p class="section-desc">موارد إضافية لتعزيز معرفتك بالأمن السيبراني</p>
+                </div>
+
+                <div class="resources-grid">
+                    <div class="resource-item">
+                        <div class="resource-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3>قاموس المصطلحات</h3>
+                        <p>تعرف على مصطلحات الأمن السيبراني الشائعة</p>
+                        <a href="#" class="resource-link">
+                            <span>تصفح القاموس</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+
+                    <div class="resource-item">
+                        <div class="resource-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3> الوعي السيبراني</h3>
+                        <p>التوعية الشاملة في الامن السسيبراني</p>
+                        <a href="cyber-awareness.html" class="resource-link">
+                            <span>استكشف المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+
+                    <div class="resource-item">
+                        <div class="resource-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>أدوات الأمن السيبراني</h3>
+                        <p>أدوات عملية لحماية حساباتك</p>
+                        <a href="tools.html" class="resource-link">
+                            <span>استكشف الأدوات</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+
+                    <div class="resource-item">
+                        <div class="resource-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <h3>الأسئلة الشائعة</h3>
+                        <p>إجابات على الاستفسارات المتكررة</p>
+                        <a href="faq.html" class="resource-link">
+                            <span>عرض الأسئلة</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل الموقع -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                        <li><a href="tools.html">الأدوات الأمنية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="cyber-awareness.html">أدلة الحماية</a></li>
+                        <li><a href="cyber-awareness.html">فيديوهات توعوية</a></li>
+                        <li><a href="faq.html">اختبر وعيك</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            اشترك
+                        </button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">الشروط والأحكام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- أزرار عائمة محسنة -->
+    <div class="floating-buttons">
+        <button aria-label="مشاركة الموقع" class="float-btn share-btn" id="shareBtn">
+            <i class="fas fa-share-alt"></i>
+        </button>
+        <button aria-label="العودة للأعلى" class="float-btn top-btn" id="topBtn">
+            <span class="arrow-wrap">
+                <span class="arrow"></span>
+            </span>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        // تبديل التبويبات للمنصات
+        function initPlatformTabs() {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabPanes = document.querySelectorAll('.tab-pane');
+
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const tabId = btn.getAttribute('data-tab');
+                    
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    tabPanes.forEach(p => p.classList.remove('active'));
+                    
+                    btn.classList.add('active');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+        }
+
+        // تحديث حالة الإكمال
+        function markAsCompleted(platform) {
+            const btn = event.target;
+            btn.innerHTML = '<i class="fas fa-check-circle"></i> تم الإكمال بنجاح';
+            btn.classList.add('completed');
+            btn.disabled = true;
+            
+            // حفظ التقدم في localStorage
+            let completed = JSON.parse(localStorage.getItem('completedPlatforms') || '{}');
+            completed[platform] = true;
+            localStorage.setItem('completedPlatforms', JSON.stringify(completed));
+            
+            // عرض رسالة نجاح
+            showNotification('تم تأمين حساب ' + platform + ' بنجاح!', 'success');
+        }
+
+        // عرض الإشعارات
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.className = `notification notification-${type}`;
+            notification.innerHTML = `
+                <i class="fas fa-${type === 'success' ? 'check-circle' : 'info-circle'}"></i>
+                <span>${message}</span>
+                <button onclick="this.parentElement.remove()"><i class="fas fa-times"></i></button>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.remove();
+            }, 5000);
+        }
+
+        // التمرير السلس للقسم
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // تحميل الإكمال المحفوظ
+        function loadCompletedPlatforms() {
+            const completed = JSON.parse(localStorage.getItem('completedPlatforms') || '{}');
+            Object.keys(completed).forEach(platform => {
+                const btn = document.querySelector(`[onclick="markAsCompleted('${platform}')"]`);
+                if (btn) {
+                    btn.innerHTML = '<i class="fas fa-check-circle"></i> تم الإكمال بنجاح';
+                    btn.classList.add('completed');
+                    btn.disabled = true;
+                }
+            });
+        }
+
+        // تهيئة الصفحة
+        document.addEventListener('DOMContentLoaded', function() {
+            initPlatformTabs();
+            loadCompletedPlatforms();
+            
+            // إضافة تأثيرات حركية
+            const cards = document.querySelectorAll('.checklist-item, .tip-card, .threat-card');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-3px)';
+                });
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+        });
+    </script>
+
+    <style>
+        /* أنماط إضافية للحفاظ على تصميم الموقع */
+        .importance-grid,
+        .checklist-grid,
+        .tips-grid,
+        .threats-grid,
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .importance-card,
+        .checklist-item,
+        .tip-card,
+        .threat-card,
+        .resource-item {
+            background: var(--card-bg, #ffffff);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 1px solid var(--border-color, #e5e7eb);
+        }
+
+        .importance-card:hover,
+        .checklist-item:hover,
+        .tip-card:hover,
+        .threat-card:hover,
+        .resource-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .importance-icon,
+        .checklist-icon,
+        .tip-number,
+        .threat-icon,
+        .resource-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+        }
+
+        .tip-number {
+            background: var(--accent-color, #FF6B6B);
+        }
+
+        .threat-icon {
+            background: var(--warning-color, #FFA726);
+        }
+
+        .priority {
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .priority.high {
+            background: #fee2e2;
+            color: #dc2626;
+        }
+
+        .priority.medium {
+            background: #fef3c7;
+            color: #d97706;
+        }
+
+        .priority.low {
+            background: #dbeafe;
+            color: #2563eb;
+        }
+
+        .platforms-tabs {
+            margin-top: 2rem;
+        }
+
+        .tab-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 0.75rem 1.5rem;
+            border: 2px solid var(--primary-color, #0F4C81);
+            background: transparent;
+            color: var(--primary-color, #0F4C81);
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .tab-btn.active,
+        .tab-btn:hover {
+            background: var(--primary-color, #0F4C81);
+            color: white;
+        }
+
+        .tab-pane {
+            display: none;
+        }
+
+        .tab-pane.active {
+            display: block;
+        }
+
+        .platform-guide {
+            background: var(--card-bg, #ffffff);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .platform-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .platform-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1rem;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+        }
+
+        .steps-list {
+            margin-bottom: 2rem;
+        }
+
+        .step-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--light-bg, #f8fafc);
+            border-radius: 12px;
+            border-right: 4px solid var(--primary-color, #0F4C81);
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .step-tip {
+            margin-top: 0.5rem;
+            padding: 0.75rem;
+            background: var(--info-bg, #e0f2fe);
+            border-radius: 8px;
+            font-size: 0.9rem;
+            border-right: 3px solid var(--info-color, #0284c7);
+        }
+
+        .platform-summary {
+            text-align: center;
+            padding: 2rem;
+            background: var(--success-bg, #f0fdf4);
+            border-radius: 12px;
+            border: 2px solid var(--success-color, #16a34a);
+        }
+
+        .call-to-action {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+            margin-top: 3rem;
+            padding: 2rem;
+            background: linear-gradient(135deg, var(--primary-color, #0F4C81), var(--accent-color, #FF6B6B));
+            color: white;
+            border-radius: 16px;
+        }
+
+        .remember-box {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: var(--warning-bg, #fef3c7);
+            border-radius: 12px;
+            border: 2px solid var(--warning-color, #f59e0b);
+        }
+
+        .remember-icon {
+            font-size: 2rem;
+            color: var(--warning-color, #f59e0b);
+        }
+
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 1rem 1.5rem;
+            background: var(--success-color, #16a34a);
+            color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .btn.completed {
+            background: var(--success-color, #16a34a);
+            border-color: var(--success-color, #16a34a);
+        }
+
+        .threat-details {
+            margin-top: 1rem;
+        }
+
+        .threat-details h4 {
+            color: var(--primary-color, #0F4C81);
+            margin: 1rem 0 0.5rem 0;
+        }
+
+        .threat-details ul {
+            margin: 0.5rem 0;
+            padding-right: 1.5rem;
+        }
+
+        .threat-details li {
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .importance-grid,
+            .checklist-grid,
+            .tips-grid,
+            .threats-grid,
+            .resources-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .call-to-action {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .step-item {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .remember-box {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .tab-buttons {
+                justify-content: center;
+            }
+        }
+    </style>
+</body>
+
+</html>

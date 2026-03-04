@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي  - منصة توعوية شاملة للأمن السيبراني. تعلم حماية نفسك وأجهزتك من التهديدات الإلكترونية"
+        name="description" />
+    <meta
+        content="الأمن السيبراني, اليمن, حماية البيانات, التوعية الأمنية, الأمن الرقمي, التهديدات الإلكترونية, الهندسة الاجتماعية, حماية الهاتف, حماية اللابتوب"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>منصة سد مأرب الرقمي | التوعية السيبرانية الشاملة</title>
+    <link href="css/styles.css?v=2" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+
+    <!-- Critical Maintenance Check - Inline to prevent caching issues -->
+    <!-- Critical Maintenance Check -->
+    <script src="js/maintenance-check.js?v=2"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="منصة سد مأرب الرقمي | التوعية السيبرانية الشاملة" />
+    <meta property="og:description"
+        content="منصة سد مأرب الرقمي - منصة توعوية شاملة للأمن السيبراني. تعلم حماية نفسك وأجهزتك من التهديدات الإلكترونية" />
+    <meta property="og:image" content="assets/og-image.jpg" />
+    <meta property="og:url" content="https://www.mareb-digital.com" />
+    <meta property="og:type" content="website" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="cyber-awareness.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <!-- زر الوضع الليلي -->
+                <button class="theme-toggle" id="themeToggle" aria-label="تغيير المظهر">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <!-- زر البحث -->
+                <button class="search-toggle" id="searchToggle" aria-label="البحث في الموقع">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="cyber-awareness.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- نافذة البحث -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <div class="search-header">
+                <h2><i class="fas fa-search"></i> البحث في الموقع</h2>
+                <button class="close-search" id="closeSearch"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="search-body">
+                <form class="search-form" id="searchForm">
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" id="searchInput" placeholder="ابحث عن مقالات، أدوات، أو معلومات أمنية..."
+                            autocomplete="off" />
+                        <button type="submit" class="search-submit-btn">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </form>
+                <div class="search-suggestions">
+                    <h3>عمليات البحث الشائعة:</h3>
+                    <div class="suggestion-tags">
+                        <span class="suggestion-tag" data-query="حماية الهاتف">حماية الهاتف</span>
+                        <span class="suggestion-tag" data-query="كلمة مرور قوية">كلمة مرور قوية</span>
+                        <span class="suggestion-tag" data-query="التصيد الاحتيالي">التصيد الاحتيالي</span>
+                        <span class="suggestion-tag" data-query="أدوات أمنية">أدوات أمنية</span>
+                    </div>
+                </div>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+        </div>
+    </div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <nav aria-label="مسار الصفحة" class="breadcrumb">
+            <div class="container">
+                <ol class="breadcrumb-list"></ol>
+            </div>
+        </nav><!-- قسم الرئيسية -->
+        <section class="hero-section" id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-badge">
+                            <i class="fas fa-check-circle"></i>
+                            منصة رسمية معتمدة
+                        </div>
+                        <h1 class="hero-title">
+                            احمِ نفسك
+                            <span class="highlight">في العالم الرقمي</span>
+                        </h1>
+                        <p class="hero-desc">
+                            منصتنا تهدف إلى رفع الوعي السيبراني لدى المجتمع اليمني.
+                            تعلم كيفية حماية أجهزتك وبياناتك من التهديدات الإلكترونية
+                            وتمتع بتجربة آمنة على الإنترنت.
+                        </p>
+                        <div class="hero-buttons">
+                            <a class="btn btn-primary" href="news.html">
+                                <i class="fas fa-bell"></i>
+                                شاهد التحذيرات
+                            </a>
+                            <a class="btn btn-secondary" href="guides.html#mobile-security">
+                                <i class="fas fa-graduation-cap"></i>
+                                ابدأ التعلم
+                            </a>
+                        </div>
+
+                    </div>
+                    <div class="hero-image">
+                        <div class="hero-illustration">
+                            <div class="shield-main">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="floating-icon icon-1"><i class="fas fa-lock"></i></div>
+                            <div class="floating-icon icon-2"><i class="fas fa-mobile-alt"></i></div>
+                            <div class="floating-icon icon-3"><i class="fas fa-laptop"></i></div>
+                            <div class="floating-icon icon-4"><i class="fas fa-user-secret"></i></div>
+                            <div class="floating-icon icon-5"><i class="fas fa-wifi"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- مؤشر التمرير لأسفل -->
+            <div class="scroll-indicator" id="scrollIndicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>مرر للأسفل</span>
+            </div>
+        </section>
+        <section class="section section-alt" id="start">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-compass"></i>
+                        ابدأ من هنا
+                    </div>
+                    <h2 class="section-title">الأقسام الرئيسية</h2>
+                    <p class="section-desc">اختر القسم الذي تريد الوصول إليه بسرعة بدون تمرير طويل</p>
+                </div>
+                <div class="tools-grid" style="margin-top: 30px;">
+                    <a class="tool-card fade-on-scroll" href="news.html" style="text-decoration:none;">
+                        <div class="tool-icon"><i class="fas fa-newspaper"></i></div>
+                        <h3>الأخبار والتحذيرات</h3>
+                        <p>آخر المستجدات والتنبيهات التي تهمك</p>
+                        <span class="btn btn-secondary" style="display:inline-flex; margin-top:12px;">اذهب</span>
+                    </a>
+                    <a class="tool-card fade-on-scroll" href="cyber-awareness.html" style="text-decoration:none;">
+                        <div class="tool-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3> التوعية السيبرنية </h3>
+                        <p>ستجد هنا محتوى التوعية في شتى المجالات  </p>
+                        <span class="btn btn-secondary" style="display:inline-flex; margin-top:12px;">اذهب</span>
+                    </a>
+                    <a class="tool-card fade-on-scroll" href="tools.html" style="text-decoration:none;">
+                        <div class="tool-icon"><i class="fas fa-tools"></i></div>
+                        <h3>الأدوات</h3>
+                        <p>فحص الروابط وتوليد كلمات المرور والمزيد</p>
+                        <span class="btn btn-secondary" style="display:inline-flex; margin-top:12px;">اذهب</span>
+                    </a>
+                    <a class="tool-card fade-on-scroll" href="report.html" style="text-decoration:none;">
+                        <div class="tool-icon"><i class="fas fa-flag"></i></div>
+                        <h3>البلاغات</h3>
+                        <p>أرسل بلاغاً أو استفساراً بسهولة</p>
+                        <span class="btn btn-secondary" style="display:inline-flex; margin-top:12px;">اذهب</span>
+                    </a>
+                    <a class="tool-card fade-on-scroll" href="faq.html" style="text-decoration:none;">
+                        <div class="tool-icon"><i class="fas fa-question-circle"></i></div>
+                        <h3>الأسئلة الشائعة</h3>
+                        <p>إجابات سريعة لأكثر الأسئلة تكراراً</p>
+                        <span class="btn btn-secondary" style="display:inline-flex; margin-top:12px;">اذهب</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- قسم الأسئلة الشائعة -->
+        <section class="section section-alt" id="homepage-faq">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-question-circle"></i>
+                        أسئلة متكررة
+                    </div>
+                    <h2 class="section-title">الأسئلة الشائعة</h2>
+                    <p class="section-desc">إجابات سريعة لأكثر الأسئلة شيوعاً حول الأمن السيبراني</p>
+                </div>
+                <div class="homepage-faq-grid">
+                    <div class="homepage-faq-item" onclick="openFaqPage('phishing')">
+                        <div class="faq-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>ما هو التصيد الاحتيالي وكيف أتجنبه؟</h3>
+                        <p>تعرف على أساليب التصيد الاحتيالي وطرق الحماية منه</p>
+                        <span class="faq-link">
+                            <span>اقرأ الإجابة</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </span>
+                    </div>
+                    <div class="homepage-faq-item" onclick="openFaqPage('password')">
+                        <div class="faq-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3>كيف أنشئ كلمة مرور قوية؟</h3>
+                        <p>نصائح هامة لإنشاء كلمات مرور آمنة وقوية</p>
+                        <span class="faq-link">
+                            <span>اقرأ الإجابة</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </span>
+                    </div>
+                    <div class="homepage-faq-item" onclick="openFaqPage('hacked')">
+                        <div class="faq-icon">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <h3>ماذا أفعل إذا تم اختراق حسابي؟</h3>
+                        <p>خطوات هامة يجب اتخاذها عند اختراق الحسابات</p>
+                        <span class="faq-link">
+                            <span>اقرأ الإجابة</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </span>
+                    </div>
+                    <div class="homepage-faq-item" onclick="openFaqPage('wifi')">
+                        <div class="faq-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h3>هل Wi-Fi العام آمن للاستخدام؟</h3>
+                        <p>مخاطر الشبكات العامة وطرق الحماية منها</p>
+                        <span class="faq-link">
+                            <span>اقرأ الإجابة</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </span>
+                    </div>
+                    <div class="homepage-faq-item" onclick="openFaqPage('phone')">
+                        <div class="faq-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>كيف أعرف إذا كان هاتفي مخترقاً؟</h3>
+                        <p>علامات الاختراق وعلامات استدلالية على الهاتف</p>
+                        <span class="faq-link">
+                            <span>اقرأ الإجابة</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </span>
+                    </div>
+                    <div class="homepage-faq-item" onclick="openFaqPage('children')">
+                        <div class="faq-icon">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <h3>كيف أحمي أطفالي على الإنترنت؟</h3>
+                        <p>نصائح لحماية الأطفال في العالم الرقمي</p>
+                        <span class="faq-link">
+                            <span>اقرأ الإجابة</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </span>
+                    </div>
+                </div>
+                <div class="faq-more-section">
+                    <p>هل لديك المزيد من الأسئلة؟</p>
+                    <a href="faq.html" class="btn btn-primary">
+                        <i class="fas fa-question-circle"></i>
+                        عرض جميع الأسئلة
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- قسم الإحصائيات والإنجازات -->
+        <!-- <section class="section" id="statistics">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-chart-line"></i>
+                        إحصائياتنا
+                    </div>
+                    <h2 class="section-title">أثرنا في المجتمع</h2>
+                    <p class="section-desc">أرقام حقيقية تعكس جهودنا في حماية المجتمع اليمني</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-number" data-target="25432">0</div>
+                        <div class="stat-label">زائر فريد</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>+12% هذا الشهر</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="stat-number" data-target="1234">0</div>
+                        <div class="stat-label">بلاغ تم معالجته</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>+8% هذا الشهر</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="stat-number" data-target="8756">0</div>
+                        <div class="stat-label">مستفيد من التوعية</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>+25% هذا الشهر</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="stat-number" data-target="156">0</div>
+                        <div class="stat-label">أداة أمنية</div>
+                        <div class="stat-change neutral">
+                            <i class="fas fa-minus"></i>
+                            <span>محدثة هذا الشهر</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="stat-number" data-target="342">0</div>
+                        <div class="stat-label">شهادة معتمدة</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>+15% هذا الشهر</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-number" data-target="24">0</div>
+                        <div class="stat-label">خدمة طارئة</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-check"></i>
+                            <span>متوفرة 24/7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+        <!-- قسم الاختبار التفاعلي -->
+        <!-- <section class="section section-alt" id="quiz-section"> -->
+            <!-- <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-question-circle"></i>
+                        اختبر وعيك
+                    </div>
+                    <h2 class="section-title">اختبار الأمن السيبراني</h2>
+                    <p class="section-desc">اختبر معرفتك بمبادئ الأمن السيبراني واحصل على شهادة</p>
+                </div>
+                <div class="quiz-container">
+                    <div class="quiz-intro">
+                        <div class="quiz-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>هل أنت مستعد للاختبار؟</h3>
+                        <p>اختبار من 10 أسئلة يغطي مختلف جوانب الأمن السيبراني</p>
+                        <div class="quiz-features">
+                            <div class="feature-item">
+                                <i class="fas fa-clock"></i>
+                                <span>10 دقائق</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-list-ol"></i>
+                                <span>10 أسئلة</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>شهادة عند النجاح</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-large" onclick="startQuiz()">
+                            <i class="fas fa-play"></i>
+                            ابدأ الاختبار الآن
+                        </button>
+                    </div> -->
+                    <!-- <div class="quiz-questions" id="quizQuestions" style="display: none;"> -->
+                        <!-- سيتم عرض الأسئلة هنا عبر JavaScript -->
+                    <!-- </div> -->
+                    <!-- <div class="quiz-result" id="quizResult" style="display: none;"> -->
+                        <!-- سيتم عرض النتائج هنا -->
+                    <!-- </div>
+                </div>
+            </div> -->
+        <!-- </section> -->
+        <!-- قسم الموارد التعليمية -->
+        <!-- <section class="section" id="resources">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-book"></i>
+                        موارد تعليمية
+                    </div>
+                    <h2 class="section-title">مكتبة المعرفة السيبرانية</h2>
+                    <p class="section-desc">مصادر شاملة لتعلم الأمن السيبراني من الصفر إلى الاحتراف</p>
+                </div>
+                <div class="resources-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="guides">أدلة الحماية</button>
+                        <button class="tab-btn" data-tab="videos">فيديوهات توعوية</button>
+                        <button class="tab-btn" data-tab="articles">مقالات متخصصة</button>
+                        <button class="tab-btn" data-tab="tools">أدوات تعليمية</button>
+                    </div>
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="guides">
+                            <div class="resources-grid">
+                                <div class="resource-card">
+                                    <div class="resource-icon">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <h3>حماية الهاتف</h3>
+                                    <p>دليل شامل لحماية هاتفك من التهديدات الرقمية</p>
+                                    <div class="resource-meta">
+                                        <span class="difficulty beginner">مبتدئ</span>
+                                        <span class="duration">15 دقيقة</span>
+                                    </div>
+                                    <a href="guides.html#mobile-security" class="resource-link">
+                                        <span>ابدأ التعلم</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </a>
+                                </div>
+                                <div class="resource-card">
+                                    <div class="resource-icon">
+                                        <i class="fas fa-laptop"></i>
+                                    </div>
+                                    <h3>حماية الحاسوب</h3>
+                                    <p>خطوات عملية لتأمين جهاز الكمبيوتر الخاص بك</p>
+                                    <div class="resource-meta">
+                                        <span class="difficulty intermediate">متوسط</span>
+                                        <span class="duration">20 دقيقة</span>
+                                    </div>
+                                    <a href="guides.html#pc-security" class="resource-link">
+                                        <span>ابدأ التعلم</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </a>
+                                </div>
+                                <div class="resource-card">
+                                    <div class="resource-icon">
+                                        <i class="fas fa-user-secret"></i>
+                                    </div>
+                                    <h3>الهندسة الاجتماعية</h3>
+                                    <p>تعرف على أساليب الخداع وكيفية تجنبها</p>
+                                    <div class="resource-meta">
+                                        <span class="difficulty advanced">متقدم</span>
+                                        <span class="duration">25 دقيقة</span>
+                                    </div>
+                                    <a href="guides.html#social-engineering" class="resource-link">
+                                        <span>ابدأ التعلم</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </a>
+                                </div>
+                                <div class="resource-card">
+                                    <div class="resource-icon">
+                                        <i class="fas fa-key"></i>
+                                    </div>
+                                    <h3>إدارة كلمات المرور</h3>
+                                    <p>أفضل الممارسات لإنشاء وإدارة كلمات المرور</p>
+                                    <div class="resource-meta">
+                                        <span class="difficulty beginner">مبتدئ</span>
+                                        <span class="duration">10 دقائق</span>
+                                    </div>
+                                    <a href="guides.html#password-management" class="resource-link">
+                                        <span>ابدأ التعلم</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="videos">
+                            <div class="video-grid">
+                                <div class="video-card">
+                                    <div class="video-thumbnail">
+                                        <img src="assets/video-placeholder.jpg" alt="فيديو حماية الهاتف">
+                                        <div class="play-button">
+                                            <i class="fas fa-play"></i>
+                                        </div>
+                                    </div>
+                                    <h3>مقدمة في الأمن السيبراني</h3>
+                                    <p>تعرف على أساسيات الأمن السيبراني وأهميته</p>
+                                    <div class="video-meta">
+                                        <span class="duration">5:30</span>
+                                        <span class="views">1.2K مشاهدة</span>
+                                    </div>
+                                </div>
+                                <div class="video-card">
+                                    <div class="video-thumbnail">
+                                        <img src="assets/video-placeholder.jpg" alt="فيديو التصيد الاحتيالي">
+                                        <div class="play-button">
+                                            <i class="fas fa-play"></i>
+                                        </div>
+                                    </div>
+                                    <h3>كيف تتجنب التصيد الاحتيالي</h3>
+                                    <p>نصائح عملية للحماية من هجمات التصيد</p>
+                                    <div class="video-meta">
+                                        <span class="duration">8:15</span>
+                                        <span class="views">856 مشاهدة</span>
+                                    </div>
+                                </div>
+                                <div class="video-card">
+                                    <div class="video-thumbnail">
+                                        <img src="assets/video-placeholder.jpg" alt="فيديو حماية البيانات">
+                                        <div class="play-button">
+                                            <i class="fas fa-play"></i>
+                                        </div>
+                                    </div>
+                                    <h3>حماية البيانات الشخصية</h3>
+                                    <p>خطوات لحماية معلوماتك الشخصية على الإنترنت</p>
+                                    <div class="video-meta">
+                                        <span class="duration">12:45</span>
+                                        <span class="views">2.3K مشاهدة</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="articles">
+                            <div class="articles-list">
+                                <article class="article-item">
+                                    <div class="article-image">
+                                        <img src="assets/article-placeholder.jpg" alt="مقال أمني">
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>أهم 10 نصائح للأمن السيبراني في 2025</h3>
+                                        <p>نصائح حديثة ومحدثة للحفاظ على أمانك الرقمي</p>
+                                        <div class="article-meta">
+                                            <span class="author">أحمد محمد</span>
+                                            <span class="date">15 فبراير 2025</span>
+                                            <span class="read-time">5 دقائق قراءة</span>
+                                        </div>
+                                        <a href="#" class="read-more">اقرأ المزيد</a>
+                                    </div>
+                                </article>
+                                <article class="article-item">
+                                    <div class="article-image">
+                                        <img src="assets/article-placeholder.jpg" alt="مقال أمني">
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>كيف تحمي أطفالك على وسائل التواصل الاجتماعي</h3>
+                                        <p>دليل شامل للآباء لحماية الأطفال في العالم الرقمي</p>
+                                        <div class="article-meta">
+                                            <span class="author">فاطمة علي</span>
+                                            <span class="date">10 فبراير 2025</span>
+                                            <span class="read-time">8 دقائق قراءة</span>
+                                        </div>
+                                        <a href="#" class="read-more">اقرأ المزيد</a>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="tools">
+                            <div class="tools-showcase">
+                                <div class="tool-showcase-item">
+                                    <div class="tool-showcase-icon">
+                                        <i class="fas fa-search"></i>
+                                    </div>
+                                    <h3>فاحص الروابط</h3>
+                                    <p>تحقق من سلامة الروابط قبل النقر عليها</p>
+                                    <a href="tools.html" class="btn btn-secondary">جرب الأداة</a>
+                                </div>
+                                <div class="tool-showcase-item">
+                                    <div class="tool-showcase-icon">
+                                        <i class="fas fa-key"></i>
+                                    </div>
+                                    <h3>مولد كلمات المرور</h3>
+                                    <p>أنشئ كلمات مرور قوية وآمنة</p>
+                                    <a href="tools.html" class="btn btn-secondary">جرب الأداة</a>
+                                </div>
+                                <div class="tool-showcase-item">
+                                    <div class="tool-showcase-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <h3>فاحص البريد الإلكتروني</h3>
+                                    <p>اكتشف رسائل التصيد الاحتيالي</p>
+                                    <a href="tools.html" class="btn btn-secondary">جرب الأداة</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+        <!-- قسم آخر المستجدات -->
+        <!-- <section class="section section-alt" id="latest-updates">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-newspaper"></i>
+                        آخر المستجدات
+                    </div>
+                    <h2 class="section-title">آخر التحديثات والتطورات</h2>
+                    <p class="section-desc">تابع آخر الأخبار والتحذيرات الأمنية</p>
+                </div>
+                <div class="updates-container">
+                    <div class="updates-tabs">
+                        <button class="updates-tab-btn active" data-updates-tab="threats">تهديدات جديدة</button>
+                        <button class="updates-tab-btn" data-updates-tab="updates">تحديثات أمنية</button>
+                        <button class="updates-tab-btn" data-updates-tab="news">أخبار عالمية</button>
+                    </div>
+                    <div class="updates-content">
+                        <div class="updates-pane active" id="threats">
+                            <div class="threat-alerts">
+                                <div class="threat-item high">
+                                    <div class="threat-level">
+                                        <span class="level-indicator high"></span>
+                                        <span>عالي</span>
+                                    </div>
+                                    <div class="threat-content">
+                                        <h4>برنامج فدية جديد يستهدف المؤسسات</h4>
+                                        <p>اكتشف باحثون أمنيون برنامج فدية جديد يستهدف الشركات في المنطقة</p>
+                                        <span class="threat-time">منذ ساعتين</span>
+                                    </div>
+                                </div>
+                                <div class="threat-item medium">
+                                    <div class="threat-level">
+                                        <span class="level-indicator medium"></span>
+                                        <span>متوسط</span>
+                                    </div>
+                                    <div class="threat-content">
+                                        <h4>زيادة في هجمات التصيد عبر وسائل التواصل</h4>
+                                        <p>ارتفاع ملحوظ في محاولات التصيد عبر منصات التواصل الاجتماعي</p>
+                                        <span class="threat-time">منذ 5 ساعات</span>
+                                    </div>
+                                </div>
+                                <div class="threat-item low">
+                                    <div class="threat-level">
+                                        <span class="level-indicator low"></span>
+                                        <span>منخفض</span>
+                                    </div>
+                                    <div class="threat-content">
+                                        <h4>ثغرة في تطبيق شائع</h4>
+                                        <p>ثغرة أمنية في تطبيق رسائل شائع تتطلب تحديثاً عاجلاً</p>
+                                        <span class="threat-time">منذ يوم</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="updates-pane" id="updates">
+                            <div class="security-updates">
+                                <div class="update-item">
+                                    <div class="update-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <div class="update-content">
+                                        <h4>تحديث أمني لنظام التشغيل Windows</h4>
+                                        <p>أصدرت مايكروسوفت تحديثاً أمنياً هاماً يسد ثغرات خطيرة</p>
+                                        <span class="update-time">منذ 3 أيام</span>
+                                    </div>
+                                </div>
+                                <div class="update-item">
+                                    <div class="update-icon">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <div class="update-content">
+                                        <h4>تحديث تطبيق WhatsApp الأمني</h4>
+                                        <p>تحديث جديد يحسن من تشفير المحادثات ويصلح ثغرات الخصوصية</p>
+                                        <span class="update-time">منذ أسبوع</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="updates-pane" id="news">
+                            <div class="global-news">
+                                <div class="news-item">
+                                    <div class="news-image">
+                                        <img src="assets/news-placeholder.jpg" alt="خبر أمني">
+                                    </div>
+                                    <div class="news-content">
+                                        <h4>مؤتمر عالمي للأمن السيبراني في دبي</h4>
+                                        <p>انطلاق أكبر مؤتمر للأمن السيبراني في المنطقة بمشاركة 50 دولة</p>
+                                        <span class="news-source">رويترز</span>
+                                        <span class="news-time">منذ ساعتين</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+        <!-- قسم شهادات المستخدمين -->
+        <!-- <section class="section" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-quote-right"></i>
+                        آراء المستخدمين
+                    </div>
+                    <h2 class="section-title">ماذا يقول مستخدمونا</h2>
+                    <p class="section-desc">تجارب حقيقية من مستخدمي منصة سد مأرب الرقمي</p>
+                </div>
+                <div class="testimonials-slider">
+                    <div class="testimonial-item active">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                            <p>"المنصة ساعدتني كثيراً في حماية حساباتي وتعلمت الكثير عن الأمن السيبراني. شكراً لكم على هذا الجهد الرائع"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="assets/avatar-placeholder.jpg" alt="المستخدم">
+                                </div>
+                                <div class="author-info">
+                                    <h4>أحمد محمد</h4>
+                                    <span>طالب جامعي</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                            <p>"الأدوات المقدمة في الموقع ممتازة وسهلة الاستخدام. فاحص الروابط ساعدني في تجنب العديد من المواقع الخبيثة"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="assets/avatar-placeholder.jpg" alt="المستخدم">
+                                </div>
+                                <div class="author-info">
+                                    <h4>فاطمة علي</h4>
+                                    <span>موظفة بنك</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                            <p>"محتوى تعليمي رائع ومناسب لجميع المستويات. أوصي به لكل من يريد حماية نفسه في العالم الرقمي"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="assets/avatar-placeholder.jpg" alt="المستخدم">
+                                </div>
+                                <div class="author-info">
+                                    <h4>خالد أحمد</h4>
+                                    <span>مطور برمجيات</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-controls">
+                    <button class="testimonial-btn prev" onclick="changeTestimonial(-1)">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <button class="testimonial-btn next" onclick="changeTestimonial(1)">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                </div>
+            </div>
+        </section> -->
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="guides.html#mobile-security">حماية الهاتف</a></li>
+                        <li><a href="guides.html#pc-security">حماية الحاسوب</a></li>
+                        <li><a href="guides.html#social-engineering">الهندسة الاجتماعية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="guides.html">أدلة الحماية</a></li>
+                        <li><a href="guides.html">فيديوهات توعوية</a></li>
+                        <li><a href="guides.html#quiz">اختبر وعيك</a></li>
+                        <li><a href="faq.html">أسئلة شائعة</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input placeholder="بريدك الإلكتروني" type="email" />
+                        <button type="submit"><i class="fas fa-arrow-left"></i></button>
+                    </form>
+                    <div class="social-links">
+                        <a aria-label="فيسبوك" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a aria-label="تويتر" href="#"><i class="fab fa-twitter"></i></a>
+                        <a aria-label="يوتيوب" href="#"><i class="fab fa-youtube"></i></a>
+                        <a aria-label="تيليجرام" href="#"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">شروط الاستخدام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- نافذة إدارة المحتوى للمشرفين -->
+    <div class="admin-modal" id="admin-modal">
+        <div class="admin-content">
+            <div class="admin-header">
+                <h3><i class="fas fa-cogs"></i> إدارة المحتوى</h3>
+                <button class="close-admin" aria-label="إغلاق"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="admin-body">
+                <div class="admin-tabs">
+                    <button class="admin-tab active" data-admin-tab="news">إدارة الأخبار</button>
+                    <button class="admin-tab" data-admin-tab="alerts">إدارة التحذيرات</button>
+                    <button class="admin-tab" data-admin-tab="stats">الإحصائيات</button>
+                </div>
+                <div class="admin-panels">
+                    <div class="admin-panel active" id="news-panel">
+                        <h4>إضافة خبر جديد</h4>
+                        <form id="add-news-form">
+                            <div class="form-group">
+                                <label>عنوان الخبر</label>
+                                <input class="form-input" id="news-title" placeholder="أدخل عنوان الخبر" type="text" />
+                            </div>
+                            <div class="form-group">
+                                <label>نوع الخبر</label>
+                                <select class="form-input" id="news-type">
+                                    <option value="alert">عاجل</option>
+                                    <option value="warning">تحذير</option>
+                                    <option value="info">إرشاد</option>
+                                    <option value="success">initiative</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>محتوى الخبر</label>
+                                <textarea class="form-input" id="news-content" placeholder="أدخل محتوى الخبر"
+                                    rows="4"></textarea>
+                            </div>
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-plus"></i>
+                                إضافة الخبر
+                            </button>
+                        </form>
+                        <h4>الأخبار الحالية</h4>
+                        <div class="admin-list" id="news-list"></div>
+                    </div>
+                    <div class="admin-panel" id="alerts-panel">
+                        <h4>إضافة تنبيه عاجل</h4>
+                        <form id="add-alert-form">
+                            <div class="form-group">
+                                <label>نص التنبيه</label>
+                                <input class="form-input" id="alert-text" placeholder="نص التنبيه للشريط المتحرك"
+                                    type="text" />
+                            </div>
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-plus"></i>
+                                إضافة التنبيه
+                            </button>
+                        </form>
+                        <h4>التحذيرات الحالية</h4>
+                        <div class="admin-list" id="alerts-list"></div>
+                    </div>
+                    <div class="admin-panel" id="stats-panel">
+                        <h4>إحصائيات الموقع</h4>
+                        <div class="stats-summary">
+                            <div class="stat-box">
+                                <span class="stat-value" id="total-visitors">25,432</span>
+                                <span class="stat-label">إجمالي الزوار</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-value" id="total-reports">1,234</span>
+                                <span class="stat-label">إجمالي البلاغات</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-value" id="total-news">156</span>
+                                <span class="stat-label">عدد الأخبار</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>تحديث عدد الزوار</label>
+                            <input class="form-input" id="update-visitors" placeholder="أدخل العدد الجديد"
+                                type="number" />
+                            <button class="btn btn-secondary" id="update-visitors-btn">
+                                <i class="fas fa-sync"></i>
+                                تحديث
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- أزرار عائمة محسنة -->
+        <div class="floating-buttons">
+            <button aria-label="مشاركة الموقع" class="float-btn share-btn" id="shareBtn">
+                <i class="fas fa-share-alt"></i>
+            </button>
+            <button aria-label="العودة للأعلى" class="float-btn top-btn" id="topBtn">
+                <span class="arrow-wrap">
+                    <span class="arrow"></span>
+                </span>
+            </button>
+        </div>
+        <!-- JavaScript -->
+        <script defer="" src="js/main.js"></script>
+        <script>
+            function openFaqPage(page) {
+                window.location.href = 'faq-' + page + '.html';
+            }
+
+            // Animated Counter for Statistics
+            function animateCounters() {
+                const counters = document.querySelectorAll('.stat-number');
+                const speed = 200;
+
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    const increment = target / speed;
+
+                    const updateCount = () => {
+                        const count = +counter.innerText;
+                        if (count < target) {
+                            counter.innerText = Math.ceil(count + increment);
+                            setTimeout(updateCount, 1);
+                        } else {
+                            counter.innerText = target.toLocaleString('ar-YE');
+                        }
+                    };
+
+                    updateCount();
+                });
+            }
+
+            // Tab Switching for Resources
+            function initTabs() {
+                const tabBtns = document.querySelectorAll('.tab-btn');
+                const tabPanes = document.querySelectorAll('.tab-pane');
+
+                tabBtns.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const tabId = btn.getAttribute('data-tab');
+                        
+                        tabBtns.forEach(b => b.classList.remove('active'));
+                        tabPanes.forEach(p => p.classList.remove('active'));
+                        
+                        btn.classList.add('active');
+                        document.getElementById(tabId).classList.add('active');
+                    });
+                });
+            }
+
+            // Updates Tab Switching
+            function initUpdatesTabs() {
+                const updatesTabBtns = document.querySelectorAll('.updates-tab-btn');
+                const updatesPanes = document.querySelectorAll('.updates-pane');
+
+                updatesTabBtns.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const tabId = btn.getAttribute('data-updates-tab');
+                        
+                        updatesTabBtns.forEach(b => b.classList.remove('active'));
+                        updatesPanes.forEach(p => p.classList.remove('active'));
+                        
+                        btn.classList.add('active');
+                        document.getElementById(tabId).classList.add('active');
+                    });
+                });
+            }
+
+            // Testimonials Slider
+            let currentTestimonial = 0;
+            const testimonials = document.querySelectorAll('.testimonial-item');
+
+            function changeTestimonial(direction) {
+                testimonials[currentTestimonial].classList.remove('active');
+                currentTestimonial = (currentTestimonial + direction + testimonials.length) % testimonials.length;
+                testimonials[currentTestimonial].classList.add('active');
+            }
+
+            // Auto-rotate testimonials
+            function autoRotateTestimonials() {
+                changeTestimonial(1);
+            }
+
+            // Quiz functionality
+            function startQuiz() {
+                const quizIntro = document.querySelector('.quiz-intro');
+                const quizQuestions = document.getElementById('quizQuestions');
+                
+                quizIntro.style.display = 'none';
+                quizQuestions.style.display = 'block';
+                
+                // Here you would load the actual quiz questions
+                quizQuestions.innerHTML = `
+                    <div class="quiz-question">
+                        <h3>ما هو التصيد الاحتيالي؟</h3>
+                        <div class="quiz-options">
+                            <label class="quiz-option">
+                                <input type="radio" name="q1" value="a">
+                                <span>أسلوب لسرقة المعلومات</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="q1" value="b">
+                                <span>نوع من الفيروسات</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="q1" value="c">
+                                <span>برنامج حماية</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="q1" value="d">
+                                <span>شبكة إنترنت</span>
+                            </label>
+                        </div>
+                        <button class="btn btn-primary" onclick="nextQuestion()">التالي</button>
+                    </div>
+                `;
+            }
+
+            function nextQuestion() {
+                // Logic to handle quiz progression
+                console.log('Next question');
+            }
+
+            // Initialize everything when DOM is loaded
+            document.addEventListener('DOMContentLoaded', function() {
+                // Start counter animation when statistics section is visible
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateCounters();
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                });
+
+                const statsSection = document.getElementById('statistics');
+                if (statsSection) {
+                    observer.observe(statsSection);
+                }
+
+                // Initialize tabs
+                initTabs();
+                initUpdatesTabs();
+
+                // Start auto-rotating testimonials
+                setInterval(autoRotateTestimonials, 5000);
+            });
+        </script>
+    </div>
+</body>
+
+</html>

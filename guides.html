@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي  - منصة توعوية شاملة للأمن السيبراني. تعلم حماية نفسك وأجهزتك من التهديدات الإلكترونية"
+        name="description" />
+    <meta
+        content="الأمن السيبراني, اليمن, حماية البيانات, التوعية الأمنية, الأمن الرقمي, التهديدات الإلكترونية, الهندسة الاجتماعية, حماية الهاتف, حماية اللابتوب"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>التوعية والحماية | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="cyber-awareness.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li>
+                <li class="breadcrumb-sep" aria-hidden="true">›</li>
+                <li class="breadcrumb-item"><span aria-current="page">التوعية والحماية</span></li>
+            </ol>
+        </div>
+    </nav>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="cyber-awareness.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <!-- قسم الرئيسية -->
+        <section class="section" id="mobile-security">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-mobile-alt"></i>
+                        حماية أجهزتك
+                    </div>
+                    <h2 class="section-title">حماية أجهزة التخزين المحمولة</h2>
+                    <p class="section-desc">هاتفك الذكي يحتوي على حياتك الرقمية. تعلم كيفية حمايته من التهديدات</p>
+                </div>
+                <div class="security-tabs">
+                    <button class="tab-btn active" data-tab="android">أندرويد</button>
+                    <button class="tab-btn" data-tab="ios">آيفون</button>
+                    <button class="tab-btn" data-tab="general-mobile">نصائح عامة</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-panel" id="android">
+                        <div class="guide-grid">
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fab fa-android"></i>
+                                </div>
+                                <h3>تحديث نظام أندرويد</h3>
+                                <p>التحديثات الأمنية ضرورية. اذهب إلى الإعدادات &gt; النظام &gt; تحديث النظام بشكل
+                                    منتظم.</p>
+                                <div class="guide-steps">
+                                    <h4>الخطوات:</h4>
+                                    <ol>
+                                        <li>افتح الإعدادات</li>
+                                        <li>اذهب إلى "حول الهاتف"</li>
+                                        <li>اختر "تحديث النظام"</li>
+                                        <li>تحقق من التحديثات</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                                <h3>تحميل التطبيقات الآمن</h3>
+                                <p>تحميل التطبيقات من متجر جوجل فقط. تجنب المتاجر غير الرسمية.</p>
+                                <div class="guide-warning">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <p>المتاجر غير الرسمية قد تحتوي على تطبيقات مصابة ببرمجيات خبيثة</p>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <h3>قفل التطبيقات</h3>
+                                <p>استخدم بصمة الإصبع أو النمط لقفل تطبيقاتك الحساسة.</p>
+                                <div class="guide-tools">
+                                    <h4>أدوات مخصصة:</h4>
+                                    <ul>
+                                        <li>App Lock مدمج في الإعدادات</li>
+                                        <li>Secure Folder من سامسونج</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-wifi"></i>
+                                </div>
+                                <h3>شبكات Wi-Fi العامة</h3>
+                                <p>تجنب الاتصال بشبكات Wi-Fi العامة غير المؤمنة.</p>
+                                <div class="guide-tip">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <p>استخدم VPN عند الضرورة للربط بشبكات عامة</p>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-location-arrow"></i>
+                                </div>
+                                <h3>تتبع الهاتف المفقود</h3>
+                                <p>فعّل ميزة "العثور على جهازي" لتتمكن من تتبع هاتفك أو مسحه عن بُعد.</p>
+                                <div class="guide-steps">
+                                    <h4>التفعيل:</h4>
+                                    <ol>
+                                        <li>الإعدادات &gt; الأمان</li>
+                                        <li>العثور على جهازي</li>
+                                        <li>فعّل الميزة</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <h3>تطبيق الحماية</h3>
+                                <p>ثبت برنامج حماية موثوق لفحص التطبيقات والكشف عن البرمجيات الخبيثة.</p>
+                                <div class="guide-recommendations">
+                                    <h4>موصى به:</h4>
+                                    <ul>
+                                        <li>Google Play Protect (مدمج)</li>
+                                        <li>AVG AntiVirus</li>
+                                        <li>Kaspersky Mobile</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="ios">
+                        <div class="guide-grid">
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fab fa-apple"></i>
+                                </div>
+                                <h3>تحديث iOS</h3>
+                                <p>Apple تصدر تحديثات أمنية دورية. فعّل التحديثات التلقائية.</p>
+                                <div class="guide-steps">
+                                    <h4>الخطوات:</h4>
+                                    <ol>
+                                        <li>الإعدادات &gt; عام</li>
+                                        <li>تحديث النظام</li>
+                                        <li>فعّل التحديثات التلقائية</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-fingerprint"></i>
+                                </div>
+                                <h3>Face ID و Touch ID</h3>
+                                <p>استخدم بصمة الوجه أو الإصبع لفتح الهاتف بدلاً من رمز PIN.</p>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <h3>Find My iPhone</h3>
+                                <p>فعّل هذه الميزة للعثور على هاتفك أو مسحه عن بُعد في حالة السرقة.</p>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fab fa-app-store"></i>
+                                </div>
+                                <h3>متجر App Store</h3>
+                                <p>Apple تفحص التطبيقات بعناية. تجنب كسر حماية الهاتف (Jailbreak).</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="general-mobile">
+                        <div class="tips-list">
+                            <div class="tip-item">
+                                <div class="tip-number">1</div>
+                                <div class="tip-content">
+                                    <h4>لا تفتح روابط من أرقام مجهولة</h4>
+                                    <p>المحتالون يرسلون روابط عبر واتساب . لا تضغط عليها أبداً</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">2</div>
+                                <div class="tip-content">
+                                    <h4>لا تشارك رمز التحقق</h4>
+                                    <p>لا تخبر أحداً برمز التحقق الذي يصلك مهما كانت الذريعة</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">3</div>
+                                <div class="tip-content">
+                                    <h4>راجع أذونات التطبيقات</h4>
+                                    <p>تحقق من الأذونات التي تطلبها التطبيقات. هل يحتاج تطبيق المصباح حقاً الوصول لجهات
+                                        الاتصال؟</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">4</div>
+                                <div class="tip-content">
+                                    <h4>احتفظ بنسخة احتياطية</h4>
+                                    <p>احتفظ بنسخة احتياطية من بياناتك المهمة بشكل دوري</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">5</div>
+                                <div class="tip-content">
+                                    <h4>استخدم كلمات مرور قوية</h4>
+                                    <p>كلمة المرور يجب أن تكون 8 أحرف على الأقل وتحتوي على حروف وأرقام ورموز</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">6</div>
+                                <div class="tip-content">
+                                    <h4>فعّل التحقق الثنائي</h4>
+                                    <p>التحقق الثنائي يضيف طبقة حماية إضافية لحساباتك</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section section-alt" id="pc-security">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-laptop"></i>
+                        عالم الحاسوب
+                    </div>
+                    <h2 class="section-title">حماية أجهزة الكمبيوتر</h2>
+                    <p class="section-desc">حاسوبك يحتوي على ملفاتك المهمة. تعلم كيفية حمايته من الفيروسات والاختراقات
+                    </p>
+                </div>
+                <div class="pc-security-content">
+                    <div class="pc-grid">
+                        <div class="pc-card">
+                            <div class="pc-card-header">
+                                <div class="pc-icon windows">
+                                    <i class="fab fa-windows"></i>
+                                </div>
+                                <h3>Windows</h3>
+                            </div>
+                            <div class="pc-card-body">
+                                <ul class="pc-tips">
+                                    <li>
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>فعّل Windows Defender - هو كافٍ لمعظم المستخدمين</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-sync"></i>
+                                        <span>احتفظ بتحديثات Windows دائماً مفعّلة</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-user-shield"></i>
+                                        <span>أنشئ حساب مستخدم عادي وليس مديراً للاستخدام اليومي</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-key"></i>
+                                        <span>استخدم BitLocker لتشفير القرص الصلب</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-firewall"></i>
+                                        <span>لاتقوم بإيقاف جدار الحماية أبداً</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pc-card">
+                            <div class="pc-card-header">
+                                <div class="pc-icon mac">
+                                    <i class="fab fa-apple"></i>
+                                </div>
+                                <h3>Mac</h3>
+                            </div>
+                            <div class="pc-card-body">
+                                <ul class="pc-tips">
+                                    <li>
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>Gatekeeper يحمي من التطبيقات الضارة</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-lock"></i>
+                                        <span>استخدم FileVault لتشفير القرص</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-sync"></i>
+                                        <span>احتفظ بتحديثات macOS دائماً</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-user-secret"></i>
+                                        <span>تجنب تثبيت تطبيقات من مصادر غير معروفة</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pc-card">
+                            <div class="pc-card-header">
+                                <div class="pc-icon linux">
+                                    <i class="fab fa-linux"></i>
+                                </div>
+                                <h3>Linux</h3>
+                            </div>
+                            <div class="pc-card-body">
+                                <ul class="pc-tips">
+                                    <li>
+                                        <i class="fas fa-terminal"></i>
+                                        <span>حدث النظام بشكل منتظم: sudo apt update</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>Linux آمن لكن لا تهمل التحديثات</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-user"></i>
+                                        <span>استخدم sudo بدلاً من الدخول كـ root</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-download"></i>
+                                        <span>ثبت البرامج من المستودعات الرسمية فقط</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="general-pc-tips">
+                        <h3><i class="fas fa-star"></i> نصائح عامة لجميع أنظمة التشغيل</h3>
+                        <div class="tips-grid">
+                            <div class="tip-card">
+                                <i class="fas fa-virus"></i>
+                                <h4>لا تفتح مرفقات مشبوهة</h4>
+                                <p>ملفات .exe و .scr و .bat قد تكون فيروسات</p>
+                            </div>
+                            <div class="tip-card">
+                                <i class="fas fa-cloud"></i>
+                                <h4>نسخ احتياطي منتظم</h4>
+                                <p>احتفظ بنسخة من ملفاتك على قرص خارجي أو سحابة</p>
+                            </div>
+                            <div class="tip-card">
+                                <i class="fas fa-key"></i>
+                                <h4>مدير كلمات المرور</h4>
+                                <p>استخدم LastPass أو Bitwarden لحفظ كلمات المرور</p>
+                            </div>
+                            <div class="tip-card">
+                                <i class="fas fa-wifi"></i>
+                                <h4>VPN في الأماكن العامة</h4>
+                                <p>استخدم VPN عند الاتصال بشبكات Wi-Fi عامة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="social-engineering">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-user-secret"></i>
+                        خطر خفي
+                    </div>
+                    <h2 class="section-title">الهندسة الاجتماعية</h2>
+                    <p class="section-desc">المحتالون يستغلون ثقة الناس. تعلم كيف تكتشف محاولاتهم</p>
+                </div>
+                <div class="se-content">
+                    <div class="se-intro">
+                        <div class="se-icon-large">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <div class="se-definition">
+                            <h3>ما هي الهندسة الاجتماعية؟</h3>
+                            <p>الهندسة الاجتماعية هي فن خداع الناس للحصول على معلوماتهم الحساسة أو أموالهم. المحتالون لا
+                                يحتاجون لاختراق حاسوبك، بل يخدعونك لتخبرهم بكلمة المرور أو تنقر على رابط خبيث.</p>
+                        </div>
+                    </div>
+                    <div class="se-types">
+                        <h3><i class="fas fa-list"></i> أشهر أنواع الاحتيال بالهندسة الاجتماعية</h3>
+                        <div class="se-cards">
+                            <div class="se-card">
+                                <div class="se-card-header phishing">
+                                    <i class="fas fa-fishing"></i>
+                                    <h4>التصيد الاحتيالي</h4>
+                                </div>
+                                <div class="se-card-body">
+                                    <p>رسائل تبدو وكأنها من بنك أو شركة معروفة تطلب منك إدخال بياناتك على رابط مزيف.</p>
+                                    <div class="se-example">
+                                        <h5>مثال:</h5>
+                                        <p>"تم تعليق حسابك مؤقتًا.
+                                            يرجى تحديث بياناتك فورًا عبر الرابط التالي:
+                                            www.bank_Sharjah-update-secure.com"</p>
+                                    </div>
+                                    <div class="se-warning">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                        <p>تحقق دائماً من عنوان الرابط قبل النقر</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="se-card">
+                                <div class="se-card-header pretexting">
+                                    <i class="fas fa-comment-alt"></i>
+                                    <h4>انتحال الهوية</h4>
+                                </div>
+                                <div class="se-card-body">
+                                    <p>المحتال يتصل ويقول أنه من دعم البنك أو شركة اتصال ويطلب منك بياناتك "لحل مشكلة".
+                                    </p>
+                                    <div class="se-example">
+                                        <h5>مثال:</h5>
+                                        <p>"
+                                            السلام عليكم، نحن من خدمة عملاء بنك الكريمي.
+                                            عندك مشكلة في الحساب وراح يتم إيقافه اليوم.
+                                            نحتاج رقم البطاقة/الرقم السري أو رمز التأكيد عشان نحل المشكلة فورًا.
+                                            "</p>
+                                    </div>
+                                    <div class="se-warning">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                        <p>لا تشارك معلوماتك مع أي شخص يتصل بك. اتصل بنفسك بالبنك</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="se-card">
+                                <div class="se-card-header baiting">
+                                    <i class="fas fa-gift"></i>
+                                    <h4>الفخاخ المجانية</h4>
+                                </div>
+                                <div class="se-card-body">
+                                    <p>عروض مغرية جداً على الإنترنت أو رسائل تدعي أنك ربحت جائزة، لكنها في الحقيقة لسرقة
+                                        بياناتك.</p>
+                                    <div class="se-example">
+                                        <h5>مثال:</h5>
+                                        <p>"ربحت رصيد 50,000 ريال يمني من شركة يمن موبايل
+                                            فعّل الجائزة الآن عبر الرابط:
+                                            http://www.yemenmobile-gift.net"</p>
+                                    </div>
+                                    <div class="se-warning">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                        <p>إذا كان العرض يبدو جيداً لدرجة لا تُصدق، فهو غالباً احتيال</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="se-card">
+                                <div class="se-card-header urgent">
+                                    <i class="fas fa-running"></i>
+                                    <h4>الضغط والعجلة</h4>
+                                </div>
+                                <div class="se-card-body">
+                                    <p>المحتال يخلق شعوراً بالإلحاح ليجعلك تتصرف بدون تفكير. "أخبرني الآن!"</p>
+                                    <div class="se-example">
+                                        <h5>مثال:</h5>
+                                        <p>"رسالة واتساب: تعلن منظمة الهجرة الدولية (IOM) عن صرف سلة غذائية ومساعدة
+                                            نقدية
+                                            للنازحين. اسمك موجود ضمن المستفيدين. للتأكيد أرسل: الاسم + رقم البطاقة + رقم
+                                            الهاتف الرد ضروري اليوم فقط وإلا سيتم شطب الاسم "</p>
+                                    </div>
+                                    <div class="se-warning">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                        <p>المنظمات الحقيقية تعلن عبر مكاتبها الرسمية أو عبر العقال/المشرفين المعروفين،
+                                            ولا
+                                            تطلب بيانات عبر واتساب بشكل عشوائي.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="se-card">
+                                <div class="se-card-header pretexting">
+                                    <i class="fas fa-comment-alt"></i>
+                                    <h4> الاحتيال العاطفي</h4>
+                                </div>
+                                <div class="se-card-body">
+                                    <p>"استغلال المشاعر (الرحمة، الخوف، التعاطف). ".</p>
+                                    <div class="se-example">
+                                        <h5>مثال:</h5>
+                                        <p>"
+                                            ابالله يا أختي/يا أخي لا تتجاهلي رسالتي 💔
+                                            أني نازحة وما لي أحد غير الله،
+                                            وابني محتاج عملية عاجلة
+                                            والدكتور قال لو تأخرت ممكن يروح عليّ 😭
+                                            ما معي ولا ريال، ولا حق أكل ولا علاج،
+                                            أقسم بالله وضعي يقطع القلب
+                                            ساعديني ولو بأي مبلغ،
+                                            الوقت ضيق وما يتحمل تأخير، الله يجزيك الخير 🙏"</p>
+                                    </div>
+                                    <div class="se-warning">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                        <p> لا تحوّل لأشخاص مجهولين</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="se-card">
+                                <div class="se-card-header pretexting">
+                                    <i class="fas fa-comment-alt"></i>
+                                    <h4>لاحتيال العاطفي عبر الإغراء
+                                    </h4>
+                                </div>
+                                <div class="se-card-body">
+                                    <p>"هو أسلوب من أساليب الهندسة الاجتماعية يعتمد على حسابات وهمية باسم بنات تستغل
+                                        شهوة
+                                        الرجال والجفاف العاطفي وقلة الوعي ، وتدّعي الرغبة في التعارف أو الزواج، ثم
+                                        تُستَخدم
+                                        العلاقة
+                                        الوهمية لتحقيق مكاسب مادية أو ابتزاز".</p>
+                                    <div class="se-example">
+                                        <h5>مثال:</h5>
+                                        <p>"
+                                            امرحبا 🌸
+                                            أني بنت عشرينية، جادة وأبحث عن زواج بالحلال
+                                            ما أحب اللف والدوران
+                                            ارتحت لك وحابة نتعرف أكثر
+                                            بس خلّينا على الخاص 💗"</p>
+                                    </div>
+                                    <div class="se-warning">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                        <p> مش كل بنت في الإنترنت بنت… ومش كل كلام حلو صادق.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="se-quiz" id="quiz">
+                        <h3><i class="fas fa-question-circle"></i> اختبر وعيك الأمني</h3>
+                        <div class="quiz-container">
+                            <div class="quiz-question" id="quiz-se">
+                                <p>أي من هذه الرسائل يبدو رسالة تصيد احتيالي؟</p>
+                            </div>
+                            <div class="quiz-options" id="quiz-se-options">
+                                <button class="quiz-option" data-correct="false">
+                                    رسالة من صديق تسألك كيف حالك
+                                </button>
+                                <button class="quiz-option" data-correct="true">
+                                    رسالة تدعي من البنك تطلب منك النقر على رابط لتحديث بياناتك
+                                </button>
+                                <button class="quiz-option" data-correct="false">
+                                    إشعار من متجر إلكتروني بتأكيد طلبية قمت بها
+                                </button>
+                                <button class="quiz-option" data-correct="false">
+                                    رسالة من تطبيق موثوق بتحديث للإعدادات
+                                </button>
+                            </div>
+                            <div class="quiz-result" id="quiz-se-result" style="display: none;">
+                                <p class="result-msg"></p>
+                                <button class="btn btn-secondary" id="next-se-q">السؤال التالي</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="se-prevention">
+                        <h3><i class="fas fa-shield-alt"></i> كيف تحمي نفسك؟</h3>
+                        <div class="prevention-list">
+                            <div class="prevention-item">
+                                <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                                <div class="prevention-content">
+                                    <h4>تحقق من المرسل</h4>
+                                    <p>انظر بعناية إلى عنوان البريد الإلكتروني أو رقم الهاتف</p>
+                                </div>
+                            </div>
+                            <div class="prevention-item">
+                                <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                                <div class="prevention-content">
+                                    <h4>لا تضغط على الروابط</h4>
+                                    <p>افتح الموقع بنفسك في متصفح جديد إذا احتجت</p>
+                                </div>
+                            </div>
+                            <div class="prevention-item">
+                                <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                                <div class="prevention-content">
+                                    <h4>لا تشارك رمز التحقق</h4>
+                                    <p>لن يطلب منك أي موقع أو بنك رمز التحقق</p>
+                                </div>
+                            </div>
+                            <div class="prevention-item">
+                                <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                                <div class="prevention-content">
+                                    <h4>اتصل بالمؤسسة مباشرة</h4>
+                                    <p>إذا شككت، اتصل بالبنك أو الشركة من رقمها الرسمي</p>
+                                </div>
+                            </div>
+                            <div class="prevention-item">
+                                <span class="prevention-icon"><i class="fas fa-check"></i></span>
+                                <div class="prevention-content">
+                                    <h4>فكر قبل أن تتصرف</h4>
+                                    <p>المحتالون يخلقون عجلة. خذ وقتك في التفكير</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="guides.html#mobile-security">حماية الهاتف</a></li>
+                        <li><a href="guides.html#pc-security">حماية الحاسوب</a></li>
+                        <li><a href="guides.html#social-engineering">الهندسة الاجتماعية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="guides.html">أدلة الحماية</a></li>
+                        <li><a href="guides.html">فيديوهات توعوية</a></li>
+                        <li><a href="guides.html#quiz">اختبر وعيك</a></li>
+                        <li><a href="faq.html">أسئلة شائعة</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input placeholder="بريدك الإلكتروني" type="email" />
+                        <button type="submit"><i class="fas fa-arrow-left"></i></button>
+                    </form>
+                    <div class="social-links">
+                        <a aria-label="فيسبوك" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a aria-label="تويتر" href="#"><i class="fab fa-twitter"></i></a>
+                        <a aria-label="يوتيوب" href="#"><i class="fab fa-youtube"></i></a>
+                        <a aria-label="تيليجرام" href="#"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">شروط الاستخدام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+        <!-- نافذة إدارة المحتوى للمشرفين -->
+        <div class="admin-modal" id="admin-modal">
+            <div class="admin-content">
+                <div class="admin-header">
+                    <h3><i class="fas fa-cogs"></i> إدارة المحتوى</h3>
+                    <button class="close-admin" aria-label="إغلاق"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="admin-body">
+                    <div class="admin-tabs">
+                        <button class="admin-tab active" data-admin-tab="news">إدارة الأخبار</button>
+                        <button class="admin-tab" data-admin-tab="alerts">إدارة التحذيرات</button>
+                        <button class="admin-tab" data-admin-tab="stats">الإحصائيات</button>
+                    </div>
+                    <div class="admin-panels">
+                        <div class="admin-panel active" id="news-panel">
+                            <h4>إضافة خبر جديد</h4>
+                            <form id="add-news-form">
+                                <div class="form-group">
+                                    <label>عنوان الخبر</label>
+                                    <input class="form-input" id="news-title" placeholder="أدخل عنوان الخبر"
+                                        type="text" />
+                                </div>
+                                <div class="form-group">
+                                    <label>نوع الخبر</label>
+                                    <select class="form-input" id="news-type">
+                                        <option value="alert">عاجل</option>
+                                        <option value="warning">تحذير</option>
+                                        <option value="info">إرشاد</option>
+                                        <option value="success">initiative</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>محتوى الخبر</label>
+                                    <textarea class="form-input" id="news-content" placeholder="أدخل محتوى الخبر"
+                                        rows="4"></textarea>
+                                </div>
+                                <button class="btn btn-primary" type="submit">
+                                    <i class="fas fa-plus"></i>
+                                    إضافة الخبر
+                                </button>
+                            </form>
+                            <h4>الأخبار الحالية</h4>
+                            <div class="admin-list" id="news-list"></div>
+                        </div>
+                        <div class="admin-panel" id="alerts-panel">
+                            <h4>إضافة تنبيه عاجل</h4>
+                            <form id="add-alert-form">
+                                <div class="form-group">
+                                    <label>نص التنبيه</label>
+                                    <input class="form-input" id="alert-text" placeholder="نص التنبيه للشريط المتحرك"
+                                        type="text" />
+                                </div>
+                                <button class="btn btn-primary" type="submit">
+                                    <i class="fas fa-plus"></i>
+                                    إضافة التنبيه
+                                </button>
+                            </form>
+                            <h4>التحذيرات الحالية</h4>
+                            <div class="admin-list" id="alerts-list"></div>
+                        </div>
+                        <div class="admin-panel" id="stats-panel">
+                            <h4>إحصائيات الموقع</h4>
+                            <div class="stats-summary">
+                                <div class="stat-box">
+                                    <span class="stat-value" id="total-visitors">25,432</span>
+                                    <span class="stat-label">إجمالي الزوار</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-value" id="total-reports">1,234</span>
+                                    <span class="stat-label">إجمالي البلاغات</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-value" id="total-news">156</span>
+                                    <span class="stat-label">عدد الأخبار</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>تحديث عدد الزوار</label>
+                                <input class="form-input" id="update-visitors" placeholder="أدخل العدد الجديد"
+                                    type="number" />
+                                <button class="btn btn-secondary" id="update-visitors-btn">
+                                    <i class="fas fa-sync"></i>
+                                    تحديث
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="admin-toggle" id="admin-toggle" title="لوحة الإدارة">
+                <i class="fas fa-cogs"></i>
+            </button>
+            <div class="floating-buttons">
+                <button aria-label="مشاركة الموقع" class="float-btn share-btn" id="shareBtn">
+                    <i class="fas fa-share-alt"></i>
+                </button>
+                <button aria-label="العودة للأعلى" class="float-btn top-btn" id="topBtn">
+                    <i class="fas fa-arrow-up"></i>
+                </button>
+            </div>
+            <!-- JavaScript -->
+            <script defer="" src="js/main.js"></script>
+        </div>
+</body>
+
+</html>

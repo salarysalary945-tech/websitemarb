@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+        content="منصة سد مأرب الرقمي - دليل شامل لحماية أجهزتك المحمولة والكمبيوتر. تعلم كيفية تأمين هاتفك وحاسوبك من التهديدات السيبرانية"
+        name="description" />
+    <meta
+        content="حماية الأجهزة، أمن الهاتف، أندرويد، آيفون، حماية الكمبيوتر، ويندوز، ماك، لينكس، الأمن السيبراني"
+        name="keywords" />
+    <meta content="Rateb" name="author" />
+    <title>حماية الأجهزة | سد مأرب الرقمي</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <meta content="#0F4C81" name="theme-color" />
+</head>
+
+<body><a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+    <!-- رأسية الموقع -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="header-right">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>سد مأرب الرقمي</h1>
+                        <span>المنصة الوطنية للتوعية السيبرانية</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                    <li><a href="cyber-awareness.html">التوعية والحماية</a></li>
+                    <li><a href="tools.html">الأدوات</a></li>
+                    <li><a href="report.html">البلاغات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+            <div class="header-left">
+                <button class="btn-report-emergency" onclick="scrollToSection('report')">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>إبلاغ طارئ</span>
+                </button>
+                <button aria-label="القائمة" class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li>
+                <li class="breadcrumb-item"><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                <li class="breadcrumb-sep" aria-hidden="true">›</li>
+                <li class="breadcrumb-item"><span aria-current="page">حماية الأجهزة</span></li>
+            </ol>
+        </div>
+    </nav>
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>سد مأرب الرقمي</span>
+            </div>
+            <button class="close-sidebar" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="news.html"><i class="fas fa-newspaper"></i> الأخبار والتحذيرات</a></li>
+            <li><a href="cyber-awareness.html"><i class="fas fa-shield-alt"></i> التوعية والحماية</a></li>
+            <li><a href="tools.html"><i class="fas fa-tools"></i> الأدوات</a></li>
+            <li><a href="report.html"><i class="fas fa-flag"></i> البلاغات والاستفسارات</a></li>
+            <li><a href="faq.html"><i class="fas fa-question-circle"></i> الأسئلة الشائعة</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-report-emergency btn-block" onclick="scrollToSection('report')">
+                <i class="fas fa-exclamation-triangle"></i>
+                إبلاغ طارئ
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-overlay"></div>
+    <!-- شريط الأخبار العاجلة -->
+    <div class="breaking-news-ticker">
+        <div class="ticker-label">
+            <i class="fas fa-exclamation-circle"></i>
+            تنبيه هام
+        </div>
+        <div class="ticker-content">
+            <!-- يتم تعبئته من قاعدة البيانات -->
+        </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+        <!-- قسم المقدمة -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-badge">
+                        <i class="fas fa-mobile-alt"></i>
+                        حماية الأجهزة
+                    </div>
+                    <h1 class="section-title">حماية أجهزتك الرقمية</h1>
+                    <p class="section-desc">أجهزتك تحتوي على حياتك الرقمية بالكامل. تعلم كيفية حماية هاتفك الذكي وحاسوبك من التهديدات السيبرانية المختلفة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم حماية الهواتف -->
+        <section class="section" id="mobile-security">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-mobile-alt"></i>
+                        حماية أجهزتك
+                    </div>
+                    <h2 class="section-title">حماية أجهزة التخزين المحمولة</h2>
+                    <p class="section-desc">هاتفك الذكي يحتوي على حياتك الرقمية. تعلم كيفية حمايته من التهديدات</p>
+                </div>
+                <div class="security-tabs">
+                    <button class="tab-btn active" data-tab="android">أندرويد</button>
+                    <button class="tab-btn" data-tab="ios">آيفون</button>
+                    <button class="tab-btn" data-tab="general-mobile">نصائح عامة</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-panel active" id="android">
+                        <div class="guide-grid">
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fab fa-android"></i>
+                                </div>
+                                <h3>تحديث نظام أندرويد</h3>
+                                <p>التحديثات الأمنية ضرورية. اذهب إلى الإعدادات &gt; النظام &gt; تحديث النظام بشكل
+                                    منتظم.</p>
+                                <div class="guide-steps">
+                                    <h4>الخطوات:</h4>
+                                    <ol>
+                                        <li>افتح الإعدادات</li>
+                                        <li>اذهب إلى "حول الهاتف"</li>
+                                        <li>اختر "تحديث النظام"</li>
+                                        <li>تحقق من التحديثات</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                                <h3>تحميل التطبيقات الآمن</h3>
+                                <p>تحميل التطبيقات من متجر جوجل فقط. تجنب المتاجر غير الرسمية.</p>
+                                <div class="guide-warning">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <p>المتاجر غير الرسمية قد تحتوي على تطبيقات مصابة ببرمجيات خبيثة</p>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <h3>قفل التطبيقات</h3>
+                                <p>استخدم بصمة الإصبع أو النمط لقفل تطبيقاتك الحساسة.</p>
+                                <div class="guide-tools">
+                                    <h4>أدوات مخصصة:</h4>
+                                    <ul>
+                                        <li>App Lock مدمج في الإعدادات</li>
+                                        <li>Secure Folder من سامسونج</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-wifi"></i>
+                                </div>
+                                <h3>شبكات Wi-Fi العامة</h3>
+                                <p>تجنب الاتصال بشبكات Wi-Fi العامة غير المؤمنة.</p>
+                                <div class="guide-tip">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <p>استخدم VPN عند الضرورة للربط بشبكات عامة</p>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-location-arrow"></i>
+                                </div>
+                                <h3>تتبع الهاتف المفقود</h3>
+                                <p>فعّل ميزة "العثور على جهازي" لتتمكن من تتبع هاتفك أو مسحه عن بُعد.</p>
+                                <div class="guide-steps">
+                                    <h4>التفعيل:</h4>
+                                    <ol>
+                                        <li>الإعدادات &gt; الأمان</li>
+                                        <li>العثور على جهازي</li>
+                                        <li>فعّل الميزة</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <h3>تطبيق الحماية</h3>
+                                <p>ثبت برنامج حماية موثوق لفحص التطبيقات والكشف عن البرمجيات الخبيثة.</p>
+                                <div class="guide-recommendations">
+                                    <h4>موصى به:</h4>
+                                    <ul>
+                                        <li>Google Play Protect (مدمج)</li>
+                                        <li>AVG AntiVirus</li>
+                                        <li>Kaspersky Mobile</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="ios">
+                        <div class="guide-grid">
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fab fa-apple"></i>
+                                </div>
+                                <h3>تحديث iOS</h3>
+                                <p>Apple تصدر تحديثات أمنية دورية. فعّل التحديثات التلقائية.</p>
+                                <div class="guide-steps">
+                                    <h4>الخطوات:</h4>
+                                    <ol>
+                                        <li>الإعدادات &gt; عام</li>
+                                        <li>تحديث النظام</li>
+                                        <li>فعّل التحديثات التلقائية</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-fingerprint"></i>
+                                </div>
+                                <h3>Face ID و Touch ID</h3>
+                                <p>استخدم بصمة الوجه أو الإصبع لفتح الهاتف بدلاً من رمز PIN.</p>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <h3>Find My iPhone</h3>
+                                <p>فعّل هذه الميزة للعثور على هاتفك أو مسحه عن بُعد في حالة السرقة.</p>
+                            </div>
+                            <div class="guide-card">
+                                <div class="guide-icon">
+                                    <i class="fab fa-app-store"></i>
+                                </div>
+                                <h3>متجر App Store</h3>
+                                <p>Apple تفحص التطبيقات بعناية. تجنب كسر حماية الهاتف (Jailbreak).</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="general-mobile">
+                        <div class="tips-list">
+                            <div class="tip-item">
+                                <div class="tip-number">1</div>
+                                <div class="tip-content">
+                                    <h4>لا تفتح روابط من أرقام مجهولة</h4>
+                                    <p>المحتالون يرسلون روابط عبر واتساب . لا تضغط عليها أبداً</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">2</div>
+                                <div class="tip-content">
+                                    <h4>لا تشارك رمز التحقق</h4>
+                                    <p>لا تخبر أحداً برمز التحقق الذي يصلك مهما كانت الذريعة</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">3</div>
+                                <div class="tip-content">
+                                    <h4>راجع أذونات التطبيقات</h4>
+                                    <p>تحقق من الأذونات التي تطلبها التطبيقات. هل يحتاج تطبيق المصباح حقاً الوصول لجهات
+                                        الاتصال؟</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">4</div>
+                                <div class="tip-content">
+                                    <h4>احتفظ بنسخة احتياطية</h4>
+                                    <p>احتفظ بنسخة احتياطية من بياناتك المهمة بشكل دوري</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">5</div>
+                                <div class="tip-content">
+                                    <h4>استخدم كلمات مرور قوية</h4>
+                                    <p>كلمة المرور يجب أن تكون 8 أحرف على الأقل وتحتوي على حروف وأرقام ورموز</p>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-number">6</div>
+                                <div class="tip-content">
+                                    <h4>فعّل التحقق الثنائي</h4>
+                                    <p>التحقق الثنائي يضيف طبقة حماية إضافية لحساباتك</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم حماية الكمبيوتر -->
+        <section class="section section-alt" id="pc-security">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-laptop"></i>
+                        عالم الحاسوب
+                    </div>
+                    <h2 class="section-title">حماية أجهزة الكمبيوتر</h2>
+                    <p class="section-desc">حاسوبك يحتوي على ملفاتك المهمة. تعلم كيفية حمايته من الفيروسات والاختراقات</p>
+                </div>
+                <div class="pc-security-content">
+                    <div class="pc-grid">
+                        <div class="pc-card">
+                            <div class="pc-card-header">
+                                <div class="pc-icon windows">
+                                    <i class="fab fa-windows"></i>
+                                </div>
+                                <h3>Windows</h3>
+                            </div>
+                            <div class="pc-card-body">
+                                <ul class="pc-tips">
+                                    <li>
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>فعّل Windows Defender - هو كافٍ لمعظم المستخدمين</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-sync"></i>
+                                        <span>احتفظ بتحديثات Windows دائماً مفعّلة</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-user-shield"></i>
+                                        <span>أنشئ حساب مستخدم عادي وليس مديراً للاستخدام اليومي</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-key"></i>
+                                        <span>استخدم BitLocker لتشفير القرص الصلب</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-firewall"></i>
+                                        <span>لاتقوم بإيقاف جدار الحماية أبداً</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pc-card">
+                            <div class="pc-card-header">
+                                <div class="pc-icon mac">
+                                    <i class="fab fa-apple"></i>
+                                </div>
+                                <h3>Mac</h3>
+                            </div>
+                            <div class="pc-card-body">
+                                <ul class="pc-tips">
+                                    <li>
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>Gatekeeper يحمي من التطبيقات الضارة</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-lock"></i>
+                                        <span>استخدم FileVault لتشفير القرص</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-sync"></i>
+                                        <span>احتفظ بتحديثات macOS دائماً</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-user-secret"></i>
+                                        <span>تجنب تثبيت تطبيقات من مصادر غير معروفة</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pc-card">
+                            <div class="pc-card-header">
+                                <div class="pc-icon linux">
+                                    <i class="fab fa-linux"></i>
+                                </div>
+                                <h3>Linux</h3>
+                            </div>
+                            <div class="pc-card-body">
+                                <ul class="pc-tips">
+                                    <li>
+                                        <i class="fas fa-terminal"></i>
+                                        <span>حدث النظام بشكل منتظم: sudo apt update</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>Linux آمن لكن لا تهمل التحديثات</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-user"></i>
+                                        <span>استخدم sudo بدلاً من الدخول كـ root</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-download"></i>
+                                        <span>ثبت البرامج من المستودعات الرسمية فقط</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="general-pc-tips">
+                        <h3><i class="fas fa-star"></i> نصائح عامة لجميع أنظمة التشغيل</h3>
+                        <div class="tips-grid">
+                            <div class="tip-card">
+                                <i class="fas fa-virus"></i>
+                                <h4>لا تفتح مرفقات مشبوهة</h4>
+                                <p>ملفات .exe و .scr و .bat قد تكون فيروسات</p>
+                            </div>
+                            <div class="tip-card">
+                                <i class="fas fa-cloud"></i>
+                                <h4>نسخ احتياطي منتظم</h4>
+                                <p>احتفظ بنسخة من ملفاتك على قرص خارجي أو سحابة</p>
+                            </div>
+                            <div class="tip-card">
+                                <i class="fas fa-key"></i>
+                                <h4>مدير كلمات المرور</h4>
+                                <p>استخدم LastPass أو Bitwarden لحفظ كلمات المرور</p>
+                            </div>
+                            <div class="tip-card">
+                                <i class="fas fa-wifi"></i>
+                                <h4>VPN في الأماكن العامة</h4>
+                                <p>استخدم VPN عند الاتصال بشبكات Wi-Fi عامة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم نصائح إضافية -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i class="fas fa-lightbulb"></i>
+                        نصائح إضافية
+                    </div>
+                    <h2 class="section-title">نصائح احترافية لحماية أجهزتك</h2>
+                    <p class="section-desc">نصائح متقدمة لتعزيز أمان أجهزتك بشكل كامل</p>
+                </div>
+
+                <div class="advanced-tips-grid">
+                    <div class="advanced-tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-shield-virus"></i>
+                        </div>
+                        <h3>التشفير من طرف إلى طرف</h3>
+                        <p>استخدم تطبيقات التشفير مثل Signal للاتصالات الآمنة. التشفير يحمي رسائلك من القراءة غير المصرح بها.</p>
+                        <div class="tip-examples">
+                            <span class="example-tag">Signal</span>
+                            <span class="example-tag">WhatsApp</span>
+                            <span class="example-tag">Telegram</span>
+                        </div>
+                    </div>
+
+                    <div class="advanced-tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>النسخ الاحتياطي التلقائي</h3>
+                        <p>ضبط النسخ الاحتياطي التلقائي يحمي بياناتك من الفقد. استخدم خدمات سحابية موثوقة مع التشفير.</p>
+                        <div class="tip-examples">
+                            <span class="example-tag">Google Drive</span>
+                            <span class="example-tag">OneDrive</span>
+                            <span class="example-tag">iCloud</span>
+                        </div>
+                    </div>
+
+                    <div class="advanced-tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3>تأمين الشبكة المنزلية</h3>
+                        <p>غيّر كلمة مرور الراوتر الافتراضية وفعّل التشفير WPA3. قم بإخفاء اسم الشبكة وفلترة عناوين MAC.</p>
+                        <div class="tip-steps">
+                            <h4>الخطوات الأساسية:</h4>
+                            <ol>
+                                <li>تسجيل الدخول للراوتر</li>
+                                <li>تغيير كلمة المرور الافتراضية</li>
+                                <li>تفعيل WPA3 أو WPA2</li>
+                                <li>إخفاء SSID</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="advanced-tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h3>الخصوصية الرقمية</h3>
+                        <p>قلل من مشاركة المعلومات الشخصية. استخدم إعدادات الخصوصية في التطبيقات وقم بمراجعتها بشكل دوري.</p>
+                        <div class="tip-warning">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <p>تجنب مشاركة موقعك الحالي وصورك الشخصية بشكل عام</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل الموقع -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>سد مأرب الرقمي</span>
+                    </div>
+                    <p>منصة وطنية شاملة للتوعية بالأمن السيبراني، مخصصة لخدمة المجتمع اليمني وحمايته من التهديدات
+                        الإلكترونية.</p>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fas fa-check"></i> منصة معتمدة</span>
+                        <span class="badge"><i class="fas fa-lock"></i> آمن وخاص</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">الأخبار والتحذيرات</a></li>
+                        <li><a href="cyber-awareness.html">الوعي السيبراني</a></li>
+                        <li><a href="tools.html">الأدوات الأمنية</a></li>
+                        <li><a href="report.html">البلاغات والاستفسارات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>موارد مفيدة</h4>
+                    <ul class="footer-links">
+                        <li><a href="cyber-awareness.html">أدلة الحماية</a></li>
+                        <li><a href="cyber-awareness.html">فيديوهات توعوية</a></li>
+                        <li><a href="faq.html">اختبر وعيك</a></li>
+                        <li><a href="#">مسرد المصطلحات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتصلك آخر التحذيرات والنصائح الأمنية</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            اشترك
+                        </button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2025 منصة سد مأرب الرقمي . جميع الحقوق محفوظة.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">سياسة الخصوصية</a>
+                        <a href="terms.html">الشروط والأحكام</a>
+                        <a href="disclaimer.html">إخلاء المسؤولية</a>
+                    </div>
+                </div>
+                <div class="footer-stats">
+                    <span><i class="fas fa-users"></i> <span id="visitor-count">25,432</span> زائر</span>
+                    <span><i class="fas fa-shield-alt"></i> محمي</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- أزرار عائمة محسنة -->
+    <div class="floating-buttons">
+        <button aria-label="مشاركة الموقع" class="float-btn share-btn" id="shareBtn">
+            <i class="fas fa-share-alt"></i>
+        </button>
+        <button aria-label="العودة للأعلى" class="float-btn top-btn" id="topBtn">
+            <span class="arrow-wrap">
+                <span class="arrow"></span>
+            </span>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        // تبويبات أمان الهاتف
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.security-tabs .tab-btn');
+            const tabPanels = document.querySelectorAll('.tab-panel');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetTab = this.getAttribute('data-tab');
+                    
+                    // إزالة الكلاس النشط من جميع الأزرار واللوحات
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    tabPanels.forEach(panel => panel.classList.remove('active'));
+                    
+                    // إضافة الكلاس النشط للزر واللوحة المستهدفة
+                    this.classList.add('active');
+                    document.getElementById(targetTab).classList.add('active');
+                });
+            });
+        });
+    </script>
+
+    <style>
+        /* تبويبات الأمان */
+        .security-tabs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .security-tabs .tab-btn {
+            padding: 0.8rem 1.5rem;
+            border: 2px solid #e0e0e0;
+            background: white;
+            color: #333;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        .security-tabs .tab-btn:hover {
+            border-color: var(--primary-color, #0F4C81);
+            color: var(--primary-color, #0F4C81);
+        }
+
+        .security-tabs .tab-btn.active {
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .tab-content {
+            margin-top: 2rem;
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        /* شبكة الأدلة */
+        .guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .guide-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .guide-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .guide-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .guide-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .guide-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .guide-steps,
+        .guide-tools,
+        .guide-recommendations {
+            background: rgba(15, 76, 129, 0.1);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        .guide-steps h4,
+        .guide-tools h4,
+        .guide-recommendations h4 {
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .guide-steps ol,
+        .guide-tools ul,
+        .guide-recommendations ul {
+            margin: 0;
+            padding-right: 1.5rem;
+        }
+
+        .guide-steps li,
+        .guide-tools li,
+        .guide-recommendations li {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        .guide-warning {
+            background: rgba(255, 107, 107, 0.1);
+            border: 1px solid rgba(255, 107, 107, 0.3);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .guide-warning i {
+            color: #ff6b6b;
+            font-size: 1.2rem;
+        }
+
+        .guide-warning p {
+            margin: 0;
+            color: #d63031;
+        }
+
+        .guide-tip {
+            background: rgba(15, 76, 129, 0.1);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .guide-tip i {
+            color: var(--primary-color, #0F4C81);
+            font-size: 1.2rem;
+        }
+
+        .guide-tip p {
+            margin: 0;
+            color: var(--primary-color, #0F4C81);
+        }
+
+        /* نصائح عامة */
+        .tips-list {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .tip-item {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .tip-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .tip-number {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .tip-content h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            color: #333;
+        }
+
+        .tip-content p {
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* حماية الكمبيوتر */
+        .pc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .pc-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .pc-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .pc-card-header {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .pc-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin: 0 auto 1rem;
+            color: var(--text-white);
+        }
+
+        .pc-icon.windows {
+            background: linear-gradient(135deg, #0078D4, #00a4ef);
+        }
+
+        .pc-icon.mac {
+            background: linear-gradient(135deg, #555, #333);
+        }
+
+        .pc-icon.linux {
+            background: linear-gradient(135deg, #E95420, #772953);
+        }
+
+        .pc-card-header h3 {
+            margin: 0;
+            font-size: 1.3rem;
+        }
+
+        .pc-card-body {
+            padding: 1.5rem;
+        }
+
+        .pc-tips {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .pc-tips li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #f0f0f0;
+            color: #555;
+        }
+
+        .pc-tips li:last-child {
+            border-bottom: none;
+        }
+
+        .pc-tips i {
+            color: var(--primary-color, #0F4C81);
+            font-size: 1.1rem;
+            width: 20px;
+            text-align: center;
+        }
+
+        .general-pc-tips {
+            background: rgba(15, 76, 129, 0.05);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 2px solid rgba(15, 76, 129, 0.1);
+        }
+
+        .general-pc-tips h3 {
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .tip-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .tip-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .tip-card i {
+            font-size: 2rem;
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 1rem;
+        }
+
+        .tip-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+            color: #333;
+        }
+
+        .tip-card p {
+            color: #666;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* نصائح متقدمة */
+        .advanced-tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .advanced-tip-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .advanced-tip-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color, #0F4C81);
+        }
+
+        .advanced-tip-card .tip-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: var(--primary-color, #0F4C81);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .advanced-tip-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .advanced-tip-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .tip-examples {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .example-tag {
+            background: rgba(15, 76, 129, 0.1);
+            color: var(--primary-color, #0F4C81);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .tip-steps {
+            background: rgba(15, 76, 129, 0.1);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        .tip-steps h4 {
+            color: var(--primary-color, #0F4C81);
+            margin-bottom: 0.8rem;
+            font-size: 1rem;
+        }
+
+        .tip-steps ol {
+            margin: 0;
+            padding-right: 1.5rem;
+        }
+
+        .tip-steps li {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        .tip-warning {
+            background: rgba(255, 107, 107, 0.1);
+            border: 1px solid rgba(255, 107, 107, 0.3);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .tip-warning i {
+            color: #ff6b6b;
+            font-size: 1.2rem;
+        }
+
+        .tip-warning p {
+            margin: 0;
+            color: #d63031;
+        }
+
+        /* الاستجابة للشاشات المختلفة */
+        @media (max-width: 768px) {
+            .guide-grid,
+            .pc-grid,
+            .advanced-tips-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .tips-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .security-tabs {
+                justify-content: center;
+            }
+
+            .tip-item {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .tip-number {
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .tips-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .guide-card,
+            .pc-card,
+            .advanced-tip-card,
+            .tip-item {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</body>
+
+</html>
